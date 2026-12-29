@@ -1,0 +1,235 @@
+#!/usr/bin/env python3
+"""Build the dashboard page from the JSON files beside this script. No network use.
+
+With personal.json it writes the private dashboard.html, using the written reports.
+Without it, it writes the public index.html, using the automatic history.json.
+"""
+import html, json, re
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+SCALE = {1: "Very risky", 2: "Risky", 3: "Moderate", 4: "Safer", 5: "Low risk"}
+e = lambda s: html.escape(str(s), quote=True)
+
+def load(name, default):
+    p = HERE / name
+    return json.loads(p.read_text("utf-8")) if p.exists() else default
+
+def link(url, text):
+    return f'<a href="{e(url)}">{e(text)}</a>' if str(url).startswith("https://") else e(text)
+
+def inline(s):
+    s = e(s)
+    s = re.sub(r"\[([^\]]+)\]\((https://[^\s)]+)\)", r'<a href="\2">\1</a>', s)
+    s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
+    return re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
+
+def markdown(text):
+    out, item = [], False
+    for line in text.splitlines():
+        m = re.match(r"\s*(?:[-*]|\d+\.)\s+(.*)", line)
+        if m:
+            out.append(("" if item else "<ul>") + f"<li>{inline(m[1])}</li>"); item = True; continue
+        if item: out.append("</ul>"); item = False
+        h = re.match(r"(#+)\s+(.*)", line)
+        if h: out.append(f"<h3>{inline(h[2])}</h3>")
+        elif line.strip(): out.append(f"<p>{inline(line)}</p>")
+    return "\n".join(out + (["</ul>"] if item else []))
+
+def newest_first(text):
+    """Later checks the same day are added under '## HH:MM ...'; show the latest one first."""
+    return "\n".join(reversed(re.split(r"(?m)^(?=## \d\d:\d\d)", text)))
+
+def history(days):
+    out = []
+    for i, d in enumerate(days):
+        items = "".join(f'<li><b>{e(x["project"])}</b>: {e(x["what"])} {link(x["url"], x["title"])}</li>' for x in d["items"])
+        out.append(f'<details{" open" if i == 0 else ""}><summary>{e(d["date"])}</summary><ul>{items}</ul></details>')
+    return "".join(out)
+
+def headlines(reports, days, private):
+    """The newest few items, one sentence each."""
+    if not private:
+        return [f'<b>{e(x["project"].split("/")[-1])}</b>: {e(x["what"])} {link(x["url"], x["title"])}' for d in days for x in d["items"]][:3]
+    lines = [m[1] for t in reports for m in re.finditer(r"(?m)^- (.+)$", newest_first(t))]
+    return [inline(re.split(r"(?<=[a-z)\]”])\. (?=[A-Z])", x)[0].rstrip(".") + ".") for x in lines[:3]]
+
+def checklist(gate, state):
+    """Install checklist from personal.json. Everything except the region item updates by itself."""
+    d, out, met = state.get(gate["project"], {}).get("data", {}), [], 0
+    base = "https://github.com/" + gate["project"]
+    for x in gate["items"]:
+        ok, url, note, text = False, "", "", x["text"]
+        if x["kind"] == "issue":
+            ok = bool(d.get("issues")) and d["issues"].get(str(x["number"]), {}).get("state", "closed") == "closed"
+            url, note = f'{base}/issues/{x["number"]}', "Issue closed, check the fix" if ok else "Still open"
+        elif x["kind"] == "stable":
+            hits = [r for t, r in d.get("releases", {}).items() if re.search(x["match"], t) and not r["prerelease"]]
+            ok, url = bool(hits), hits[0]["url"] if hits else base + "/releases"
+            text, note = x["met"] if ok else text, "" if ok else "Test builds only"
+        elif x["kind"] == "bricking":
+            bad = [a for a in d.get("alerts", []) if a["date"] > gate.get("reviewed", "")]
+            found = x.get("found", "")
+            ok, url = bool(d) and not bad and not found, found or (bad[0]["url"] if bad else "")
+            note = "Confirmed report" if found else "Unchecked report" if bad else ""
+            text = text if ok else "A bricking report needs attention"
+        else:
+            hits = [a for a in d.get("europe", []) if gate["build"] in a["builds"]]
+            ok, url = bool(x["confirmed"]), x["confirmed"] or (hits[-1]["url"] if hits else "")
+            note = "" if ok else "Possible report, not checked" if hits else "None found"
+        met += ok
+        small = f" <small>{e(note)}</small>" if note else ""
+        out.append(f'<li class="{"ok" if ok else "open"}"><span>{link(url, text) if url else e(text)}{small}</span></li>')
+    done = met == len(out)
+    verdict = "All checks met. It can still brick the camera." if done else f"Not yet: {met} of {len(out)} met"
+    return f'<section class="gate {"go" if done else "wait"}"><h2>{e(gate["title"])}</h2><p><b>{e(verdict)}</b></p><ul class="ticks">{"".join(out)}</ul><p class="foot"><a href="{e(gate["guide"])}">Install steps</a></p></section>'
+
+def build():
+    me = load("personal.json", None)
+    mine, roles = me or {}, (me or {}).get("roles", {})
+    state, run = load("state.json", {}), load("last_run.json", {})
+    checked, errors = run.get("checked", ""), run.get("errors", {})
+    info, rows = load("projects.json", {}), []
+    cols, groups = info.get("_columns", {}), info.get("_groups", {})
+    first = {next(iter(g)) for i, g in enumerate(groups.values()) if i}  # opening column of each group after Overview
+    known, warnings = info.get("_issues", {}), []
+    for name, v in state.items():
+        if "/" not in name: continue
+        d, p = v["data"], info.get(name, {}); n = p.get("safety")
+        rel = sorted(d["releases"].items(), key=lambda x: x[1].get("published") or "", reverse=True)
+        new = f'{link(rel[0][1]["url"], rel[0][0])}{" (pre-release)" if rel[0][1]["prerelease"] else ""}, {e((rel[0][1].get("published") or "")[:10])}' if rel else "none"
+        if n in SCALE:
+            bar = "".join(f'<i class="{"on" if k <= n else ""}"></i>' for k in SCALE)
+            rate = f'<div class="rate s{n}"><span class="bar" aria-hidden="true">{bar}</span><b>{n}/5 {SCALE[n]}</b> <small>{e(p["for"])}</small></div><p>{e(p["why"])}</p>'
+        else:
+            rate = '<div class="rate"><b>Not rated yet</b></div>'
+        feats = "".join(f"<li>{e(x)}</li>" for x in p.get("features", [])) or "<li>Not listed yet</li>"
+        version = e(p.get("version") or (rel[0][0] if rel else "No release"))
+        if p.get("tag") and rel and rel[0][0] != p["tag"]:
+            version += f'<br><span class="newer">Newer: {e(rel[0][0])}</span>'
+        cells_type = f'<button type="button" tabindex="-1" class="type">{e(p.get("type", "Not reviewed"))}</button>'
+        role = f' <span class="role">{e(roles[name])}</span>' if name in roles else ""
+        chart = p.get("chart", {})
+        cells = "".join(f'<button type="button" tabindex="-1" class="c {e(t)}{" g" if c in first else ""}" data-k="{e(c)}" data-d="{e(more[0] if more else "")}" data-s="{e(more[1] if len(more) > 1 else "")}" data-t="{e(more[2] if len(more) > 2 else "")}">{e(x)}</button>' for c in cols for x, t, *more in [chart.get(c, ["?", "u"])])
+        found, mybugs = d.get("issues", {}), []
+        for num, w in sorted(found.items(), key=lambda x: (x[1]["state"] == "closed", -int(x[0]))):
+            title = known.get(f"{name}#{num}", w["title"] if w["bug"] else False)
+            if title:
+                shut = w["state"] == "closed"
+                mybugs.append((not shut, f'<li><span class="tag {"ok" if shut else "open"}">{"Closed" if shut else "Open"}</span> {link(w["url"], title)} <small>updated {e(w["updated"][:10])}</small></li>'))
+        n_open, n_all = sum(b[0] for b in mybugs), sum(w["state"] == "open" for w in found.values())
+        seen = p.get("reviewed", "")
+        alerts = [a for a in d.get("alerts", []) if a["date"] > seen]
+        warnings += [(a["date"], name, a) for a in alerts]
+        alertlist = "".join(f'<li>{link(a["url"], a["title"])} <small>{e(a["date"][:10])}</small><br>“{e(a["quote"])}”</li>' for a in alerts)
+        alertlist = f'<div class="danger w"><b>⚠ Not checked yet, found by its wording</b><ul>{alertlist}</ul></div>' if alerts else ""
+        fresh = [t for t, x in rel if (x.get("published") or "") > seen]
+        stale = f"New release since review: {fresh[0]}" if seen and fresh else "Updated since review" if seen and (d.get("pushed") or "") > seen else ""
+        if stale:
+            version += f'<br><span class="{"newer" if fresh else ""}">{e(stale)}</span>'
+        regs = p.get("regions", []) + mine.get("regions", {}).get(name, [])
+        tag = p.get("region_tag")
+        shown = ", ".join(x[0] for x in regs) + (f" ({tag})" if tag else "") if regs else "None named"
+        cells = f'<button type="button" tabindex="-1" class="c {("t" if tag else "y") if regs else "u"}" data-n="{len(regs)}">{e(shown)}</button>' + cells
+        cells = f'<button type="button" tabindex="-1" class="c {"b" if n_open else "n"}" data-n="{n_open}">{f"{n_open} likely" if n_open else "None spotted" if n_all else "No reports"}<small>{f"{n_all} open issue{'s' if n_all != 1 else ''}" if n_all else ""}</small></button>' + cells
+        reglist = "".join(f"<li><b>{e(a)}</b>: {link(u, w)}</li>" for a, w, u in regs) + (f'<li class="note">{e(p["region_note"])}</li>' if p.get("region_note") else "")
+        reglist = f"<h3>Regions reported working</h3><ul>{reglist}</ul>" if reglist else ""
+        buglist = f'<h3>Known bugs</h3><ul class="watch">{"".join(b[1] for b in mybugs)}</ul>' if mybugs else ""
+        details = "".join(f"<li>{e(cols[c])}: {e(v[2].rstrip("."))}. <b>{e(v[3])}.</b></li>" for c, v in chart.items() if len(v) > 4)
+        details = f"<h3>Recording modes</h3><ul>{details}</ul><h3>Features</h3>" if details else "<h3>Features</h3>" if mybugs or reglist else ""
+        lvl, label, sub, facts = p.get("bricking") or ("", "None found", "", [])
+        if alerts:
+            sub = f"{len(alerts)} new, unchecked"
+            if not lvl: lvl, label = "w", "POSSIBLE REPORT"
+        brick = f'<button type="button" tabindex="-1" class="c brick {lvl or "u"}" data-n="{({"b": 2, "w": 1}).get(lvl, 0)}">{"⚠ " if lvl else ""}{e(label)}{f"<small>{e(sub)}</small>" if sub else ""}</button>'
+        bricklist = f'<div class="danger {lvl}"><h3>⚠ {"Reported bricking" if lvl == "b" else "Bricking warning"}</h3><ul>{"".join(f"<li>{link(u, w)}</li>" for w, u in facts)}</ul></div>' if facts else ""
+        meter = f'<button type="button" tabindex="-1" class="s{n}"><span class="bar" aria-hidden="true">{"".join(f'<i class="{"on" if k <= n else ""}"></i>' for k in SCALE)}</span><b>{n}/5</b></button>' if n in SCALE else '<button type="button" tabindex="-1" class="">?</button>'
+        kind = p.get("chart", {}).get("raw", [""])[0] in ("Tool", "App")
+        rows.append((-(n or 0), kind, name.lower(), f'<details class="p"><summary class="row"><span><b>{e(name.split("/")[0])}</b>{role}<br><small>{version}</small></span>{cells_type}{meter}{brick}{cells}</summary>'
+                     f'<div class="more" data-stage="{e(p.get("stage", ""))}" data-stale="{e(stale)}" data-seen="{e(seen[:10])}" data-issues="{n_all}" data-url="{e("https://github.com/" + name + "/issues")}" data-brick="{e(p.get("brick_state", ""))}" data-for-build="{e(p["version"] if p.get("version") not in (None, "No release") else "")}"><h3>{link("https://github.com/" + name, name)}</h3><div data-for="2">{rate}</div><div data-for="3">{bricklist}{alertlist}</div><div data-for="5">{reglist}</div><div data-for="4">{buglist}</div>{details}<ul>{feats}</ul>'
+                     f'<p class="mute">Newest release: {new} · Last change: {e((d.get("pushed") or "?")[:10])} · Open issues: {e(d.get("open_issues", "?"))}</p></div></details>'))
+    rows = "".join(r[3] for r in sorted(rows))  # safest first, firmware before tools
+    heads = [("Project", "Project", ""), ("Type", "Type", ""), ("Safety", "Safety", ""), ("Reported bricking", "Reported bricking", ""), ("Known bugs", "Known bugs", ""), ("Regions reported working", "Regions reported working", "")] + [(cols[c], short, " g" if c in first else "") for g in groups.values() for c, short in g.items()]
+    head = "".join(f'<span class="h{g}"><button type="button" data-full="{e(full)}">{e(short)}</button></span>' for full, short, g in heads)
+    top = "<span></span>" + "".join(f'<span class="{"g" if i else ""}" style="grid-column:span {len(g) + (0 if i else 5)}">{e(n)}</span>' for i, (n, g) in enumerate(groups.items()))
+    warnings = "".join(f'<li><b>{e(n)}</b>: {link(a["url"], a["title"])} <small>{e(a["date"][:10])}</small><br>“{e(a["quote"])}”</li>' for _, n, a in sorted(warnings, key=lambda x: x[0], reverse=True))
+    warnings = f'<div class="alarm" role="alert"><b>⚠ POSSIBLE NEW BRICKING REPORT</b><p>Found automatically by its wording and not checked yet. Don\'t install anything from this project until you have read it.</p><ul>{warnings}</ul></div>' if warnings else ""
+    sony = (state.get("sony", {}).get("data") or ["?"])[-1]
+    reports = sorted((HERE / "reports").glob("*.md"), reverse=True)[:7]
+    days = load("history.json", [])[:14]
+    heads4 = headlines([p.read_text("utf-8") for p in reports], days, me is not None)
+    news = history(days) if me is None else "".join(f'<details{" open" if i == 0 else ""}><summary>{e(p.stem)}</summary>{markdown(newest_first(p.read_text("utf-8")))}</details>' for i, p in enumerate(reports))
+    fail = f'<div class="stop"><b>{len(errors)} source{"s" if len(errors) != 1 else ""} failed in the last check:</b><ul>' + "".join(f"<li>{e(k)}: {e(v)}</li>" for k, v in errors.items()) + "</ul></div>" if errors else ""
+    cam = mine.get("camera")
+    camera = f'<section class="cam"><h2>{e(cam["title"])}</h2><p><b>{e(cam["verdict"])}</b></p><ul>{"".join(f"<li>{inline(x)}</li>" for x in cam["points"])}</ul></section>' if cam else ""
+    gate = mine.get("gate")
+    gate = checklist(gate | {"reviewed": info.get(gate["project"], {}).get("reviewed", "")}, state) if gate else ""
+    short = "".join(f"<li>{x}</li>" for x in heads4)
+    short = f'<section><h2>News</h2><ul>{short}</ul><p class="foot"><button type="button" id="more">All news</button></p></section><template id="allnews">{news}</template>' if heads4 else ""
+    late = "The daily check may have stopped." if me is None else "Open the Claude app and look at the monitor under Scheduled."
+    intro = "" if me else """<div class="notice"><b>Custom firmware can brick your camera and may void its warranty.</b> This page only tracks public projects. It hosts no firmware and isn't affiliated with Sony or any project listed.</div>"""
+    page = f'''<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="1800">
+<title>α7 IV firmware monitor</title><style>
+:root{{color-scheme:dark;--bg:#121718;--card:#1a2122;--ink:#e6ecec;--mute:#9aa8ab;--line:#2f3a3c;--accent:#5cc7bb;--stop:#ff9c8f;--stop-bg:#33201d}}
+*{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}}
+main{{max-width:2200px;margin:0 auto;padding:14px 16px 40px}}h1{{font-size:1.5rem;margin:0}}h2{{font-size:1.05rem;margin:0 0 8px}}h3{{font-size:.95rem;margin:12px 0 4px}}p{{margin:6px 0}}
+a{{color:var(--accent)}}small,.mute{{color:var(--mute)}}section{{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:14px}}
+header{{display:flex;flex-wrap:wrap;gap:2px 24px;align-items:baseline;justify-content:space-between}}header p{{margin:0;font-size:.9rem}}
+.top{{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin-top:10px}}.top:empty{{display:none}}.top section{{margin:0;padding:12px 16px;font-size:.92rem;line-height:1.4;display:flex;flex-direction:column}}.top h2{{margin:0 0 4px}}.top p{{margin:0 0 4px}}.top ul{{margin:2px 0;padding-left:18px}}.top li{{padding:2px 0}}.top .foot{{margin:auto 0 0;padding-top:6px}}.foot button{{font:inherit;color:var(--accent);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}}
+.gate.wait{{border-color:#f0c674}}.gate.go{{border-color:var(--accent)}}.wait>p>b{{color:#f3d48c}}.top .ticks{{list-style:none;padding:0}}.ticks li{{display:flex;gap:8px;color:var(--ink)}}.ticks li::before{{content:"○";color:#f3d48c}}.ticks .ok::before{{content:"✓";color:var(--accent)}}.ticks small{{white-space:nowrap}}.notice{{background:var(--card);border:1px solid #f0c674;border-radius:10px;padding:10px 16px;margin-top:10px;font-size:.92rem}}
+.wide{{margin-top:12px;padding:12px 16px}}.bar2{{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center}}.bar2 h2,.bar2 p{{margin:0}}.how{{font-size:.9rem;color:var(--mute);margin-left:auto}}.how[open]{{flex-basis:100%;margin:0}}.how p{{max-width:1000px}}
+ul{{margin:6px 0;padding-left:20px}}.watch{{list-style:none;padding:0}}.watch li{{padding:5px 0}}.tag{{display:inline-block;min-width:54px;text-align:center;border:1px solid;border-radius:5px;font-size:.8rem;padding:0 6px}}.open{{color:var(--stop)}}.ok{{color:var(--accent)}}
+.scroll{{overflow-x:auto}}.chart{{min-width:{917 + 108 * len(cols)}px}}.row>:first-child{{position:sticky;left:0;z-index:1;background:var(--card);align-self:stretch;padding-right:8px}}.head>:first-child{{display:flex;align-items:flex-end}}summary.row>:first-child{{padding-left:18px}}summary.row>:first-child::before{{content:"▸";position:absolute;left:0;color:var(--accent)}}.p[open]>summary>:first-child::before{{content:"▾"}}.p[open]>summary>:first-child,summary.row:hover>:first-child{{background:#202a2b}}.groups{{border:0;padding:6px 0 0;font-size:.8rem;font-weight:600;color:var(--accent)}}.groups span:not(:first-child){{text-align:center;border-bottom:2px solid var(--line);padding-bottom:3px}}.row .g{{margin-left:10px}}.alarm{{background:#c81e1e;color:#fff;border:2px solid #ff5a4f;border-radius:10px;padding:12px 18px;margin-top:12px}}.alarm>b{{font-size:1.15rem}}.alarm a,.alarm small{{color:#fff}}.c small{{display:block;font-size:.72rem;color:inherit;opacity:.85}}.brick small{{display:block;font-size:.75rem;font-weight:600;color:inherit}}summary button.c.brick.b{{background:#c81e1e;color:#fff;font-weight:800;box-shadow:inset 0 0 0 2px #ff5a4f}}summary button.c.brick.w{{background:#4a1512;color:#ffb3a9;font-weight:700;border:1px solid #c81e1e}}.danger{{border:2px solid #c81e1e;background:#2d1311;border-radius:6px;padding:2px 14px 8px;margin:12px 0}}.danger.b{{border-color:#ff5a4f;background:#3d1210}}.danger h3{{color:#ff9c8f}}.type{{font-size:.88rem;line-height:1.3}}summary button{{font:inherit;color:inherit;background:none;border:0;padding:4px 0;text-align:left;cursor:pointer;border-radius:5px;min-width:0}}summary button:hover{{outline:2px solid var(--accent);outline-offset:1px}}dialog{{width:min(560px,calc(100vw - 32px));max-height:80vh;overflow:auto;background:var(--card);color:var(--ink);border:1px solid #4a5a5d;border-radius:12px;padding:18px 20px}}dialog::backdrop{{background:rgba(0,0,0,.65)}}dialog h3{{color:var(--mute);font-size:.8rem;margin:14px 0 2px}}dialog p{{margin:3px 0}}dialog h2{{margin:2px 0 10px;font-size:1.2rem}}dialog .c{{display:inline-block;padding:4px 12px}}.x{{float:right;font-size:1.5rem;line-height:1;background:none;border:0;color:var(--mute);cursor:pointer;padding:4px 8px;margin:-6px -8px 0 8px}}.newer{{color:#f3d48c}}.key .c{{display:inline-block;padding:1px 8px;margin-right:4px}}.row{{display:grid;grid-template-columns:195px 120px 115px 165px 95px 190px repeat({len(cols)},minmax(100px,1fr));gap:6px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}}.head{{border:0;padding:4px 0 6px;line-height:1.2;color:var(--mute);font-size:.85rem;font-weight:600;align-items:end}}summary.row{{list-style:none;font-weight:400;cursor:default}}summary.row>:first-child{{cursor:pointer}}summary.row>:first-child:hover b{{color:var(--accent);text-decoration:underline}}summary.row::-webkit-details-marker{{display:none}}summary.row:hover,.p[open]>summary{{background:#202a2b}}
+.head button{{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;line-height:1.2}}.head button:hover,.head .up,.head .down{{color:var(--accent)}}.up::after{{content:" ▲"}}.down::after{{content:" ▼"}}.head button:focus-visible{{outline:2px solid var(--accent)}}
+.c,summary button.c{{text-align:center;border-radius:5px;padding:6px 4px;font-size:.85rem;background:#1e2627;color:var(--mute)}}.head span:nth-child(n+4){{text-align:center}}.c.y,summary button.c.y{{background:#17403b;color:#9be8de}}.c.t,summary button.c.t{{background:#43371a;color:#f3d48c}}.c.b,summary button.c.b{{background:var(--stop-bg);color:var(--stop)}}.c.u,summary button.c.u{{background:none;border:1px dashed var(--line)}}.more{{padding:4px 12px 12px;width:min(760px,calc(100vw - 80px));position:sticky;left:0;box-sizing:border-box}}
+.role{{font-size:.78rem;font-weight:600;color:var(--accent);border:1px solid;border-radius:5px;padding:0 6px;white-space:nowrap}}.bar{{display:inline-flex;gap:3px;margin-right:8px;vertical-align:middle}}.bar i{{width:13px;height:8px;border-radius:2px;background:var(--line)}}.s1,.s2{{--c:var(--stop)}}.s3{{--c:#f0c674}}.s4,.s5{{--c:var(--accent)}}.rate b,.row [class^=s] b{{color:var(--c,var(--mute))}}.bar .on{{background:var(--c)}}
+.stop{{background:var(--stop-bg);border-left:4px solid var(--stop);border-radius:4px;padding:10px 14px;margin-top:14px}}summary{{cursor:pointer;font-weight:600;padding:5px 0}}code{{font:.88em ui-monospace,Menlo,monospace}}a:focus-visible,summary:focus-visible{{outline:2px solid var(--accent);outline-offset:2px}}
+</style></head><body><main>
+<header><h1>α7 IV firmware monitor</h1><p class="mute">Checked <time id="t" datetime="{e(checked)}">{e(checked or "never")}</time> · Sony's latest: {e(sony)}</p></header>
+<div class="stop" id="late" hidden><b>No check in over 36 hours.</b> {late}</div>{warnings}{fail}
+{intro}<div class="top">{gate}{camera}{short}</div>
+<section class="wide"><div class="bar2"><h2>Projects <small>{sum("/" in k for k in state)}</small></h2><p class="mute key"><span class="c y">Working</span> <span class="c t">Partial, untested or buggy</span> <span class="c b">Open bugs</span> <span class="c u">Unknown</span> <span class="c">Not offered</span></p><details class="how"><summary>How to read this</summary><p>Safety runs from 1 (very risky) to 5 (low risk). It weighs whether a mod is permanent, how much it was tested on real cameras, reported failures and how easy it is to undo. These are Claude's judgements from public docs and reports, last reviewed {e(info.get("_checked", "?"))}, not a guarantee. The daily check does not change them.</p><p>A project marked as updated or with a new release has changed since its details were last checked by hand. Click any cell to see what it is and its current state, a project name to expand it, or a heading to sort. The safest projects come first; a third click on another heading goes back to that order. Reported bricking covers any build of that project, from public GitHub reports up to the review date. None found does not mean safe. The version under each name is the one rated. Regions lists only places where a developer or owner reported success; a missing region means no report was found, not that it fails. Scroll sideways for all columns.</p></details></div><div class="scroll"><div class="chart"><div class="row groups">{top}</div><div class="row head">{head}</div>{rows}</div></div></section>
+</main><dialog id="cell" aria-labelledby="cell-h"><button type="button" class="x" aria-label="Close">×</button><small id="cell-p"></small><h2 id="cell-h"></h2><div id="cell-b"></div></dialog><script>
+const t=document.getElementById("t"),d=new Date(t.dateTime);
+if(!isNaN(d)){{const f=()=>{{const h=(Date.now()-d)/36e5;t.title=d.toLocaleString();t.textContent=h<1?"less than an hour ago":h<48?`${{Math.floor(h)}} hour${{h<2?"":"s"}} ago`:`${{Math.floor(h/24)}} days ago`;document.getElementById("late").hidden=h<36}};f();setInterval(f,6e4)}}
+const chart=document.querySelector(".chart"),rows=[...chart.querySelectorAll(".p")],btns=[...chart.querySelectorAll(".head button")];
+let col=2,dir=-1; // safest first
+// Features rank yes, partial, unknown, no; ties go to the bigger number in the cell, such as 7K over 5.7K.
+const val=(r,c)=>{{const x=r.querySelector("summary").children[c],n=parseFloat((x.textContent.match(/[0-9.]+(?=K)/)||[0])[0]);return x.dataset.n?+x.dataset.n:c==0?x.querySelector("b").textContent.toLowerCase():c==1?x.textContent.toLowerCase():c==2?parseFloat(x.textContent)||0:["n","u","t","y"].findIndex(k=>x.classList.contains(k))*100+n}};
+const sort=()=>{{const o=[...rows];if(dir)o.sort((a,b)=>{{const x=val(a,col),y=val(b,col);return dir*(x<y?-1:x>y?1:0)}});chart.append(...o);
+btns.forEach((b,i)=>{{const on=dir&&i==col;b.className=on?(dir>0?"up":"down"):"";b.setAttribute("aria-label",b.dataset.full+(on?(dir>0?", sorted ascending":", sorted descending"):", sort"))}});try{{sessionStorage.order=col+","+dir}}catch{{}}}};
+btns.forEach((b,i)=>b.onclick=()=>{{const first=i>1?-1:1;if(i!=col){{col=i;dir=first}}else if(dir==first||i==2)dir=-dir;else{{col=2;dir=-1}}sort()}});
+try{{const [c,k]=(sessionStorage.order||"").split(",").map(Number);if(btns[c]&&k){{col=c;dir=k}}}}catch{{}}sort();
+const about={json.dumps(info.get("_about", {}), ensure_ascii=False).replace("<", chr(92) + "u003c")},types={json.dumps(info.get("_types", {}), ensure_ascii=False).replace("<", chr(92) + "u003c")};
+const none={{2:"Not rated yet.",3:"No bricking report or developer warning was found in public GitHub issues, comments and docs. That doesn't mean it is safe.",4:"No open issue reads like a bug report about the α7 IV.",5:"No developer or owner report names the region of a camera it worked on. That doesn't mean it fails."}};
+const box=document.getElementById("cell"),body=document.getElementById("cell-b"),para=(x,c)=>{{const p=document.createElement("p");p.textContent=x;if(c)p.className=c;body.append(p)}};
+chart.addEventListener("click",ev=>{{const b=ev.target.closest("summary button");if(!b){{const m=ev.target.closest("summary.row");if(m&&ev.detail&&!m.firstElementChild.contains(ev.target))ev.preventDefault();return}}ev.preventDefault();
+const row=b.closest(".p"),i=[...b.parentNode.children].indexOf(b),k=b.dataset.k,name=row.querySelector(".more h3").textContent;
+document.getElementById("cell-p").textContent=name;document.getElementById("cell-h").textContent=btns[i].dataset.full;body.replaceChildren();
+const more=row.querySelector(".more").dataset,head=x=>{{const h=document.createElement("h3");h.textContent=x;body.append(h)}},end=x=>/[.!?]$/.test(x)?x:x+".";
+const state=(x,note)=>{{head("Current state");if(x){{const p=document.createElement("p"),q=document.createElement("b");q.textContent=end(x);p.append(q," "+(note||""));body.append(p)}}else para(note)}};
+if(k){{const tool=b.textContent=="Tool"||b.textContent=="App",v=document.createElement("span");v.className=b.className.replace(" g","");v.textContent=b.textContent=="–"?"Not offered":b.textContent;body.append(v);
+head("What it is");para(about[k]||"");if(b.dataset.d)para("In this project: "+end(b.dataset.d));
+if(b.dataset.s)state(b.dataset.s,b.dataset.t);
+else if(tool)state("Doesn't apply","This is a "+row.querySelector(".type").textContent.toLowerCase().replace("mac","Mac")+", not firmware, so it adds no recording modes.");
+else if(b.textContent=="–")state("Not offered","The project's public docs don't mention any work on it.");
+else state("Unknown","The project's public docs don't say.")}}
+else{{head("What it is");para({{1:b.textContent+": "+(types[b.textContent]||"not reviewed yet."),2:"How risky this project is to use, from 1 (very risky) to 5 (low risk).",3:"Reports of cameras left stuck or dead by any build of this project, and the developer's own warnings.",4:"Open issues that read like bug reports, plus any closed in the last two weeks. They are picked by title and label, so a few may be wrong or missing. Reports about other cameras are left out.",5:"Regions where a developer or owner says it worked on their camera."}}[i]);
+const src=row.querySelector(`[data-for="${{i}}"]`);let note="";if(src&&src.childElementCount){{const c=src.cloneNode(true);const h=c.querySelector("h3");if(h)h.remove();const z=c.querySelector(".note");if(z){{note=z.textContent;z.remove()}}body.append(...c.childNodes)}}else if(i>1)para(none[i]);
+const open=body.querySelectorAll(".tag.open").length,shut=body.querySelectorAll(".tag.ok").length;
+if(i==1)state("",more.stage||"Not reviewed yet.");
+else if(i==2)state("Rated for "+(more.forBuild||"the version available at the last review"),more.stage);
+else if(i==3)state("",more.brick||(body.querySelector(".danger")?"This is a warning. No report was found of it happening with this project.":more.stage));
+else if(i==4){{state(open?`${{open}} likely bug${{open==1?"":"s"}} among ${{more.issues}} open issue${{more.issues==1?"":"s"}}`:`${{more.issues}} open issue${{more.issues==1?"":"s"}}`,"Checked every day.");const a=document.createElement("a");a.href=more.url;a.textContent="All issues on GitHub";body.append(a)}}
+else state("",note||(src&&src.childElementCount?"No reports from other regions were found.":more.stage))}}
+if(more.stale&&i!=4)para(`${{more.stale}}. This was last checked by hand on ${{more.seen}} and may be out of date.`,"newer");
+box.showModal()}});
+const more=document.getElementById("more");if(more)more.onclick=()=>{{document.getElementById("cell-p").textContent="";document.getElementById("cell-h").textContent="News";body.replaceChildren(document.getElementById("allnews").content.cloneNode(true));box.showModal()}};
+box.onclick=ev=>{{if(ev.target==box||ev.target.className=="x")box.close()}};
+</script></body></html>'''
+    (HERE / ("index.html" if me is None else "dashboard.html")).write_text(page, "utf-8")
+    print("dashboard refreshed")
+
+if __name__ == "__main__":
+    build()

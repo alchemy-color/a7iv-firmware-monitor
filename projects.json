@@ -1,0 +1,1301 @@
+{
+ "_note": "Hand-written from each project's public docs, release notes and issues. Update when a build or its test status changes. safety: 1 (very risky) to 5 (low risk). chart cells: [text, tone, optional detail shown when the row is open]; tones: y yes, t caution or partial, n no, u unknown. regions: [region, what was reported, source link] for reported successes only; region_note adds limits. version: the build rated here (left out: show the newest release); tag: its GitHub release, so the page can point out a newer one. bricking: [b = a camera was reported stuck or bricked, w = the developer warns of it, label, short note, [[what happened, source link]]]; left out when nothing was found. chart cells: [label, tone, what it is here, state, note on the state]; stage: the whole project's state; brick_state: what changed since. _about and _types: plain explanations shown in the cell overlay. _issues: English titles for issues; a title here also counts an issue as a bug, false means it is not one. reviewed: when this entry was last checked by hand; changes and bricking alerts after it are flagged on the page.",
+ "_checked": "2026-12-29",
+ "Erlla/sony-a7m4-custom-firmware": {
+  "type": "Custom firmware",
+  "version": "v0.1.7-alpha2",
+  "tag": "A7M4-ToolKit-v0.1.7-alpha2",
+  "safety": 2,
+  "for": "alpha2",
+  "why": "Permanent install and a test build with open bugs. The stable v0.1.6 (no raw) rates 3: far more widely downloaded, but it can still brick a camera. Not yet confirmed on a European camera.",
+  "bricking": [
+   "b",
+   "1 CAMERA BRICKED",
+   "stuck restarting",
+   [
+    [
+     "An α7 IV owner flashed colour profiles with an AI following this project's guide. The camera got stuck restarting. No outcome found (October, before the current tools).",
+     "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/4#issuecomment-6404396052"
+    ],
+    [
+     "Second-hand: cameras reported bricked after changing the region to add a Chinese font. Never do this.",
+     "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/49"
+    ],
+    [
+     "The developer warns that flashing can permanently brick the camera. No bricking report found that names alpha2.",
+     "https://github.com/Erlla/sony-a7m4-custom-firmware#readme"
+    ]
+   ]
+  ],
+  "features": [
+   "Raw video: CinemaDNG at 2.3K and 3.5K, SRAW from 2.3K to 7K (alpha2)",
+   "Open gate: 3.5K up to 60p, 4K and 5.7K at 24/25p",
+   "Uncropped full-frame 4K 50p/60p",
+   "5.8K oversampled 50p (PAL)",
+   "USB-C SSD recording (alpha2)",
+   "3D LUTs, custom looks and waveform",
+   "ARRI LogC3 and RED Log3G10 (alpha2; developer unsure the log is correct)",
+   "20 fps full-frame bursts and 1/25600 s shutter (alpha2)"
+  ],
+  "chart": {
+   "raw": [
+    "To 7K",
+    "t",
+    "12-bit SRAW from 2.3K to 7K, and uncompressed CinemaDNG at 2.3K and 3.5K",
+    "In testing",
+    "Added in the alpha test builds. The developer warns that an SSD can drop frames and suggests a fast CFexpress card."
+   ],
+   "ssd": [
+    "Yes",
+    "t",
+    "Records to an exFAT SSD; hard drives won't do",
+    "In testing",
+    "Part of the alpha2 test build. The developer measured 5.8K 50p raw writing at up to 943 MB/s."
+   ],
+   "og": [
+    "To 5.7K",
+    "t",
+    "4K and 5.7K at 24 or 25p",
+    "Working, with an open bug",
+    "One user reports 5.7K freezing the camera in v0.1.6. That report is still open."
+   ],
+   "og30": [
+    "–",
+    "n"
+   ],
+   "og60": [
+    "H.264/H.265",
+    "y",
+    "3456×2304 from 24p to 60p",
+    "Working",
+    "Recorded on a camera. Several related bugs were fixed in v0.1.6."
+   ],
+   "ogbig": [
+    "–",
+    "n"
+   ],
+   "alli": [
+    "–",
+    "n"
+   ],
+   "s35": [
+    "–",
+    "n"
+   ],
+   "ff": [
+    "Bug in alpha2",
+    "t",
+    "H.264 or H.265, 10-bit 4:2:2",
+    "Working, with open bugs",
+    "Recorded on a camera, but one user reports it can't be selected in alpha2. An alpha1 report of lower quality when started from photo mode is also open."
+   ],
+   "os4k": [
+    "H.265",
+    "y",
+    "A 5760×3240 sensor area scaled to 4K. Based on xcsilent's work",
+    "Working",
+    "Recorded on a camera."
+   ],
+   "hevc25": [
+    "–",
+    "n"
+   ],
+   "oshd": [
+    "All-Intra",
+    "y",
+    "A 5760×3240 sensor area scaled to HD",
+    "Working, per the developer",
+    "No independent test found."
+   ],
+   "hd35": [
+    "To 60p",
+    "y",
+    "H.264 or H.265, 10-bit 4:2:2, 24p to 60p",
+    "Working, per the developer",
+    "No independent test found."
+   ],
+   "hd100": [
+    "–",
+    "n"
+   ],
+   "lut": [
+    "Both",
+    "y",
+    "16 slots each for JSON looks and .cube 3D LUTs",
+    "Working",
+    "Included in the current releases. 3D LUTs must be made for S-Log3."
+   ]
+  },
+  "regions": [
+   [
+    "China",
+    "the developer's own camera and several owners",
+    "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27"
+   ],
+   [
+    "Hong Kong",
+    "owner report, 9 December",
+    "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-7557553237"
+   ],
+   [
+    "Japan",
+    "listed by the developer",
+    "https://github.com/Erlla/sony-a7m4-custom-firmware#readme"
+   ],
+   [
+    "South Korea",
+    "owner report, 18 November",
+    "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-6976495066"
+   ],
+   [
+    "Canada",
+    "owner report, 11 November",
+    "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-6790195236"
+   ],
+   [
+    "EU",
+    "one owner with three cameras, 22 December; another ran v0.1.3",
+    "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-7933337949"
+   ]
+  ],
+  "region_note": "Owner reports found so far are for earlier builds or don't name one. None names alpha2. The developer guarantees mainland China cameras only.",
+  "region_tag": "not alpha2",
+  "stage": "Very active. v0.1.7-alpha2 is a test build from 26 December, with open bugs. v0.1.6 came out on 18 December.",
+  "brick_state": "The project now has a computer tool that checks and backs up the camera's updater. The outcome for that camera isn't known.",
+  "reviewed": "2026-12-29T20:06:28Z"
+ },
+ "leogenot/sony-a7m4-custom-firmware-open-gate": {
+  "type": "Custom firmware",
+  "version": "Beta 0.2",
+  "tag": "beta-0.2",
+  "safety": 3,
+  "for": "Beta 0.2",
+  "why": "Permanent install. The developer tested open gate in NTSC and PAL on one camera. The alpha builds rate 1: one boot-looped a camera. The new card version is untested.",
+  "bricking": [
+   "b",
+   "1 CAMERA BRICKED",
+   "alpha build",
+   [
+    [
+     "Test build alpha-dci-0.4 left the developer's own α7 IV stuck restarting. No report found that it was recovered.",
+     "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/38#issuecomment-7189932565"
+    ],
+    [
+     "The developer says the alpha builds \"will brick the camera\". Never install one.",
+     "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate/issues/18"
+    ],
+    [
+     "No bricking report found for Beta 0.1 or 0.2, but the developer warns that they can permanently brick the camera.",
+     "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate/releases/tag/beta-0.2"
+    ]
+   ]
+  ],
+  "features": [
+   "Open gate: 4K and 5.7K at 24p NTSC or 25p PAL",
+   "Custom looks (JSON) with English screens",
+   "Extra photo aspect ratios",
+   "FL2 and FL3 looks",
+   "Third-party battery support",
+   "No raw video"
+  ],
+  "chart": {
+   "raw": [
+    "–",
+    "n"
+   ],
+   "ssd": [
+    "–",
+    "n",
+    "Not in the betas",
+    "Needs research",
+    "The roadmap says it needs research before it gets a step."
+   ],
+   "og": [
+    "To 5.7K",
+    "y",
+    "4K and 5.7K, at 24p NTSC or 25p PAL",
+    "Working",
+    "Released in Beta 0.1 on 24 November, and owners report it working. A new version that loads from the memory card has only been tested on a computer."
+   ],
+   "og30": [
+    "–",
+    "n"
+   ],
+   "og60": [
+    "Planned",
+    "t",
+    "Open gate at up to 60p",
+    "Planned",
+    "On the roadmap as a memory card module. It needs helper programs on the camera first, and those aren't ready."
+   ],
+   "ogbig": [
+    "–",
+    "n"
+   ],
+   "alli": [
+    "–",
+    "n"
+   ],
+   "s35": [
+    "–",
+    "n"
+   ],
+   "ff": [
+    "Planned",
+    "t",
+    "Uncropped full-frame 4K at 50 and 60p",
+    "Planned",
+    "On the roadmap as a memory card module. It needs helper programs on the camera first, and those aren't ready."
+   ],
+   "os4k": [
+    "Planned",
+    "t",
+    "The 5.8K oversampled 50p mode",
+    "Planned",
+    "On the roadmap as a memory card module. It needs helper programs on the camera first, and those aren't ready."
+   ],
+   "hevc25": [
+    "–",
+    "n"
+   ],
+   "oshd": [
+    "Planned",
+    "t",
+    "The 5.8K oversampled 50p mode",
+    "Planned",
+    "On the roadmap as a memory card module. It needs helper programs on the camera first, and those aren't ready."
+   ],
+   "hd35": [
+    "Planned",
+    "t",
+    "Full-frame HD from a 3.5K sensor area",
+    "Planned",
+    "On the roadmap as a memory card module. It needs helper programs on the camera first, and those aren't ready."
+   ],
+   "hd100": [
+    "–",
+    "n"
+   ],
+   "lut": [
+    "Looks",
+    "y",
+    "Custom looks from JSON files, with English screens, plus FL2 and FL3",
+    "Working",
+    "In Beta 0.2. 3D LUTs from .cube files are planned."
+   ]
+  },
+  "regions": [
+   [
+    "EU",
+    "the developer's own camera, and an owner who reports Beta 0.1 working without issues",
+    "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/6#issuecomment-7144247115"
+   ]
+  ],
+  "region_note": "Another owner reports four working cameras without naming a region.",
+  "stage": "Beta 0.2 has been the newest release since 25 November. Work has moved to a version that loads features from the memory card.",
+  "brick_state": "The build was withdrawn, and the build tools now refuse the fault that caused it.",
+  "reviewed": "2026-12-29T20:06:28Z"
+ },
+ "xcsilent/a7iv-video-extensions": {
+  "type": "Custom firmware, build it yourself",
+  "version": "Tools v0.21",
+  "tag": "v0.21-release",
+  "safety": 1,
+  "for": "video firmware",
+  "why": "Permanent install that you build yourself. The developer says to use a spare test camera only.",
+  "bricking": [
+   "w",
+   "CAN BRICK",
+   "spare camera only",
+   [
+    [
+     "The developer warns of permanent bricking and says never to install it on a camera you work with.",
+     "https://github.com/xcsilent/a7iv-video-extensions#readme"
+    ]
+   ]
+  ],
+  "features": [
+   "Raw video (SRAW) to a USB-C SSD",
+   "5.8K oversampled 4K and HD at 50p",
+   "Uncropped full-frame 4K 50p/60p",
+   "3.5K open gate at 50p/60p",
+   "S35 4K 3:2 at 50p",
+   "3D LUTs from .cube files",
+   "SRAW Studio desktop app and Android install tool"
+  ],
+  "chart": {
+   "raw": [
+    "To 7K",
+    "y",
+    "12-bit SRAW: 3.5K at 60p, S35 4K at 50 or 60p, 5.8K at 50p and 7K at 30p",
+    "Working, per the developer",
+    "In the current source code. The project shows a 3.5K clip at 50p; no test record was found for 7K."
+   ],
+   "ssd": [
+    "Yes",
+    "y",
+    "Raw video goes straight to an exFAT SSD, with separate WAV sound and gyro data",
+    "Working, per the developer",
+    "In the current source code. 7K needs a drive that sustains about 830 MB/s."
+   ],
+   "og": [
+    "–",
+    "n"
+   ],
+   "og30": [
+    "–",
+    "n"
+   ],
+   "og60": [
+    "H.265",
+    "y",
+    "3456×2304 at 50 or 60p, up to 200 Mbps",
+    "Working",
+    "The developer says recording and playback passed on a camera. Proxies and long recordings are still to be checked."
+   ],
+   "ogbig": [
+    "–",
+    "n"
+   ],
+   "alli": [
+    "–",
+    "n"
+   ],
+   "s35": [
+    "H.265",
+    "y",
+    "3840×2560 at 50p from a 1.4× crop",
+    "Working, per the developer",
+    "Marked as verified on a camera and included in the current source code."
+   ],
+   "ff": [
+    "H.265",
+    "y",
+    "3840×2160 at 50 or 60p, 10-bit",
+    "Working",
+    "Development builds recorded test clips on a camera. The guide advises trying short clips on a spare card first."
+   ],
+   "os4k": [
+    "H.265",
+    "y",
+    "A 5760×3240 sensor area scaled to 4K, with a 1.22× crop",
+    "Working",
+    "The developer recorded a 648-frame clip without errors."
+   ],
+   "hevc25": [
+    "–",
+    "n"
+   ],
+   "oshd": [
+    "H.264",
+    "y",
+    "A 5760×3240 sensor area scaled to HD, with a 1.22× crop",
+    "Working, per the developer",
+    "The documented camera test covers the 4K version of this mode."
+   ],
+   "hd35": [
+    "H.264",
+    "y",
+    "Full-frame HD at 50 or 60p",
+    "Working",
+    "The developer checked all three quality settings on a camera. A long-recording heat test is pending."
+   ],
+   "hd100": [
+    "–",
+    "n"
+   ],
+   "lut": [
+    "LUTs",
+    "y",
+    ".cube 3D LUTs in 16 slots, for monitoring or baked into the video",
+    "Working",
+    "The developer measured the baked-in colors against the original LUTs."
+   ]
+  },
+  "regions": [],
+  "stage": "Active, with updates up to 27 December. The camera firmware is published as source code only.",
+  "reviewed": "2026-12-29T20:06:28Z"
+ },
+ "chengong-art/a7m4-lut-log-shooting": {
+  "type": "Custom firmware, build it yourself",
+  "version": "No release",
+  "safety": 1,
+  "for": "combined build",
+  "why": "Permanent install that you build yourself. Cine EI was tested on a camera, but the full combined build was not.",
+  "bricking": [
+   "w",
+   "CAN BRICK",
+   "no undo promised",
+   [
+    [
+     "The developer calls the install high risk and warns of irreversible hardware risk.",
+     "https://github.com/chengong-art/a7m4-lut-log-shooting#readme"
+    ]
+   ]
+  ],
+  "features": [
+   "Cine EI and Cine EI Quick with dual base ISO 800/3200",
+   "Includes xcsilent's open gate, raw video and LUTs",
+   "Waveform with level overlay",
+   "Screen colour calibration",
+   "Card speed check removed"
+  ],
+  "chart": {
+   "raw": [
+    "Untested",
+    "t",
+    "xcsilent's raw video",
+    "Built, not tested",
+    "Merged from xcsilent's project. The combined build passed offline checks; a camera test is still pending."
+   ],
+   "ssd": [
+    "Untested",
+    "t",
+    "xcsilent's raw recording to an SSD",
+    "Built, not tested",
+    "Merged from xcsilent's project. The combined build passed offline checks; a camera test is still pending."
+   ],
+   "og": [
+    "–",
+    "n"
+   ],
+   "og30": [
+    "–",
+    "n"
+   ],
+   "og60": [
+    "Untested",
+    "t",
+    "xcsilent's 3.5K open gate",
+    "Built, not tested",
+    "Merged from xcsilent's project. The combined build passed offline checks; a camera test is still pending."
+   ],
+   "ogbig": [
+    "–",
+    "n"
+   ],
+   "alli": [
+    "–",
+    "n"
+   ],
+   "s35": [
+    "Untested",
+    "t",
+    "xcsilent's S35 3:2 mode",
+    "Built, not tested",
+    "Merged from xcsilent's project. The combined build passed offline checks; a camera test is still pending."
+   ],
+   "ff": [
+    "Untested",
+    "t",
+    "xcsilent's uncropped 4K",
+    "Built, not tested",
+    "Merged from xcsilent's project. The combined build passed offline checks; a camera test is still pending."
+   ],
+   "os4k": [
+    "Untested",
+    "t",
+    "xcsilent's 5.8K to 4K mode",
+    "Built, not tested",
+    "Merged from xcsilent's project. The combined build passed offline checks; a camera test is still pending."
+   ],
+   "hevc25": [
+    "–",
+    "n"
+   ],
+   "oshd": [
+    "Untested",
+    "t",
+    "xcsilent's 5.8K to HD mode",
+    "Built, not tested",
+    "Merged from xcsilent's project. The combined build passed offline checks; a camera test is still pending."
+   ],
+   "hd35": [
+    "Untested",
+    "t",
+    "xcsilent's 3.5K to HD mode",
+    "Built, not tested",
+    "Merged from xcsilent's project. The combined build passed offline checks; a camera test is still pending."
+   ],
+   "hd100": [
+    "–",
+    "n"
+   ],
+   "lut": [
+    "Untested",
+    "t",
+    "xcsilent's 3D LUTs, plus this project's Cine EI",
+    "Built, not tested",
+    "Merged from xcsilent's project. The combined build passed offline checks; a camera test is still pending."
+   ]
+  },
+  "regions": [
+   [
+    "China",
+    "the developer's own camera, Cine EI only",
+    "https://github.com/chengong-art/a7m4-lut-log-shooting#readme"
+   ]
+  ],
+  "region_tag": "Cine EI only",
+  "region_note": "The combined build has not been tried on a camera.",
+  "stage": "Cine EI works on a camera. The full combined build is awaiting its first camera test.",
+  "reviewed": "2026-12-29T20:06:28Z"
+ },
+ "Max-Sum/a7iv-experiments": {
+  "type": "Temporary patches",
+  "version": "No release",
+  "safety": 3,
+  "for": "RAM patches",
+  "why": "Nothing is installed: a cold boot undoes it. These are experiments, though, and one design made the camera restart. Most clips tested were only seconds long.",
+  "features": [
+   "4K open gate at 30p, 10-bit (14-minute test)",
+   "Larger open gate at 30p, up to 7K (short tests; needs Erlla 0.1.5)",
+   "1080p 100p 10-bit (PAL)",
+   "In-camera playback of open gate clips",
+   "Frame rate switching (in progress)"
+  ],
+  "chart": {
+   "raw": [
+    "–",
+    "n"
+   ],
+   "ssd": [
+    "–",
+    "n"
+   ],
+   "og": [
+    "–",
+    "n"
+   ],
+   "og30": [
+    "4K",
+    "y",
+    "3840×2560 in H.264, 8 or 10-bit. 5K also ran in short clips",
+    "Working",
+    "A 14-minute 4K clip recorded without errors. Longer 5K recording is untested."
+   ],
+   "og60": [
+    "–",
+    "n"
+   ],
+   "ogbig": [
+    "To 7K, short",
+    "t",
+    "5.7K to 7008×4672 at 30p. It needs Erlla v0.1.5 and Wi-Fi access to the camera",
+    "In testing",
+    "Only clips of about 4 to 6 seconds have been recorded."
+   ],
+   "alli": [
+    "–",
+    "n"
+   ],
+   "s35": [
+    "–",
+    "n"
+   ],
+   "ff": [
+    "Planned",
+    "t",
+    "A patch for the camera's own 4K 50/60p menu entry",
+    "Researched only",
+    "No patch has been built or run on a camera."
+   ],
+   "os4k": [
+    "–",
+    "n"
+   ],
+   "hevc25": [
+    "–",
+    "n"
+   ],
+   "oshd": [
+    "–",
+    "n"
+   ],
+   "hd35": [
+    "–",
+    "n"
+   ],
+   "hd100": [
+    "H.264",
+    "t",
+    "4:2:2 at 100 Mbps",
+    "In testing",
+    "Recorded in clips of about 6 seconds. ArcaneLantern has adopted it for version 0.3.2 of its Patch Kit."
+   ],
+   "lut": [
+    "–",
+    "n"
+   ]
+  },
+  "regions": [],
+  "stage": "Ongoing experiments. There is no finished release.",
+  "reviewed": "2026-12-29T20:06:28Z"
+ },
+ "ArcaneLantern/arcane-lantern-patch-kit": {
+  "type": "Start-up loader",
+  "version": "v0.3.1",
+  "safety": 2,
+  "for": "start-up loader",
+  "why": "The loader is a permanent install, proven on few cameras. An earlier start-up loader left one camera restarting endlessly. The app's temporary patches are safer.",
+  "bricking": [
+   "b",
+   "1 CAMERA BRICKED",
+   "an FX2, earlier loader",
+   [
+    [
+     "An untested early start-up loader left an FX2 restarting endlessly, beyond the reach of USB. The project says it \"cost a camera\". Later loaders are built to remove themselves.",
+     "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/blob/HEAD/loader/RULES.md"
+    ]
+   ]
+  ],
+  "features": [
+   "One app for several Sony cameras",
+   "Temporary open gate, recording format and noise reduction patches",
+   "Start-up loader that applies patches from a card",
+   "Try in memory before installing"
+  ],
+  "chart": {
+   "raw": [
+    "–",
+    "n"
+   ],
+   "ssd": [
+    "–",
+    "n"
+   ],
+   "og": [
+    "Yes",
+    "t",
+    "An Open Gate menu loaded from the memory card",
+    "In testing",
+    "The patches loaded from the card on an α7 IV in December. The recorded clip on file came from an FX30. The guide warns that hot pixels can show."
+   ],
+   "og30": [
+    "–",
+    "n"
+   ],
+   "og60": [
+    "–",
+    "n"
+   ],
+   "ogbig": [
+    "–",
+    "n"
+   ],
+   "alli": [
+    "–",
+    "n"
+   ],
+   "s35": [
+    "–",
+    "n"
+   ],
+   "ff": [
+    "–",
+    "n"
+   ],
+   "os4k": [
+    "–",
+    "n"
+   ],
+   "hevc25": [
+    "Untested",
+    "t",
+    "The temporary kit's H.265 option",
+    "Built, not tested",
+    "Not tried on an α7 IV."
+   ],
+   "oshd": [
+    "–",
+    "n"
+   ],
+   "hd35": [
+    "–",
+    "n"
+   ],
+   "hd100": [
+    "Next version",
+    "t",
+    "An HD 10-bit (100p) entry in the Open Gate menu, based on Max-Sum's work",
+    "Planned",
+    "Already in the development branch for 0.3.2."
+   ],
+   "lut": [
+    "–",
+    "n"
+   ]
+  },
+  "regions": [],
+  "stage": "Early app. Loader 1.9 runs installed on an α7 IV, an FX30 and an FX3. Version 0.3.2 is in progress.",
+  "brick_state": "The loader now follows strict safety rules and removes itself after two failed starts. No later bricking report was found.",
+  "reviewed": "2026-12-29T20:06:28Z"
+ },
+ "ArcaneLantern/a7iv-open-gate-test": {
+  "type": "Temporary patches",
+  "version": "Kit 2.6",
+  "safety": 4,
+  "for": "temporary kit",
+  "why": "Nothing is installed and a cold boot normally undoes it. One setting used for sizes above 4K can survive a battery pull and must be cleared from a computer.",
+  "features": [
+   "Open gate: 4K and 5.7K",
+   "Larger open gate sizes up to 6528x4288 at 25p (PAL; not tried on an α7 IV)",
+   "All-Intra 5.7K at 24p",
+   "H.265 at 25p for PAL (not tried on an α7 IV)",
+   "6.9K mode for 1.6x anamorphic lenses",
+   "Movie noise reduction off",
+   "Works from Mac, Windows or Android"
+  ],
+  "chart": {
+   "raw": [
+    "–",
+    "n"
+   ],
+   "ssd": [
+    "–",
+    "n"
+   ],
+   "og": [
+    "To 5.7K",
+    "y",
+    "H.265 at 24p (NTSC) or H.264 at 25p (PAL). 5.7K runs at 300 Mbps",
+    "Working",
+    "Used on several cameras. The 5.7K step was rewritten in kit 2.5, and that version is marked as not yet run on a camera."
+   ],
+   "og30": [
+    "–",
+    "n",
+    "The kit covers 24 and 25p",
+    "Not offered",
+    "The docs say 30p isn't set up."
+   ],
+   "og60": [
+    "–",
+    "n"
+   ],
+   "ogbig": [
+    "To 6.5K",
+    "t",
+    "Up to 6528×4288 in H.264 at 25p, 300 Mbps",
+    "In testing",
+    "It worked on a PAL FX2 but hasn't been tried on an α7 IV."
+   ],
+   "alli": [
+    "5.7K at 24p",
+    "t",
+    "H.264, or H.265 at about 325 Mbps. Needs a V90 card",
+    "In testing",
+    "5.7K ran at 24p on an α7 IV. 4K and PAL 25p haven't been tried."
+   ],
+   "s35": [
+    "–",
+    "n"
+   ],
+   "ff": [
+    "–",
+    "n"
+   ],
+   "os4k": [
+    "–",
+    "n"
+   ],
+   "hevc25": [
+    "140 Mbps",
+    "t",
+    "10-bit 4:2:2",
+    "In testing",
+    "It ran on a PAL FX2 on 28 November but hasn't been run on an α7 IV."
+   ],
+   "oshd": [
+    "–",
+    "n"
+   ],
+   "hd35": [
+    "–",
+    "n"
+   ],
+   "hd100": [
+    "–",
+    "n"
+   ],
+   "lut": [
+    "–",
+    "n"
+   ]
+  },
+  "regions": [
+   [
+    "EU",
+    "an owner ran the kit on 6.02 without issue",
+    "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/6#issuecomment-7139313661"
+   ]
+  ],
+  "region_note": "A Swiss owner's camera refused kit 2.0 before anything was written (issue 19, open).",
+  "stage": "In regular use, and updated often. Some options have only been tested on a computer.",
+  "reviewed": "2026-12-29T20:06:28Z"
+ },
+ "zyh00127/a7m4-og2": {
+  "type": "Custom firmware",
+  "version": "v1.0.0",
+  "tag": "v1.0.0-og2",
+  "safety": 2,
+  "for": "v1.0.0",
+  "why": "Permanent install, tested by its developer on one camera only.",
+  "bricking": [
+   "w",
+   "CAN BRICK",
+   "developer warning",
+   [
+    [
+     "The developer warns that installing it can permanently brick the camera.",
+     "https://github.com/zyh00127/a7m4-og2#readme"
+    ]
+   ]
+  ],
+  "features": [
+   "Open gate: 4K and 5.7K",
+   "16 custom looks",
+   "Extra photo aspect ratios",
+   "FL2 and FL3 looks",
+   "Third-party battery support",
+   "No raw video"
+  ],
+  "chart": {
+   "raw": [
+    "–",
+    "n"
+   ],
+   "ssd": [
+    "–",
+    "n"
+   ],
+   "og": [
+    "To 5.7K",
+    "y",
+    "4K at 3840×2560 and 5.7K at 5760×3840, about 300 Mbps",
+    "Working",
+    "Released as v1.0.0 on 5 December, after several days of recording on the developer's one camera."
+   ],
+   "og30": [
+    "–",
+    "n"
+   ],
+   "og60": [
+    "–",
+    "n"
+   ],
+   "ogbig": [
+    "–",
+    "n"
+   ],
+   "alli": [
+    "–",
+    "n"
+   ],
+   "s35": [
+    "–",
+    "n"
+   ],
+   "ff": [
+    "–",
+    "n",
+    "Uncropped 4K 60p",
+    "Not offered",
+    "The docs say it isn't included."
+   ],
+   "os4k": [
+    "–",
+    "n"
+   ],
+   "hevc25": [
+    "–",
+    "n"
+   ],
+   "oshd": [
+    "–",
+    "n"
+   ],
+   "hd35": [
+    "–",
+    "n"
+   ],
+   "hd100": [
+    "–",
+    "n"
+   ],
+   "lut": [
+    "Looks",
+    "y",
+    "16 custom looks with a strength setting, plus FL2 and FL3",
+    "Working",
+    "Carried over from Erlla v0.1.3."
+   ]
+  },
+  "regions": [
+   [
+    "China",
+    "the developer's own camera, over several days",
+    "https://github.com/zyh00127/a7m4-og2#readme"
+   ]
+  ],
+  "stage": "Released once, as v1.0.0 on 5 December, with no changes since.",
+  "reviewed": "2026-12-29T20:06:28Z"
+ },
+ "Sumu559/sony-a7m4-tool-mac": {
+  "type": "Mac unlock tool",
+  "version": "v1.03",
+  "tag": "v1.03-mac",
+  "safety": 3,
+  "for": "version 1.03",
+  "why": "Changes the camera's updater, after backing it up. The developer tested the full process on a camera, but the Continue button bug is unfixed. Version 1.04 rates 2: its writing step is untested.",
+  "bricking": [
+   "w",
+   "CAN BRICK",
+   "developer warning",
+   [
+    [
+     "The developer warns that installing it can permanently brick the camera.",
+     "https://github.com/Sumu559/sony-a7m4-tool-mac#readme"
+    ]
+   ]
+  ],
+  "features": [
+   "Unlocks the updater from an Apple Silicon Mac",
+   "Backs up and checks the updater first",
+   "Read-only connection check",
+   "Not firmware: adds no video modes"
+  ],
+  "chart": {
+   "raw": [
+    "Tool",
+    "n"
+   ],
+   "ssd": [
+    "Tool",
+    "n"
+   ],
+   "og": [
+    "Tool",
+    "n"
+   ],
+   "og30": [
+    "Tool",
+    "n"
+   ],
+   "og60": [
+    "Tool",
+    "n"
+   ],
+   "ogbig": [
+    "Tool",
+    "n"
+   ],
+   "alli": [
+    "Tool",
+    "n"
+   ],
+   "s35": [
+    "Tool",
+    "n"
+   ],
+   "ff": [
+    "Tool",
+    "n"
+   ],
+   "os4k": [
+    "Tool",
+    "n"
+   ],
+   "hevc25": [
+    "Tool",
+    "n"
+   ],
+   "oshd": [
+    "Tool",
+    "n"
+   ],
+   "hd35": [
+    "Tool",
+    "n"
+   ],
+   "hd100": [
+    "Tool",
+    "n"
+   ],
+   "lut": [
+    "Tool",
+    "n"
+   ]
+  },
+  "regions": [],
+  "stage": "Version 1.03 was tested on a camera. Version 1.04 is out, but its writing step is untested.",
+  "reviewed": "2026-12-29T20:06:28Z"
+ },
+ "happyfrog2026/alpha-recovery-tools": {
+  "type": "Recovery tool",
+  "safety": 3,
+  "for": "restore",
+  "why": "Tested on a real α7 IV, and backing up is lower risk. Restoring rewrites the camera's storage, so use it only when needed. It needs special hardware.",
+  "features": [
+   "Full camera backup and restore",
+   "Recovery for cameras that won't start",
+   "Mac and Windows apps",
+   "Needs a Multi-port adapter",
+   "Not firmware: adds no video modes"
+  ],
+  "chart": {
+   "raw": [
+    "Tool",
+    "n"
+   ],
+   "ssd": [
+    "Tool",
+    "n"
+   ],
+   "og": [
+    "Tool",
+    "n"
+   ],
+   "og30": [
+    "Tool",
+    "n"
+   ],
+   "og60": [
+    "Tool",
+    "n"
+   ],
+   "ogbig": [
+    "Tool",
+    "n"
+   ],
+   "alli": [
+    "Tool",
+    "n"
+   ],
+   "s35": [
+    "Tool",
+    "n"
+   ],
+   "ff": [
+    "Tool",
+    "n"
+   ],
+   "os4k": [
+    "Tool",
+    "n"
+   ],
+   "hevc25": [
+    "Tool",
+    "n"
+   ],
+   "oshd": [
+    "Tool",
+    "n"
+   ],
+   "hd35": [
+    "Tool",
+    "n"
+   ],
+   "hd100": [
+    "Tool",
+    "n"
+   ],
+   "lut": [
+    "Tool",
+    "n"
+   ]
+  },
+  "regions": [],
+  "stage": "Active, with v0.5.3 released on 27 December.",
+  "reviewed": "2026-12-29T20:06:28Z"
+ },
+ "_columns": {
+  "raw": "Raw video",
+  "ssd": "USB SSD",
+  "og": "Open gate 24/25p",
+  "og30": "Open gate 30p",
+  "og60": "3.5K open gate 50/60p",
+  "ogbig": "Open gate above 5.7K",
+  "alli": "Open gate All-Intra",
+  "s35": "S35 4K 3:2 50p (PAL)",
+  "ff": "Full-frame 4K 50/60p",
+  "os4k": "5.8K to 4K 50p (PAL)",
+  "hevc25": "4K 25p H.265 (PAL)",
+  "oshd": "5.8K to HD 50p (PAL)",
+  "hd35": "3.5K to HD",
+  "hd100": "1080p 100p 10-bit (PAL)",
+  "lut": "LUTs / looks"
+ },
+ "_about": {
+  "raw": "The largest unprocessed video the project records. Files are big and need developing on a computer.",
+  "ssd": "Recording straight to a drive on the USB-C port instead of the memory card.",
+  "og": "Video from the whole 3:2 sensor instead of a 16:9 slice, at cinema and PAL frame rates.",
+  "og30": "Whole-sensor 3:2 video at 30 frames per second.",
+  "og60": "Whole-sensor 3:2 video at 3.5K, fast enough for slow motion.",
+  "ogbig": "Whole-sensor sizes larger than 5.7K, close to the sensor's 7K width.",
+  "alli": "Open gate where every frame is stored whole. Files are larger but easier to edit.",
+  "s35": "3:2 4K from the smaller Super 35 area of the sensor, at 50p.",
+  "ff": "4K at 50 or 60p from the full sensor width. Sony's own 4K 60p crops the picture.",
+  "os4k": "4K 50p made from a 5.8K sensor area for a sharper picture.",
+  "hevc25": "4K at 25p in H.265.",
+  "oshd": "HD 50p made from a 5.8K sensor area.",
+  "hd35": "HD made from a 3.5K sensor area.",
+  "hd100": "1080p at 100p in 10-bit color.",
+  "lut": "LUTs and looks change color and contrast in the camera or app."
+ },
+ "_types": {
+  "Custom firmware": "Replaces the camera's firmware. It stays until you install another version.",
+  "Custom firmware, build it yourself": "Replaces the camera's firmware. No ready-made file is offered: you build it from Sony's 6.02 on a computer.",
+  "Temporary patches": "Changes the camera's memory only. A cold boot normally undoes it.",
+  "Start-up loader": "A small program installed on the camera that applies patches from the memory card each time it starts.",
+  "Phone app": "Runs on a phone and installs nothing on the camera.",
+  "Recovery tool": "Backs up and restores the camera's storage. It adds no video modes.",
+  "Mac unlock tool": "Prepares the camera's updater to accept custom firmware. It adds no video modes."
+ },
+ "_issues": {
+  "Erlla/sony-a7m4-custom-firmware#127": "Alpha2: double exposure is hard to trigger",
+  "Erlla/sony-a7m4-custom-firmware#126": "Alpha2: full-frame 4K can't be selected",
+  "Erlla/sony-a7m4-custom-firmware#121": "Alpha1: full-frame 4K loses quality when started from photo mode",
+  "Erlla/sony-a7m4-custom-firmware#114": "Full-frame 4K turns into S35 4K after using S&Q",
+  "Erlla/sony-a7m4-custom-firmware#112": "Alpha1: the level disappears while recording with the waveform on",
+  "Erlla/sony-a7m4-custom-firmware#111": "Alpha1: turning raw video off changes the format to XAVC S 4K",
+  "Erlla/sony-a7m4-custom-firmware#103": "v0.1.6: 5.7K open gate at 24p or 25p freezes the camera (one user)",
+  "Erlla/sony-a7m4-custom-firmware#96": "v0.1.6: faster burst shooting has no effect (one user)",
+  "Erlla/sony-a7m4-custom-firmware#93": "v0.1.6: playback of S-Log3 video doesn't show the LUT",
+  "Erlla/sony-a7m4-custom-firmware#68": "v0.1.4: format changes don't apply and the record button does nothing",
+  "Erlla/sony-a7m4-custom-firmware#56": "Bursts with FL2 or a custom LUT can freeze for a few seconds",
+  "Erlla/sony-a7m4-custom-firmware#50": "Custom shutter sounds are lost after formatting",
+  "Erlla/sony-a7m4-custom-firmware#42": "Windows tool stops with an error when restoring normal USB",
+  "Sumu559/sony-a7m4-tool-mac#1": "Version 1.03: Continue button fails after a connection problem",
+  "ArcaneLantern/a7iv-open-gate-test#40": "Remaining recording time is wrong in open gate",
+  "ArcaneLantern/a7iv-open-gate-test#32": "Big 6 home screen gets stuck",
+  "ArcaneLantern/a7iv-open-gate-test#18": "Hot pixels in open gate video",
+  "ArcaneLantern/a7iv-open-gate-test#19": "4K open gate refused on a Swiss camera (kit 2.0)",
+  "ArcaneLantern/arcane-lantern-patch-kit#54": "Start-up loader removes itself after the camera is off for days",
+  "ArcaneLantern/arcane-lantern-patch-kit#23": "Loader safety rule fails when the camera's storage is full",
+  "ArcaneLantern/arcane-lantern-patch-kit#24": "Loader safety rule gap after a cold boot",
+  "ArcaneLantern/arcane-lantern-patch-kit#25": "Loader safety rule isn't fully enforced",
+  "Erlla/sony-a7m4-custom-firmware#97": "Custom LUTs can't be imported again after clearing them",
+  "Erlla/sony-a7m4-custom-firmware#91": "3.5K open gate clips don't play back in photo mode",
+  "Erlla/sony-a7m4-custom-firmware#89": "v0.1.6 beta 3: LUT preview shows the wrong colors in Log mode",
+  "Erlla/sony-a7m4-custom-firmware#87": "v0.1.6 beta 2: camera freezes after a few shots with auto review on",
+  "Erlla/sony-a7m4-custom-firmware#86": "v0.1.6 beta 2: 5.7K open gate clips don't show in playback",
+  "Erlla/sony-a7m4-custom-firmware#85": "v0.1.6 beta 2: wrong picture shape after leaving open gate",
+  "Erlla/sony-a7m4-custom-firmware#83": "v0.1.6 beta 2: burst shooting can freeze the camera",
+  "Erlla/sony-a7m4-custom-firmware#82": "Memory recall restores 4K instead of 3.5K open gate",
+  "Erlla/sony-a7m4-custom-firmware#78": "PAL: colors go wrong when switching from MR3 to Auto",
+  "Erlla/sony-a7m4-custom-firmware#76": "Recording from photo mode freezes or fails with full-frame 4K or open gate",
+  "Erlla/sony-a7m4-custom-firmware#60": "Mode dial sometimes stops responding during interval shooting",
+  "ArcaneLantern/arcane-lantern-patch-kit#13": "α7 IV: only 9 of 10 card modules were applied"
+ },
+ "_groups": {
+  "Overview": {},
+  "Raw video": {
+   "raw": "Resolution",
+   "ssd": "USB SSD"
+  },
+  "Open gate and 3:2": {
+   "og": "24/25p",
+   "og30": "30p",
+   "og60": "3.5K 50/60p",
+   "ogbig": "Above 5.7K",
+   "alli": "All-Intra",
+   "s35": "S35 4K 50p (PAL)"
+  },
+  "4K": {
+   "ff": "Full-frame 50/60p",
+   "os4k": "From 5.8K 50p (PAL)",
+   "hevc25": "H.265 25p (PAL)"
+  },
+  "HD": {
+   "oshd": "From 5.8K 50p (PAL)",
+   "hd35": "From 3.5K",
+   "hd100": "100p 10-bit (PAL)"
+  },
+  "Color": {
+   "lut": "LUTs / looks"
+  }
+ },
+ "Hearts-Ace/lutgo-mobile": {
+  "type": "Phone app",
+  "safety": 4,
+  "for": "phone app",
+  "why": "It doesn't install anything on the camera. It is a new beta and its source code isn't published, so its privacy claims can't be checked. Use with custom firmware isn't documented.",
+  "features": [
+   "Transfers photos by USB-C, Wi-Fi or FTP; the developer lists the α7 IV on version 4.0 or later",
+   "Develops ARW and DNG photos on the phone",
+   "Applies looks and LUTs, with adjustable strength",
+   "Exports JPEG, HEIF and PNG",
+   "iPhone and Android betas, with English menus",
+   "No raw video support mentioned"
+  ],
+  "chart": {
+   "raw": [
+    "App",
+    "n"
+   ],
+   "ssd": [
+    "App",
+    "n"
+   ],
+   "og": [
+    "App",
+    "n"
+   ],
+   "og30": [
+    "App",
+    "n"
+   ],
+   "og60": [
+    "App",
+    "n"
+   ],
+   "ogbig": [
+    "App",
+    "n"
+   ],
+   "alli": [
+    "App",
+    "n"
+   ],
+   "s35": [
+    "App",
+    "n"
+   ],
+   "ff": [
+    "App",
+    "n"
+   ],
+   "os4k": [
+    "App",
+    "n"
+   ],
+   "hevc25": [
+    "App",
+    "n"
+   ],
+   "oshd": [
+    "App",
+    "n"
+   ],
+   "hd35": [
+    "App",
+    "n"
+   ],
+   "hd100": [
+    "App",
+    "n"
+   ],
+   "lut": [
+    "Photos only",
+    "t",
+    "Looks and LUTs for photos on the phone, with adjustable strength",
+    "In beta",
+    "Available in the iPhone and Android test versions."
+   ]
+  },
+  "regions": [],
+  "stage": "In beta on iPhone and Android, with frequent updates.",
+  "reviewed": "2026-12-29T20:06:28Z"
+ }
+}

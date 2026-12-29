@@ -1,0 +1,1682 @@
+{
+ "chengong-art/a7m4-lut-log-shooting": {
+  "checked": "2026-12-29T20:29:31Z",
+  "data": {
+   "releases": {},
+   "archived": false,
+   "pushed": "2026-12-23T08:04:18Z",
+   "open_issues": 0,
+   "url": "https://github.com/chengong-art/a7m4-lut-log-shooting",
+   "issues": {},
+   "brick_seen": [],
+   "alerts": [],
+   "europe": []
+  }
+ },
+ "xcsilent/a7iv-video-extensions": {
+  "checked": "2026-12-29T20:29:31Z",
+  "data": {
+   "releases": {
+    "v0.21-release": {
+     "name": "A7IV Companion Tools — USB Toolbox v0.21 & SRAW Studio v0.11",
+     "url": "https://github.com/xcsilent/a7iv-video-extensions/releases/tag/v0.21-release",
+     "prerelease": false,
+     "published": "2026-12-27T08:18:35Z",
+     "body_sha": "ed1ef0c1c1c69c723914e15598cba48abc79f9201653ebe5ce92b37bac745717",
+     "assets": {
+      "A7IV-USB-Tool-v0.21-release.apk": [
+       1790797,
+       "sha256:6ab9e46823db410706526d02bf298d438d791384bdf58af80b66c488e4c7eee9",
+       "2026-12-27T08:18:40Z"
+      ],
+      "SRAW-Studio-v0.11-windows-x64.zip": [
+       10351556,
+       "sha256:254844bd748623c18bf6b36901b2827e5742dfbb6fdb653a9f950d007bd3f5e2",
+       "2026-12-27T08:18:38Z"
+      ]
+     }
+    },
+    "v0.2-release": {
+     "name": "A7IV Companion Tools — USB Toolbox v0.2 & SRAW Studio v0.1",
+     "url": "https://github.com/xcsilent/a7iv-video-extensions/releases/tag/v0.2-release",
+     "prerelease": false,
+     "published": "2026-12-17T06:22:51Z",
+     "body_sha": "6d27066e08a4f3121550a13d1fbff573aef8a85f00c4f5a12238c409c5c11fce",
+     "assets": {
+      "A7IV-USB-Tool-v0.2-release.apk": [
+       1790477,
+       "sha256:b900203382f193698498cc824472438968c22767be4cd6f09cc64b858583af16",
+       "2026-12-17T06:22:53Z"
+      ],
+      "SRAW-Studio-v0.1-windows-x64.zip": [
+       10334819,
+       "sha256:5e0e25e872769780d4d1e8177fe22eb40d23934747bb4b5871d78a0003c546dd",
+       "2026-12-21T13:58:34Z"
+      ]
+     }
+    },
+    "v0.1-release": {
+     "name": "A7IV USB Toolbox v0.1",
+     "url": "https://github.com/xcsilent/a7iv-video-extensions/releases/tag/v0.1-release",
+     "prerelease": false,
+     "published": "2026-12-15T01:48:53Z",
+     "body_sha": "ae605537ed9a2b90f107859541beeee6b29f00d205c1ddcf27ac29b19917bb76",
+     "assets": {
+      "A7IV-USB-Tool-v0.1-release.apk": [
+       1791117,
+       "sha256:8c38ba279f708076f62322557993b5cbcef526a67c5c379e93c69f1d941d4b29",
+       "2026-12-15T01:48:56Z"
+      ]
+     }
+    }
+   },
+   "archived": false,
+   "pushed": "2026-12-27T08:18:34Z",
+   "open_issues": 2,
+   "url": "https://github.com/xcsilent/a7iv-video-extensions",
+   "issues": {
+    "3": {
+     "title": "USB Toolbox v0.2：6.02 机身分区为 cnflasha2 / cnflasha8，一键备份仅备份 p1",
+     "url": "https://github.com/xcsilent/a7iv-video-extensions/issues/3",
+     "state": "open",
+     "updated": "2026-12-24T06:28:37Z",
+     "bug": false
+    },
+    "2": {
+     "title": "太好用了安卓手机刷成功！",
+     "url": "https://github.com/xcsilent/a7iv-video-extensions/issues/2",
+     "state": "open",
+     "updated": "2026-12-24T06:34:11Z",
+     "bug": false
+    }
+   },
+   "brick_seen": [],
+   "alerts": [],
+   "europe": []
+  }
+ },
+ "leogenot/sony-a7m4-custom-firmware-open-gate": {
+  "checked": "2026-12-29T20:29:31Z",
+  "data": {
+   "releases": {
+    "beta-0.2": {
+     "name": "Beta 0.2: open gate plus English Custom LUT screens (NTSC and PAL)",
+     "url": "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate/releases/tag/beta-0.2",
+     "prerelease": false,
+     "published": "2026-11-25T19:56:31Z",
+     "body_sha": "a36c0c5f27d90f4942537b6a9e765325d0c7788a3a973696d6a08013145175e7",
+     "assets": {
+      "BODYDATA.DAT": [
+       757480856,
+       "sha256:52314214a75585b08534a458e53e10d1620dcf1b3c794801bc8d489f4e59ce50",
+       "2026-11-25T19:56:30Z"
+      ],
+      "verification.json": [
+       86256,
+       "sha256:b64a0546eb670752e1497a21497ca91cf421e444237ab4f43669453d4115e981",
+       "2026-11-25T19:54:31Z"
+      ]
+     }
+    },
+    "beta-0.1": {
+     "name": "Beta 0.1: open gate working in firmware (NTSC and PAL)",
+     "url": "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate/releases/tag/beta-0.1",
+     "prerelease": false,
+     "published": "2026-11-24T19:55:48Z",
+     "body_sha": "41c97576998b81a9e49c8af6575560c03b2c4437de29721eda221ed78a1e6c53",
+     "assets": {
+      "BODYDATA.DAT": [
+       757480856,
+       "sha256:5ae4dc9e09d2f6eaee6ac84f3990dde2f7bdcd137a07d32341957d389b521a86",
+       "2026-11-24T19:55:47Z"
+      ],
+      "verification.json": [
+       85304,
+       "sha256:83fd7afa6459cac83c0beb3f7d9b17cabd19c95e69769b4c87d1aef59e239cf0",
+       "2026-11-24T19:55:15Z"
+      ]
+     }
+    }
+   },
+   "archived": false,
+   "pushed": "2026-12-29T19:56:38Z",
+   "open_issues": 4,
+   "url": "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate",
+   "issues": {
+    "20": {
+     "title": "Feature Request",
+     "url": "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate/issues/20",
+     "state": "open",
+     "updated": "2026-12-09T07:27:46Z",
+     "bug": false
+    },
+    "18": {
+     "title": "I created a project monitor",
+     "url": "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate/issues/18",
+     "state": "open",
+     "updated": "2026-12-03T11:15:37Z",
+     "bug": false
+    },
+    "11": {
+     "title": "Research question for ILCE-7M5 2.00: active sensor rows in full-frame 4K 25p",
+     "url": "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate/issues/11",
+     "state": "open",
+     "updated": "2026-11-28T23:21:57Z",
+     "bug": false
+    },
+    "9": {
+     "title": "Open Gate installed successfully on four Sony A7 IV bodies",
+     "url": "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate/issues/9",
+     "state": "open",
+     "updated": "2026-12-03T11:05:25Z",
+     "bug": false
+    }
+   },
+   "brick_seen": [
+    7,
+    8
+   ],
+   "alerts": [],
+   "europe": []
+  }
+ },
+ "Erlla/sony-a7m4-custom-firmware": {
+  "checked": "2026-12-29T20:29:31Z",
+  "data": {
+   "releases": {
+    "A7M4-ToolKit-v0.1.7-alpha2": {
+     "name": "A7M4-ToolKit-v0.1.7-alpha2",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.7-alpha2",
+     "prerelease": true,
+     "published": "2026-12-26T10:03:13Z",
+     "body_sha": "eaf1170547ea018bc0d5ce82bcfd8aeee32125d6caa7b13221e8d7e369062d10",
+     "assets": {
+      "BODYDATA.DAT": [
+       757480856,
+       "sha256:fee945fded960e22fbc01af2bbdc2290cede6b40563216a1b3575a91a82e0b44",
+       "2026-12-29T13:30:49Z"
+      ]
+     }
+    },
+    "M4相机工具-v0.1.4": {
+     "name": "M4相机工具-v0.1.4",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/M4%E7%9B%B8%E6%9C%BA%E5%B7%A5%E5%85%B7-v0.1.4",
+     "prerelease": false,
+     "published": "2026-12-23T12:22:37Z",
+     "body_sha": "2963b5ac9364ba5a29eaf9709512c6a574ad6bdb295d5127e11ba0e5e2e6ef37",
+     "assets": {
+      "M4Agent_1.04_Windows_x64.zip": [
+       23484875,
+       "sha256:0ba14b027176826b67eb708e70f65c0d896028408316dfde90a5ee2549b7bab6",
+       "2026-12-24T05:27:57Z"
+      ],
+      "M4_1.04_Windows_x64.zip": [
+       23516963,
+       "sha256:22cb61013ec782a5cf8ea096ca6219a7a1c808bc24df659f76d73c3095f2c297",
+       "2026-12-24T05:28:08Z"
+      ]
+     }
+    },
+    "A7M4-ToolKit-v0.1.6": {
+     "name": "正式版A7M4-ToolKit-v0.1.6",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.6",
+     "prerelease": false,
+     "published": "2026-12-18T12:37:17Z",
+     "body_sha": "2b15a8617c75e716af330a02bf4b05add13ad73c7a5d059fc6add51f7e214537",
+     "assets": {
+      "BODYDATA.DAT": [
+       757480856,
+       "sha256:ece24bc35e1ad14fd0642baf0645a11e9b7d8ef556b1d8a631770b966991ae4b",
+       "2026-12-18T13:06:06Z"
+      ]
+     }
+    },
+    "A7M4-ToolKit-v0.1.7-alpha1": {
+     "name": "A7M4-ToolKit-v0.1.7-alpha1",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.7-alpha1",
+     "prerelease": true,
+     "published": "2026-12-18T13:00:32Z",
+     "body_sha": "6eec249dddd702999f26d0a53a33b934ac44d1922b12ec070665c623541ce3c6",
+     "assets": {
+      "BODYDATA.DAT": [
+       757480856,
+       "sha256:2a31f755229ca76dc8df741b22f6fe64eab439c6f0b27e620194e9cf5e3c1c4e",
+       "2026-12-25T06:35:22Z"
+      ]
+     }
+    },
+    "A7M4-ToolKit-v0.1.6-beta3": {
+     "name": "A7M4-ToolKit-v0.1.6-beta3",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.6-beta3",
+     "prerelease": true,
+     "published": "2026-12-17T11:33:23Z",
+     "body_sha": "551f212b21306673a9487232cfdaa72a6ae390da62ccb0a6f0df6efc7e9e4469",
+     "assets": {}
+    },
+    "A7M4-ToolKit-v0.1.6-beta2": {
+     "name": "A7M4-ToolKit-v0.1.6-beta2",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.6-beta2",
+     "prerelease": true,
+     "published": "2026-12-15T00:51:26Z",
+     "body_sha": "606aeb866ea32608372460d5642072a6e5497de80b401a7410756c26701c8fc9",
+     "assets": {}
+    },
+    "A7M4-ToolKit-v0.1.6-beta1": {
+     "name": "A7M4-ToolKit-v0.1.6-beta1",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.6-beta1",
+     "prerelease": true,
+     "published": "2026-12-13T15:46:12Z",
+     "body_sha": "2b2dd3df02abc776c532db69ff9b3699b72f15437bc2e305eaa2057b50d50530",
+     "assets": {}
+    },
+    "A7M4-ToolKit-v0.1.5": {
+     "name": "A7M4-ToolKit-v0.1.5",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.5",
+     "prerelease": false,
+     "published": "2026-12-09T10:35:39Z",
+     "body_sha": "eadbaeb864aa03b18120b5a50596a6514057b9480a667e9965f9d6c4f1042a19",
+     "assets": {
+      "M4_1.03_Windows_x64.zip": [
+       84657615,
+       "sha256:9991f463758ccf56eef7422ae207eb9bd8804ec7f6435bd3861ddf4e68305074",
+       "2026-12-13T08:12:20Z"
+      ]
+     }
+    },
+    "A7M4-ToolKit-v0.1.4": {
+     "name": "A7M4-ToolKit-v0.1.4",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.4",
+     "prerelease": false,
+     "published": "2026-11-20T12:49:24Z",
+     "body_sha": "79cf8b02215e95ac5361f1adc1656276d959e989744e745bb19546e025fe3ea0",
+     "assets": {
+      "M4_1.03_Windows_x64.zip": [
+       84657615,
+       "sha256:9991f463758ccf56eef7422ae207eb9bd8804ec7f6435bd3861ddf4e68305074",
+       "2026-12-09T10:22:16Z"
+      ]
+     }
+    },
+    "A7M4-ToolKit-v0.1.3": {
+     "name": "A7M4-ToolKit-v0.1.3",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.3",
+     "prerelease": false,
+     "published": "2026-11-18T10:26:01Z",
+     "body_sha": "7491939ac92a2e1711153b1a2cc6b1bb7dbac9119a7aa5c496b9c27b32c246b6",
+     "assets": {
+      "M4_1.03_Windows_x64.zip": [
+       84657615,
+       "sha256:9991f463758ccf56eef7422ae207eb9bd8804ec7f6435bd3861ddf4e68305074",
+       "2026-11-18T13:10:33Z"
+      ],
+      "SOUNDS-v1.03.zip": [
+       1040916,
+       "sha256:22cc9939d9e55ec716182499398df52f75da5bd504fd8feaeaa493c4600430d2",
+       "2026-11-18T13:10:34Z"
+      ]
+     }
+    },
+    "A7M4-Agent-ToolKit-V1.03": {
+     "name": "M4 Agent 工具 1.03",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-Agent-ToolKit-V1.03",
+     "prerelease": false,
+     "published": "2026-11-10T17:50:10Z",
+     "body_sha": "dfa21f8ddc70566d31c9f5e6cdd9e3030be32c2994046150039417d2109252d2",
+     "assets": {
+      "M4Agent_1.03_Windows_x64.zip": [
+       84610575,
+       "sha256:8656f327515273c374cce5ccef721e1520a027a1195a877a2f3c41c40e7e252a",
+       "2026-11-10T17:49:48Z"
+      ]
+     }
+    },
+    "A7M4-Agent-ToolKit-V1.01": {
+     "name": "M4 Agent 工具 1.01",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-Agent-ToolKit-V1.01",
+     "prerelease": false,
+     "published": "2026-11-10T16:47:38Z",
+     "body_sha": "657028e694eb6d16bdb740631083c76cea614aad179daa3729bb7e2319e13a17",
+     "assets": {
+      "M4Agent_1.01_Windows_x64.zip": [
+       84610135,
+       "sha256:71e69fd33ade45187e004a9c6a2c419f9e4cf65cb7699c6421b29bc6ddf0e0c3",
+       "2026-11-10T16:43:05Z"
+      ]
+     }
+    },
+    "A7M4-Agent-ToolKit-V1.00": {
+     "name": "A7M4-Agent-ToolKit-V1.00",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-Agent-ToolKit-V1.00",
+     "prerelease": false,
+     "published": "2026-11-10T09:26:22Z",
+     "body_sha": "38609e311fd2e37883df206d2368e438002c53f904e0fe9dce241a4ac7cf58e2",
+     "assets": {
+      "M4Agent_1.00_Windows_x64.zip": [
+       84608128,
+       "sha256:9f5e4cd03f1265f560b9803c019a246c01a1a3720bab706b9d4da6f62f7daf0a",
+       "2026-11-10T12:45:55Z"
+      ]
+     }
+    },
+    "A7M4-ToolKit-v0.1.2": {
+     "name": "A7M4-ToolKit- v0.1.2",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.2",
+     "prerelease": false,
+     "published": "2026-11-09T12:22:21Z",
+     "body_sha": "0aa68a1d4cc07fecb30df36b1829c1be21947def3e4c096e23442f8a3c3c5152",
+     "assets": {
+      "Lut-v1.0.2.zip": [
+       79491,
+       "sha256:60f510d7e2b3ece7e27273262e9a5e413127656cce5a07a0f9f10c599dd0f82f",
+       "2026-11-09T11:57:51Z"
+      ],
+      "M4-LUT-training-assets.zip": [
+       65783035,
+       "sha256:90f077b92f2f7228c545e31c6cf35d66ed7dfba8da543e2694931bd2103b74a4",
+       "2026-11-09T11:58:08Z"
+      ],
+      "M4_1.03_Windows_x64.zip": [
+       84657615,
+       "sha256:9991f463758ccf56eef7422ae207eb9bd8804ec7f6435bd3861ddf4e68305074",
+       "2026-11-10T17:46:04Z"
+      ],
+      "SOUNDS.zip": [
+       1118241,
+       "sha256:e59fbb375b112dea7c5cc78e6e8ff94e5f40779afac92509496e48340b0eba22",
+       "2026-11-09T11:58:27Z"
+      ]
+     }
+    },
+    "luts-v1.0.1": {
+     "name": "Luts-v1.0.1",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/luts-v1.0.1",
+     "prerelease": false,
+     "published": "2026-11-08T04:50:50Z",
+     "body_sha": "66d01f5986ec124d64432711e43acddb8ed7585d4ae0cf099e1c35f7a1e30715",
+     "assets": {
+      "Luts-v1.0.1.zip": [
+       68220,
+       "sha256:6ea409d1dd6e0c6bdbaa8c815866c9c45dfc9b5e3be2f9bf6c1bd43431b4776f",
+       "2026-11-08T05:06:28Z"
+      ]
+     }
+    },
+    "A7M4-ToolKit-v0.1.1": {
+     "name": "A7M4-ToolKit- v0.1.1",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.1",
+     "prerelease": false,
+     "published": "2026-11-06T16:37:06Z",
+     "body_sha": "58787745e8cc9567a755d0c221659dab9857a2bef2a274883b5521f23c3b4c30",
+     "assets": {
+      "A7M4-Fastboot-Windows-x64.zip": [
+       29472969,
+       "sha256:be5ec2811c6977a01a2aa9125288bb78862eed6129baf4e2fc7847a48a0bcd47",
+       "2026-11-06T16:35:01Z"
+      ],
+      "BODYDATA.DAT": [
+       757480856,
+       "sha256:cfffd202adae5c530f912e389215cb99e7fd62aa553c333588a4acf6798535ec",
+       "2026-11-06T16:36:43Z"
+      ],
+      "M4._1.02_Windows_x64.zip": [
+       84634417,
+       "sha256:7af07b801154295d3a791cbc056febcd6b83b2da57190b43d4c8f3f433453707",
+       "2026-11-08T16:34:50Z"
+      ],
+      "SOUNDS.zip": [
+       1118241,
+       "sha256:e59fbb375b112dea7c5cc78e6e8ff94e5f40779afac92509496e48340b0eba22",
+       "2026-11-06T16:41:07Z"
+      ]
+     }
+    },
+    "A7M4-ToolKit-v0.1.0": {
+     "name": "A7M4-ToolKit- v0.1.0",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.0",
+     "prerelease": false,
+     "published": "2026-11-06T05:07:14Z",
+     "body_sha": "d7fedef2370fe1a9f008d10847d0bd2d18c535665c6fe08faaa3608907ffd400",
+     "assets": {
+      "A7M4-Fastboot-Windows-x64.zip": [
+       29472969,
+       "sha256:be5ec2811c6977a01a2aa9125288bb78862eed6129baf4e2fc7847a48a0bcd47",
+       "2026-11-06T05:06:46Z"
+      ],
+      "BODYDATA-V01.DAT": [
+       757480856,
+       "sha256:cfffd202adae5c530f912e389215cb99e7fd62aa553c333588a4acf6798535ec",
+       "2026-11-06T16:32:45Z"
+      ],
+      "BODYDATA.DAT": [
+       757480856,
+       "sha256:07fa6772d8e09a2daf78cab9e8aad3c6678ab947699d9780e13a1f21485686bb",
+       "2026-11-06T14:59:03Z"
+      ],
+      "Luts.zip": [
+       63429,
+       "sha256:fa0165e80ddbb8d1ddfbffbde7cb582573186576b45184e9ffd1e2513faec4c4",
+       "2026-11-06T13:03:57Z"
+      ],
+      "M4._1.00_Windows_x64.zip": [
+       84775539,
+       "sha256:059df157eef9d1fea454fdf9119884426af01d5d7429131bd0474fea17c5f84d",
+       "2026-11-06T13:00:02Z"
+      ]
+     }
+    }
+   },
+   "archived": false,
+   "pushed": "2026-12-29T16:54:00Z",
+   "open_issues": 43,
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware",
+   "issues": {
+    "128": {
+     "title": "建议FTP功能加入停止按钮",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/128",
+     "state": "open",
+     "updated": "2026-12-29T18:14:39Z",
+     "bug": false
+    },
+    "127": {
+     "title": "[bug]017a2 「多重曝光」触发 条件苛刻",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/127",
+     "state": "open",
+     "updated": "2026-12-29T18:05:49Z",
+     "bug": true
+    },
+    "126": {
+     "title": "[bug]017a2 视频格式切换异常",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/126",
+     "state": "open",
+     "updated": "2026-12-29T16:55:14Z",
+     "bug": true
+    },
+    "125": {
+     "title": "时码同步大成功~",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/125",
+     "state": "open",
+     "updated": "2026-12-29T15:41:23Z",
+     "bug": false
+    },
+    "123": {
+     "title": "请问 v0.1.7-alpha2 的 BODYDATA.DAT 能否补传？Release 页面目前没有附件",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/123",
+     "state": "open",
+     "updated": "2026-12-29T15:41:54Z",
+     "bug": false
+    },
+    "122": {
+     "title": "75",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/122",
+     "state": "open",
+     "updated": "2026-12-28T20:05:49Z",
+     "bug": false
+    },
+    "121": {
+     "title": "[bug] 0.1.7 alpha1 在拍照界面直接进行4KFF录制，画质退化",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/121",
+     "state": "open",
+     "updated": "2026-12-28T11:34:55Z",
+     "bug": true
+    },
+    "120": {
+     "title": "大佬，是否可以加入高速电子快门连拍的不同档位",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/120",
+     "state": "open",
+     "updated": "2026-12-28T04:55:23Z",
+     "bug": false
+    },
+    "119": {
+     "title": "大神，能否增加英文菜单？",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/119",
+     "state": "open",
+     "updated": "2026-12-28T03:36:21Z",
+     "bug": false
+    },
+    "118": {
+     "title": "许愿一个预拍摄的功能",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/118",
+     "state": "open",
+     "updated": "2026-12-27T15:28:28Z",
+     "bug": false
+    },
+    "117": {
+     "title": "Pre-capture",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/117",
+     "state": "open",
+     "updated": "2026-12-27T13:59:31Z",
+     "bug": false
+    },
+    "116": {
+     "title": "关于时码同步问题",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/116",
+     "state": "open",
+     "updated": "2026-12-27T06:55:58Z",
+     "bug": false
+    },
+    "115": {
+     "title": "更换新主板 A7M4成功刷入固件",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/115",
+     "state": "open",
+     "updated": "2026-12-26T01:14:45Z",
+     "bug": false
+    },
+    "114": {
+     "title": "bug 视频档选择4kff时候 切换sq后切回来 变成 原厂s35 4k选项",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/114",
+     "state": "open",
+     "updated": "2026-12-26T10:00:16Z",
+     "bug": true
+    },
+    "112": {
+     "title": "[bug] 0.1.7 alpha1 开启水平线和波形图同时存在时，进行视频录制，水平显示消失",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/112",
+     "state": "open",
+     "updated": "2026-12-28T11:35:17Z",
+     "bug": true
+    },
+    "111": {
+     "title": "[bug]0.1.7 alpha1关闭raw视频后，视频格式变为XAVC S 4K",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/111",
+     "state": "open",
+     "updated": "2026-12-28T11:35:20Z",
+     "bug": true
+    },
+    "103": {
+     "title": "XAVC S 5.7K 3:224/25P无法使用",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/103",
+     "state": "open",
+     "updated": "2026-12-23T08:53:59Z",
+     "bug": true
+    },
+    "102": {
+     "title": "大佬能不能弄一个副厂镜头机内矫正色温",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/102",
+     "state": "open",
+     "updated": "2026-12-26T10:00:40Z",
+     "bug": false
+    },
+    "101": {
+     "title": "大佬 能不能增加一个调节相机屏幕色温的功能啊？",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/101",
+     "state": "open",
+     "updated": "2026-12-22T13:51:38Z",
+     "bug": false
+    },
+    "100": {
+     "title": "求求大佬！！！LCD校色的 UI 不好看，能不能跟相机原本固件相近，文字也很小，看着好奇怪",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/100",
+     "state": "open",
+     "updated": "2026-12-22T09:24:08Z",
+     "bug": false
+    },
+    "98": {
+     "title": "关于 cnflasha2 与 nflasha2 的分区命名差异及备份兼容性",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/98",
+     "state": "open",
+     "updated": "2026-12-21T19:31:51Z",
+     "bug": false
+    },
+    "97": {
+     "title": "A7M4 自定义 LUT 清空后无法重新导入，提示「卡已移除」的故障问题",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/97",
+     "state": "closed",
+     "updated": "2026-12-21T12:22:41Z",
+     "bug": true
+    },
+    "96": {
+     "title": "电子快门连拍增强没有生效",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/96",
+     "state": "open",
+     "updated": "2026-12-21T09:34:40Z",
+     "bug": true
+    },
+    "95": {
+     "title": "Question: Real-world AF performance of the third-party lens patch",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/95",
+     "state": "open",
+     "updated": "2026-12-21T06:21:24Z",
+     "bug": false
+    },
+    "94": {
+     "title": "[方法 18][v0.1.6] A7 IV 后屏校色实测｜卡槽 1 冷启动导入与生效状态确认",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/94",
+     "state": "open",
+     "updated": "2026-12-19T07:21:04Z",
+     "bug": false
+    },
+    "93": {
+     "title": "[Bug / 功能确认] v0.1.6 正式版 S-Log3 视频回放不显示监看 LUT",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/93",
+     "state": "open",
+     "updated": "2026-12-26T10:08:46Z",
+     "bug": true
+    },
+    "91": {
+     "title": "[bug]照片模式下无法回放3.5KOG视频",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/91",
+     "state": "closed",
+     "updated": "2026-12-18T15:17:56Z",
+     "bug": true
+    },
+    "90": {
+     "title": "希望S&Q模式能夠加入新的錄像格式，例如4K 3:2，3.5K OG，並且為XAVC-HS增加25/30P等選項",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/90",
+     "state": "open",
+     "updated": "2026-12-17T22:35:58Z",
+     "bug": false
+    },
+    "89": {
+     "title": "Bug 0.1.6 Beta3，打開Log拍攝模式後，打開選擇LUT，無論設定為Slog、slog800%、S709、User LUT，畫面都沒有正確顯示對應預覽色彩",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/89",
+     "state": "closed",
+     "updated": "2026-12-18T11:54:23Z",
+     "bug": true
+    },
+    "88": {
+     "title": "大佬 照片模式能支持CUBE 3D lut直出吗 转换成JSON的色彩不准确",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/88",
+     "state": "open",
+     "updated": "2026-12-17T13:04:52Z",
+     "bug": false
+    },
+    "87": {
+     "title": "BUG 0.1.6beta2 拍几张会卡死，无法写入。关闭自动检视就好",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/87",
+     "state": "closed",
+     "updated": "2026-12-18T15:17:57Z",
+     "bug": true
+    },
+    "86": {
+     "title": "BUG v0.1.6-beta2 XAVC S 5.7K 3:2 24/25P格式回看 无法显示",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/86",
+     "state": "closed",
+     "updated": "2026-12-17T09:54:24Z",
+     "bug": true
+    },
+    "85": {
+     "title": "[bug]0.1.6 beta2 在菜单中从OG格式切换到非OG格式，比例显示异常",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/85",
+     "state": "closed",
+     "updated": "2026-12-18T15:18:15Z",
+     "bug": true
+    },
+    "83": {
+     "title": "0.1.6 beta2 连拍有概率卡死",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/83",
+     "state": "closed",
+     "updated": "2026-12-18T15:18:18Z",
+     "bug": true
+    },
+    "82": {
+     "title": "[Bug Report] Memory Recall (M1) restores XAVC S 4K instead of XAVC HS 3.5K Open Gate 60p",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/82",
+     "state": "closed",
+     "updated": "2026-12-18T15:18:48Z",
+     "bug": true
+    },
+    "81": {
+     "title": "[Feature Request] Sony A7 IV - Advanced Autofocus, Open Gate Enhancements & USB-C SSD Recording",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/81",
+     "state": "open",
+     "updated": "2026-12-21T16:26:33Z",
+     "bug": false
+    },
+    "78": {
+     "title": "视频模式PAL制式下，由MR3切换到AUTO，颜色异常",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/78",
+     "state": "closed",
+     "updated": "2026-12-18T15:18:54Z",
+     "bug": true
+    },
+    "76": {
+     "title": "照片模式下，设置了4KFF和4KOG后，按下录制键会卡死或者无法录制",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/76",
+     "state": "closed",
+     "updated": "2026-12-18T15:18:59Z",
+     "bug": true
+    },
+    "74": {
+     "title": "能否实现4KOG/4KFF在HS编码下的30P？",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/74",
+     "state": "open",
+     "updated": "2026-12-14T01:56:49Z",
+     "bug": false
+    },
+    "71": {
+     "title": "楼主您好 是否可以更改成尼康的电子水平仪样式",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/71",
+     "state": "open",
+     "updated": "2026-12-11T16:47:35Z",
+     "bug": false
+    },
+    "68": {
+     "title": "**A7M4 v0.1.4：取景界面显示格式已切换，但录制设置不变、按录制键无响应**",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/68",
+     "state": "open",
+     "updated": "2026-12-10T16:23:59Z",
+     "bug": true
+    },
+    "64": {
+     "title": "功能请求：解锁 MI 热靴与 3.5mm 麦克风同时四声道录音（参考 FX5 Audio Routing）",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/64",
+     "state": "open",
+     "updated": "2026-12-10T02:07:36Z",
+     "bug": false
+    },
+    "60": {
+     "title": "大佬，我发现在间隔拍摄调节参数的时候小概率会出现模式转盘失灵的问题，还有电子快门声音在高速连拍的时候无法快速正常播放（v0.1.1",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/60",
+     "state": "closed",
+     "updated": "2026-12-18T15:19:53Z",
+     "bug": true
+    },
+    "56": {
+     "title": "大佬，1.0.3用fl2或自定义lut连拍时有概率卡死不写卡，黑屏3-5秒后恢复正常，副厂电池，v60sd卡，无损压缩+jpg",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/56",
+     "state": "open",
+     "updated": "2026-11-30T03:37:28Z",
+     "bug": true
+    },
+    "55": {
+     "title": "功能请求：解除「连拍」与机内「美肤效果」的互斥（系统提示明确指出连拍导致禁用）",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/55",
+     "state": "open",
+     "updated": "2026-11-29T12:41:27Z",
+     "bug": false
+    },
+    "53": {
+     "title": "关于快门角度的许愿",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/53",
+     "state": "open",
+     "updated": "2026-11-27T15:12:28Z",
+     "bug": false
+    },
+    "50": {
+     "title": "格式化后自定义快门声音文件会丢失",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/50",
+     "state": "open",
+     "updated": "2026-11-25T03:38:05Z",
+     "bug": true
+    },
+    "48": {
+     "title": "水平仪与直方图放置于一起",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/48",
+     "state": "open",
+     "updated": "2026-11-24T19:53:12Z",
+     "bug": false
+    },
+    "45": {
+     "title": "**功能请求：解除 XAVC S 4:2:2 10bit 视频手机传输限制**",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/45",
+     "state": "open",
+     "updated": "2026-11-29T16:11:44Z",
+     "bug": false
+    },
+    "42": {
+     "title": "E佬，我在跑的时候出现一个报错，求解答",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/42",
+     "state": "open",
+     "updated": "2026-11-26T05:47:12Z",
+     "bug": true
+    },
+    "27": {
+     "title": "成功跑通的经验分享",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27",
+     "state": "open",
+     "updated": "2026-12-22T01:46:29Z",
+     "bug": false
+    },
+    "21": {
+     "title": "希望增加false color显示功能",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/21",
+     "state": "open",
+     "updated": "2026-11-10T03:25:47Z",
+     "bug": false
+    },
+    "18": {
+     "title": "mac版",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/18",
+     "state": "open",
+     "updated": "2026-11-16T10:12:08Z",
+     "bug": false
+    }
+   },
+   "brick_seen": [
+    49
+   ],
+   "alerts": [],
+   "europe": []
+  }
+ },
+ "Max-Sum/a7iv-experiments": {
+  "checked": "2026-12-29T20:29:31Z",
+  "data": {
+   "releases": {},
+   "archived": false,
+   "pushed": "2026-12-17T09:10:24Z",
+   "open_issues": 0,
+   "url": "https://github.com/Max-Sum/a7iv-experiments",
+   "issues": {},
+   "brick_seen": [],
+   "alerts": [],
+   "europe": []
+  }
+ },
+ "ArcaneLantern/a7iv-open-gate-test": {
+  "checked": "2026-12-29T20:29:31Z",
+  "data": {
+   "releases": {},
+   "archived": false,
+   "pushed": "2026-12-23T23:07:59Z",
+   "open_issues": 30,
+   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test",
+   "issues": {
+    "41": {
+     "title": "A7 IV: Big 6 HOME key assignment survives cold boot (key keeps working without re-applying)",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/41",
+     "state": "open",
+     "updated": "2026-12-21T04:56:59Z",
+     "bug": false
+    },
+    "40": {
+     "title": "Display wrong time left to record",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/40",
+     "state": "open",
+     "updated": "2026-12-20T14:23:52Z",
+     "bug": true
+    },
+    "39": {
+     "title": "OpenGate A7 R IV",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/39",
+     "state": "open",
+     "updated": "2026-12-18T13:33:25Z",
+     "bug": false
+    },
+    "38": {
+     "title": "A7IV 5.7k or 4k opengate 30p?",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/38",
+     "state": "open",
+     "updated": "2026-12-23T23:37:31Z",
+     "bug": false
+    },
+    "32": {
+     "title": "Big 6 Home Screen Stuck on A7iv",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/32",
+     "state": "open",
+     "updated": "2026-12-20T12:35:17Z",
+     "bug": true
+    },
+    "31": {
+     "title": "HDMI Output Aspect Ratio Issue with Open Gate Mode (4224 × 2816) on Sony A7S III",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/31",
+     "state": "open",
+     "updated": "2026-12-20T12:35:24Z",
+     "bug": false
+    },
+    "30": {
+     "title": "Research: Full-frame 4K30 HEVC 70–100 Mbps on A7 IV",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/30",
+     "state": "open",
+     "updated": "2026-12-20T13:05:19Z",
+     "bug": false
+    },
+    "25": {
+     "title": "Android app: vertical size/codec lists and remember the last choices",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/25",
+     "state": "open",
+     "updated": "2026-12-05T21:33:27Z",
+     "bug": false
+    },
+    "19": {
+     "title": "A7 IV, firmware 6.02 (Swiss/EU unit, set to NTSC for the test), macOS, kit 2.0",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/19",
+     "state": "open",
+     "updated": "2026-12-01T18:26:52Z",
+     "bug": false
+    },
+    "18": {
+     "title": "hot pixels while using open gate on a7iv",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/18",
+     "state": "open",
+     "updated": "2026-12-03T06:10:22Z",
+     "bug": true
+    },
+    "15": {
+     "title": "Hola, estoy interesado en el proyecto Open Gate que hiceiron para la Sony A7 IV. ¿Podrían crear una version para sony fx9?",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/15",
+     "state": "open",
+     "updated": "2026-11-30T00:47:54Z",
+     "bug": false
+    },
+    "14": {
+     "title": "Port the code to microcontrollers",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/14",
+     "state": "open",
+     "updated": "2026-11-29T12:56:36Z",
+     "bug": false
+    },
+    "13": {
+     "title": "Sony A75",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/13",
+     "state": "open",
+     "updated": "2026-12-05T17:40:14Z",
+     "bug": false
+    },
+    "11": {
+     "title": "FX3A support (open-gate 3:2)",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/11",
+     "state": "open",
+     "updated": "2026-11-27T19:21:08Z",
+     "bug": false
+    },
+    "10": {
+     "title": "Make Android app via Github actions",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/10",
+     "state": "open",
+     "updated": "2026-11-29T00:35:17Z",
+     "bug": false
+    },
+    "9": {
+     "title": "Opengate Sony A74",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/9",
+     "state": "open",
+     "updated": "2026-11-27T07:42:15Z",
+     "bug": false
+    },
+    "7": {
+     "title": "Original A7S (ILCE-7S): encoder limits and software modification research",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/7",
+     "state": "open",
+     "updated": "2026-11-26T07:22:30Z",
+     "bug": false
+    },
+    "6": {
+     "title": "Open gate built into Erlla's custom firmware (v0.1.3) and kept across power cycles",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/6",
+     "state": "open",
+     "updated": "2026-11-25T12:06:28Z",
+     "bug": false
+    },
+    "5": {
+     "title": "Custom grid",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/5",
+     "state": "open",
+     "updated": "2026-11-22T18:11:49Z",
+     "bug": false
+    },
+    "4": {
+     "title": "Cine El and Preview LUT",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/4",
+     "state": "open",
+     "updated": "2026-12-05T18:09:39Z",
+     "bug": false
+    },
+    "2": {
+     "title": "macOS native app (Older topic: Using an Android emulator on macOS)",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/2",
+     "state": "open",
+     "updated": "2026-11-23T17:59:25Z",
+     "bug": false
+    }
+   },
+   "brick_seen": [],
+   "alerts": [],
+   "europe": []
+  }
+ },
+ "ArcaneLantern/arcane-lantern-patch-kit": {
+  "checked": "2026-12-29T20:29:31Z",
+  "data": {
+   "releases": {},
+   "archived": false,
+   "pushed": "2026-12-28T08:58:07Z",
+   "open_issues": 22,
+   "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit",
+   "issues": {
+    "57": {
+     "title": "[Problem] ILCE-7CR 2.01: The Open Gate works well, but for some reason the automatic subject…",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/57",
+     "state": "open",
+     "updated": "2026-12-29T07:13:51Z",
+     "bug": false
+    },
+    "56": {
+     "title": "[Test] ZV-E1 2.02 PAL on macOS, RAM-only loader and Open Gate 4K 3:2 at 25p",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/56",
+     "state": "open",
+     "updated": "2026-12-29T07:06:54Z",
+     "bug": false
+    },
+    "55": {
+     "title": "[Test] ILME-FX30 6.01: The start-up loader's RAM-only try, works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/55",
+     "state": "open",
+     "updated": "2026-12-28T15:25:36Z",
+     "bug": false
+    },
+    "54": {
+     "title": "[Test] Open Gate menu SD loader ILCE-7M4 result and unaivalibility after prolonged camera turn-off",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/54",
+     "state": "open",
+     "updated": "2026-12-29T08:02:34Z",
+     "bug": true
+    },
+    "53": {
+     "title": "[Idea] Unified in-camera Mod Hub menu across all 16 BIONZ XR bodies (one tab, live toggles, presets, 1-click Reset All)",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/53",
+     "state": "open",
+     "updated": "2026-12-28T09:15:49Z",
+     "bug": false
+    },
+    "46": {
+     "title": "[Test] ILCE-7CM2 2.01: The start-up loader's RAM-only try, works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/46",
+     "state": "open",
+     "updated": "2026-12-28T09:17:53Z",
+     "bug": false
+    },
+    "44": {
+     "title": "[Test] ILME-FX30 6.01: Open Gate menu records 5.7K 3:2, and the mode_to fix (0xf6d8) works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/44",
+     "state": "open",
+     "updated": "2026-12-28T09:17:37Z",
+     "bug": false
+    },
+    "43": {
+     "title": "[Test] ILCE-6700 2.00: The start-up loader's RAM-only try, works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/43",
+     "state": "open",
+     "updated": "2026-12-26T23:26:08Z",
+     "bug": false
+    },
+    "41": {
+     "title": "[Test] ILCE-6700 2.00: The start-up loader's RAM-only try, partly works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/41",
+     "state": "open",
+     "updated": "2026-12-28T09:17:50Z",
+     "bug": false
+    },
+    "40": {
+     "title": "[Test] ILME-FX30 6.01: The start-up loader's RAM-only try, works (macOS 0.3.2 + IOKit takeover)",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/40",
+     "state": "open",
+     "updated": "2026-12-28T09:17:46Z",
+     "bug": false
+    },
+    "32": {
+     "title": "When will the 0.3.1 or 0.3.2 installers be published?",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/32",
+     "state": "open",
+     "updated": "2026-12-28T14:26:20Z",
+     "bug": false
+    },
+    "28": {
+     "title": "[Test] ILCE-7CM2 2.01: The start-up loader's RAM-only try, works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/28",
+     "state": "open",
+     "updated": "2026-12-26T23:25:57Z",
+     "bug": false
+    },
+    "26": {
+     "title": "[Test] ILCE-7CM2 2.01: The start-up loader's RAM-only try, partly works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/26",
+     "state": "open",
+     "updated": "2026-12-22T22:13:32Z",
+     "bug": false
+    },
+    "25": {
+     "title": "loader/core: scan /etc/alboot/ctr with getdents64 to enforce Rule C (and note missing fsync on counter writes)",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/25",
+     "state": "open",
+     "updated": "2026-12-25T06:21:22Z",
+     "bug": false
+    },
+    "24": {
+     "title": "loader/core: Rule C gap when try.2 exists without try.1 on cold boot",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/24",
+     "state": "open",
+     "updated": "2026-12-26T09:19:33Z",
+     "bug": false
+    },
+    "23": {
+     "title": "loader/core: Rule C violation when creating try.1/try.2 fails (ENOSPC/EROFS)",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/23",
+     "state": "open",
+     "updated": "2026-12-25T06:21:21Z",
+     "bug": true
+    },
+    "18": {
+     "title": "[Problem] ILME-FX6 6.02: I started hardware testing on my Sony FX6 with firmware 6.02.",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/18",
+     "state": "open",
+     "updated": "2026-12-26T23:25:58Z",
+     "bug": false
+    },
+    "16": {
+     "title": "Sony A7R V 4.00 — Open Gate PAL, ARRI/RED Log, Big 6 — Loader 1.9 RAM-only",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/16",
+     "state": "open",
+     "updated": "2026-12-28T20:42:13Z",
+     "bug": false
+    },
+    "15": {
+     "title": "Proposal: macOS USB IOKit takeover, loader core edge-case fixes, and Linux-native loader/emu",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/15",
+     "state": "open",
+     "updated": "2026-12-28T20:42:13Z",
+     "bug": false
+    },
+    "13": {
+     "title": "[Problem] ILCE-7M4 6.02: The try: applied 9 of 10 module(s) (1 for another state of the…",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/13",
+     "state": "closed",
+     "updated": "2026-12-21T02:49:14Z",
+     "bug": true
+    },
+    "4": {
+     "title": "[Problem] ILCE-6700 2.00: The try: applied 1 of 2 module(s) (1 for another state of the…",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/4",
+     "state": "open",
+     "updated": "2026-12-26T23:26:05Z",
+     "bug": false
+    }
+   },
+   "brick_seen": [],
+   "alerts": [],
+   "europe": []
+  }
+ },
+ "zyh00127/a7m4-og2": {
+  "checked": "2026-12-29T20:29:31Z",
+  "data": {
+   "releases": {
+    "v1.0.0-og2": {
+     "name": "Sony A7 IV Open Gate (og2) — 4K 3:2 / 5.7K 3:2",
+     "url": "https://github.com/zyh00127/a7m4-og2/releases/tag/v1.0.0-og2",
+     "prerelease": false,
+     "published": "2026-12-05T15:26:50Z",
+     "body_sha": "366bda8317dd3b686d99330af18ec96adb0a6d0e9ae940dd3f785efe93e2f827",
+     "assets": {
+      "BODYDATA.DAT": [
+       757480856,
+       "sha256:5ae4dc9e09d2f6eaee6ac84f3990dde2f7bdcd137a07d32341957d389b521a86",
+       "2026-12-05T15:26:41Z"
+      ],
+      "SHA256SUMS.txt": [
+       257,
+       "sha256:bdc08fb06c712900bd957ab84b584be256e63f12fea3a3a05808e4f9afff5629",
+       "2026-12-05T15:25:01Z"
+      ]
+     }
+    }
+   },
+   "archived": false,
+   "pushed": "2026-12-05T15:32:15Z",
+   "open_issues": 0,
+   "url": "https://github.com/zyh00127/a7m4-og2",
+   "issues": {},
+   "brick_seen": [],
+   "alerts": [],
+   "europe": []
+  }
+ },
+ "Sumu559/sony-a7m4-tool-mac": {
+  "checked": "2026-12-29T20:29:31Z",
+  "data": {
+   "releases": {
+    "v1.04-mac-dark": {
+     "name": "M4 相机工具 1.04 macOS 深色主题自包含版",
+     "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/releases/tag/v1.04-mac-dark",
+     "prerelease": false,
+     "published": "2026-12-28T18:27:20Z",
+     "body_sha": "6f7d1d81cab7f90c16adaec92f728dc68931cabdb712fee8a91d1b3d61fe2a6d",
+     "assets": {
+      "M4-Camera-Tool-Mac-1.04-dark.zip": [
+       19912650,
+       null,
+       "2026-12-28T18:27:18Z"
+      ]
+     }
+    },
+    "v1.03-mac": {
+     "name": "M4 相机工具 macOS 版 v1.03",
+     "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/releases/tag/v1.03-mac",
+     "prerelease": false,
+     "published": "2026-12-13T14:44:12Z",
+     "body_sha": "a03cec4ea2bd11673b0616bdb0afed5aaf9f42323a587eff0a1f2196e6168b2d",
+     "assets": {
+      "M4-Camera-Tool-Mac-1.03.zip": [
+       5087640,
+       "sha256:00af308661af0e6ff5e967f1fec051ede78673f9e88725341c59c456e0d9dad6",
+       "2026-12-14T10:02:35Z"
+      ]
+     }
+    }
+   },
+   "archived": false,
+   "pushed": "2026-12-28T18:28:08Z",
+   "open_issues": 1,
+   "url": "https://github.com/Sumu559/sony-a7m4-tool-mac",
+   "issues": {
+    "1": {
+     "title": "[Mac 1.03] 点击「继续」时误入 Windows 驱动检查，因 subprocess.CREATE_NO_WINDOW 报错中止",
+     "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/issues/1",
+     "state": "open",
+     "updated": "2026-12-23T14:13:26Z",
+     "bug": true
+    }
+   },
+   "brick_seen": [],
+   "alerts": [],
+   "europe": []
+  }
+ },
+ "sony": {
+  "checked": "2026-12-29T20:29:31Z",
+  "data": [
+   "1.01",
+   "1.10",
+   "1.11",
+   "2.00",
+   "2.01",
+   "3.00",
+   "3.01",
+   "3.02",
+   "4.00",
+   "5.00",
+   "5.01",
+   "6.00",
+   "6.01",
+   "6.02"
+  ]
+ },
+ "Hearts-Ace/lutgo-mobile": {
+  "checked": "2026-12-29T20:29:31Z",
+  "data": {
+   "releases": {
+    "v0.1.5": {
+     "name": "Lutgo Android v0.1.5 公开内测",
+     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.5",
+     "prerelease": false,
+     "published": "2026-12-29T15:53:52Z",
+     "body_sha": "b397c4c60f170a6a17216387b86e3b37c8b4eabb076ff180e2554d51c3f6fb4f",
+     "assets": {
+      "LutgoMobile-v0.1.5-release.apk": [
+       94388377,
+       "sha256:00f53dd94ecb18e353aa853cc0cea79baef4752dcc7beedc7d5a31e54429f288",
+       "2026-12-29T15:53:51Z"
+      ]
+     }
+    },
+    "v0.1.4": {
+     "name": "Lutgo Android v0.1.4 公开内测",
+     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.4",
+     "prerelease": false,
+     "published": "2026-12-27T12:04:33Z",
+     "body_sha": "6187f74baf4ef50b81a3dc2f1a524c4b382cdc79765e2a041591bc9ee1f3f9f4",
+     "assets": {
+      "LutgoMobile-v0.1.4-release.apk": [
+       94421145,
+       "sha256:015a3bc26f9d2ef25cc27c46250ab1779b68d33c8b89c06293e0e17b15450876",
+       "2026-12-27T12:04:32Z"
+      ]
+     }
+    },
+    "v0.1.3": {
+     "name": "Lutgo Android v0.1.3 公开内测",
+     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.3",
+     "prerelease": false,
+     "published": "2026-12-26T05:15:40Z",
+     "body_sha": "c60ccee6194fe4673a91a1243e60523fdb9e3472de5da54dd107e6d795c65d0a",
+     "assets": {
+      "LutgoMobile-v0.1.3-release.apk": [
+       95048925,
+       "sha256:047b34af51feed9a6555798a9267b4877eaf02a335637d898ae4f0994a543432",
+       "2026-12-26T05:15:39Z"
+      ]
+     }
+    },
+    "v0.1.2": {
+     "name": "Lutgo Android v0.1.2 公开内测",
+     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.2",
+     "prerelease": false,
+     "published": "2026-12-25T12:41:40Z",
+     "body_sha": "b0f3dfef9daa4f9f15a0f0c3c51841b490431fa7d5a056d1b86a87c600570296",
+     "assets": {
+      "LutgoMobile-v0.1.2-release.apk": [
+       96471921,
+       "sha256:a2a4f207760cf4b55507f93eb02c392cf6c7207efd5beb0263fe3a91f329183e",
+       "2026-12-25T12:41:39Z"
+      ]
+     }
+    },
+    "v0.1.1": {
+     "name": "Lutgo Android v0.1.1 公开内测",
+     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.1",
+     "prerelease": false,
+     "published": "2026-12-25T07:06:39Z",
+     "body_sha": "580c05c3f9f03c8796a5cb150939487092406a4d641dbfc4fffc3a298fed8d45",
+     "assets": {
+      "LutgoMobile-v0.1.1-release.apk": [
+       96406385,
+       "sha256:2d9c18a2588e8da2fa0f795e35ca60a40e8c4761213275dd980ae72e3e106f3a",
+       "2026-12-25T07:06:38Z"
+      ]
+     }
+    }
+   },
+   "archived": false,
+   "pushed": "2026-12-29T15:53:52Z",
+   "open_issues": 0,
+   "url": "https://github.com/Hearts-Ace/lutgo-mobile",
+   "issues": {},
+   "brick_seen": [],
+   "alerts": [],
+   "europe": []
+  }
+ },
+ "happyfrog2026/alpha-recovery-tools": {
+  "checked": "2026-12-29T20:29:31Z",
+  "data": {
+   "releases": {
+    "v0.5.3": {
+     "name": "v0.5.3 A1M2 自己的 P1 initrd 与实验性标签移除",
+     "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/v0.5.3",
+     "prerelease": false,
+     "published": "2026-12-27T12:16:46Z",
+     "body_sha": "ad508c98819d0734f9d729edcf61b2c1d633d44b3c115ac2999065e9767a277a",
+     "assets": {
+      "CamRecovery15-macOS-arm64-v0.5.3.dmg": [
+       92282880,
+       "sha256:fdee91ba21e0a35e2b367acfe88c75e74fa147bb514f7b443f71fcb7317a9b23",
+       "2026-12-27T12:12:31Z"
+      ],
+      "CamRecovery15-Windows-0.5.3-x64.exe": [
+       172170924,
+       "sha256:c749f017edb98b3c7ed5447f0d44d40e922128bf1aef61e14e2fd8c9b7a4bd37",
+       "2026-12-27T12:16:17Z"
+      ]
+     }
+    },
+    "v0.5.2": {
+     "name": "v0.5.2 史诗级四代机更新，增加传输速度",
+     "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/v0.5.2",
+     "prerelease": false,
+     "published": "2026-12-27T09:20:21Z",
+     "body_sha": "119dfdc3b9e85d14594eaa9f52c2a831caf50579ef5d9397838bd879753e85e1",
+     "assets": {
+      "CamRecovery15-macOS-arm64-v0.5.2.dmg": [
+       82844672,
+       "sha256:480cce2db6e89041b46d9ce6b3e394c4a7d9a5e18c0cd354553ef130a6667776",
+       "2026-12-27T09:10:29Z"
+      ],
+      "CamRecovery15-Windows-0.5.2-x64.exe": [
+       162742656,
+       "sha256:5c4e27e27bbb2a82473afc68ef7f49ec5622dc4dc53bd6a29145a6a394113030",
+       "2026-12-27T09:05:19Z"
+      ]
+     }
+    },
+    "v0.3.0": {
+     "name": "v0.3.0 通用三代机支持和部分4代机",
+     "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/v0.3.0",
+     "prerelease": false,
+     "published": "2026-12-26T01:21:22Z",
+     "body_sha": "f2f8b22100d7b6af2b9ca6d98f86fde684947141b88875ec99c5e968f4347a3c",
+     "assets": {
+      "CamRecovery15-macOS-arm64-v0.3.0.dmg": [
+       82078720,
+       "sha256:7ce792e123fe28e0c6bef2a8c26a347e90a0d57cc370ef039887f88cbf89ec7e",
+       "2026-12-25T14:39:25Z"
+      ],
+      "CamRecovery15-Windows-0.3.0-x64.exe": [
+       162740247,
+       "sha256:ae3d32644e2fc869741ea39c24c014fbdc47c76457d993a5d83670a212720dc2",
+       "2026-12-25T14:37:52Z"
+      ]
+     }
+    },
+    "v0.2.2": {
+     "name": "更新支持第一台三代机（a7m3)",
+     "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/v0.2.2",
+     "prerelease": false,
+     "published": "2026-12-23T04:42:28Z",
+     "body_sha": "6ba0be783136909c5da3307f7ef201984038a2e4a3cce246e51e487468d4b3ae",
+     "assets": {
+      "CamRecovery15-macOS-arm64-v0.2.2.dmg": [
+       82039296,
+       "sha256:54d6181499eca733927d208d595489c4b069371a264147ead869e9454b4559f7",
+       "2026-12-23T04:46:31Z"
+      ],
+      "CamRecovery15-Windows-0.2.2-x64.exe": [
+       162704158,
+       "sha256:da567749565ac1b635e598c6546e043ccf9c5a34ca84cbc67d688f025d2d5097",
+       "2026-12-23T04:45:09Z"
+      ]
+     }
+    },
+    "latest": {
+     "name": "v0.1.59",
+     "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/latest",
+     "prerelease": false,
+     "published": "2026-11-27T04:32:59Z",
+     "body_sha": "153b22eca2d3ca125444f2e4c0c3f8b19a698de01a085b08d1ba4c0b7264da1f",
+     "assets": {
+      "Camera-Recovery-macOS-arm64-v0.1.59.dmg": [
+       40197632,
+       "sha256:2c3c0534434354e580a1c882e4b3e60ae4935af5e25878028494258ce301c1f0",
+       "2026-11-29T13:26:59Z"
+      ],
+      "Camera-Recovery-Windows-0.1.59-x64.exe": [
+       121479461,
+       "sha256:93744e426c1104bae00f580411e53b38e3dc8d448ace5d01134f20a17c200c62",
+       "2026-11-29T13:27:28Z"
+      ]
+     }
+    }
+   },
+   "archived": false,
+   "pushed": "2026-12-27T12:51:36Z",
+   "open_issues": 0,
+   "url": "https://github.com/happyfrog2026/alpha-recovery-tools",
+   "issues": {},
+   "brick_seen": [],
+   "alerts": [],
+   "europe": []
+  }
+ },
+ "github-search": {
+  "checked": "2026-12-29T20:29:31Z",
+  "data": [
+   "06JS/Sony-A6700-screen-color-calibration",
+   "16480000/sony-a7iv-qemu",
+   "2796114100-del/Cking",
+   "3D6P-hub/A7R3A-",
+   "3D6P-hub/A7R3A-shutter-research",
+   "760689/ComfyUI-Crazy3DS-PromptMaster",
+   "A7M4DX0/A7M4DX0",
+   "Aestate/A7R5-Toolbox",
+   "AndrewCis/tragaluz",
+   "AppleJuiceIzy/sony-a7iv-tec-version1",
+   "ArakiW/sony-a7r5-custom-firmware",
+   "ArcaneLantern/a7cii-open-gate-test",
+   "ArcaneLantern/a7iv-open-gate-test",
+   "ArcaneLantern/a7siii-open-gate-test",
+   "ArcaneLantern/arcane-lantern-patch-kit",
+   "Astrophotographer/Aurora-trigger-app",
+   "BAKUMAN-0704/a7r3-ram-extension-menu",
+   "BartoszCichecki/LocationAlpha-ios",
+   "CarsonDavis/open-dolly",
+   "Choiyuk/a7s3-firmware-research",
+   "CokeeNetworks/ZVE10-AppFw",
+   "DaCongJiang/dacong-a7r5",
+   "DavidBuchanan314/ILCE-7M4-RE",
+   "DavidBuchanan314/Sony-ILCE-7M4-Linux",
+   "EasyCam/Basic-Photography-CN",
+   "Erlla/sony-a7m4-custom-firmware",
+   "EthanLEY/MetaBrush",
+   "Fantexi588796/photo-remix-50",
+   "Faunaro/wedding-portrait-camera-settings-guide",
+   "Faunaro/wildlife-camera-settings-guide",
+   "Flatterland/sony-a6700-webcam",
+   "HeMu32/XAVC_Write",
+   "Hearts-Ace/sony-a7r5-custom-firmware",
+   "Hippasu/A7m4-Z4M-firmware-for-mac",
+   "Itinerary200/a7m4-lut",
+   "Jirawat2105/EXIF-Reader",
+   "JoeFirmament/M5Stack_stickS3_remote",
+   "Kevin2651486613/a7r3-ram-extension-menu",
+   "LINKlin0123/mini-projects",
+   "Liwenru88/a7r5-rea",
+   "Max-Sum/a7iv-experiments",
+   "Max-Sum/a7iv-qemu",
+   "Max-Sum/a7iv-research",
+   "Mehanna98/Project-Wildcard-a6700",
+   "NICEGSP/Auto_exif",
+   "NauckNauck/NAUCKREC-FX30-UNLOCK-OPENGATE-",
+   "NevermindZZT/AlphaPro",
+   "OlliV/fx30_fw",
+   "OnStepGuider/OnStepGuider",
+   "OnStepGuider/onstepguider.github.io",
+   "OwenYHZ/lightbox",
+   "PICKLERICK2005/CrSDKPy",
+   "Passwerob/OpenLayer",
+   "QAQLeonard/a7c2-tools",
+   "RebornTGW/Sony-Open-Gate-Lab",
+   "ShelfSeeck/zve10-sim",
+   "SinSa-Code/camera-gps-menu-guide",
+   "SinhLv/A7m4-Film-Lab",
+   "Staacks/alpharemote",
+   "Steve007-bond/sony-camera-firmware-support",
+   "Sumu559/sony-a7m4-tool-mac",
+   "Sushi314/AstroSony",
+   "Svargentyur/fsf-tools",
+   "TField9/picframe",
+   "White589/White-Slog3-color-DaVinci-Resolve-nodes",
+   "ZEENSTRUSTS/spec-shootout",
+   "ZhadowValker/Sony-A7IV-Cheat-Sheet",
+   "a424647754-lang/MixCut-Studio",
+   "a7iv/a7iv",
+   "a7m4dq/a7m4dq",
+   "aamirsahmad/dcim-ingest",
+   "abhid/esp-photobooth",
+   "aj-glover/contact-sheet-pro",
+   "alchemy-color/opengate-manager",
+   "alexscemo/a6100-unbrick",
+   "aquamoedev/a9m3-custom-firmware",
+   "asquelt/a74-bridge-hass",
+   "atonyxu/sony-look-port",
+   "attilaszasz/Binocular",
+   "b0ydjk3/ZVE10-Pico-Recovery-Kit-vi",
+   "bird2iland/SonyCamMonitor",
+   "camset-dev/camset",
+   "cc072699/rag-mcp-customer-service",
+   "chengong-art/a7m4-lut-log-shooting",
+   "chocotan/a7cr-qemu",
+   "chocotan/a7m4-qemu",
+   "chriskonstad/vampire",
+   "chumouxuan/a7m4-custom-firmware-guide",
+   "cimelab/a7iv-pixelshift",
+   "cokeenet/zve10-re",
+   "darthnut/a7rv-firmware-analysis",
+   "dawoyan/epic-shot",
+   "deepakgauri/sony-a7m4-website",
+   "dino2048/ZV-E10-Custom-LUT",
+   "dino2048/zv-e10-toolkit",
+   "divercode/phone-monitor",
+   "domalhambra/plateworks-shutterlock",
+   "dutgriff/sony-camera-mcp",
+   "dzwiedziu-nkg/esp32-a7iv-rc",
+   "eddysangalli/a7s-ii-OpenGate-Tests",
+   "edwardvon/a7c_fastboot",
+   "eminmirkarimov/CameraShutterChecker",
+   "esantosjaquez/ArisAPIV2",
+   "fantangCK/fx30-fw-research",
+   "finfinack/alphaloc",
+   "frank26080115/alpha-fairy",
+   "fwindpeak/PhotoPicker",
+   "fwindpeak/SonyTimerShutter",
+   "fwindpeak/sony-arw-fl2-unlocker",
+   "goldwind7823/123",
+   "goudvuur/sonshell",
+   "guaiqibenqi/ZVE10-Plugin",
+   "happyfrog2026/a7m4-color-research",
+   "happyfrog2026/alpha-recovery-tools",
+   "hgong0505-cpu/zve-10",
+   "hletrd/Sony-A7R6-research",
+   "hsiong/project-choose-my-camera",
+   "huaiyi1996/a7r5-rea-windows",
+   "iffuno/alphaboop",
+   "institutobenegr/a7iva",
+   "interlandim/opengate-android-pixel",
+   "jeff9590-ctrl/sony-a7m4-tool-mac",
+   "jeromykovatana/opengate-studio",
+   "jlk1997/GoFish",
+   "jokershack01-hash/A7M4D",
+   "jvcthnvxfh-dotcom/sony-slog3-to-rec2100-pq-luts",
+   "kveres-beep/sony-a7IV",
+   "lacapsuladigital/menus",
+   "leeguooooo/a7iv-lab",
+   "leogenot/sony-a7iv-feature-research",
+   "leogenot/sony-a7m4-custom-firmware-open-gate",
+   "letstrygg/a7iv",
+   "ljj123ll/ZuKeXing-Vue",
+   "llllllgc/FrameSense",
+   "luongngocvinha2/Tool-A7c2-LNVMedia",
+   "lxr3517/sony-a7iv-as-shot",
+   "lxr3517/sony-a7iv-lightroom-calibration",
+   "mdecastro/asiairMini-SonyA7CII",
+   "mftries/fx30-suite-tries-project",
+   "mjpagarigan/photobooth-system",
+   "mrmgrpl/TotalControl",
+   "n0th1ng1mp0ssble/Sony-FTP-",
+   "n510z/z50-open-gate",
+   "narumiruna/sony-geotag",
+   "nicojeske/sonshell",
+   "nolan2628/Sony-ZVE-10-Camtool",
+   "nolan2628/ZVE10-Astra-Public",
+   "nolan2628/ZVE10-Plugin",
+   "oxunjonuz/aiodam-sony-a7siii-firmware-audit",
+   "pola2025/a7m4-wd-mycloud-connection",
+   "profitpioneer/iphone-protocol-sniffer",
+   "pur1fying/Deal",
+   "qq9707856/ZVE10-Plugin-Fn3",
+   "rohanpandula/FTP-Camera-Dropbox",
+   "ronan-develop/raw-preview-extractor",
+   "shingkai/sony-camera-ptp",
+   "slicey64/a7iii-shell",
+   "snowfoxyz/sony-a7m4-pplut-research",
+   "soralis0912/sony-a7c-feature-research",
+   "soralis0912/sony-a7cii-feature-research",
+   "soralis0912/sony-a7cii-open-gate-test",
+   "soralis0912/sony-a7cii-shell-access",
+   "sqkkyzx/FrameNav",
+   "strangelife/a7c2-flash-sync",
+   "thewhaleking/sonyalphapy",
+   "thuanld/a7r3-ram-extension-menu",
+   "tiddle/sony-tether-app",
+   "tjinada/a7ivsmb",
+   "vkalashnikov-ss/AIEC1-GearOps",
+   "weilinfox/a7r5-milkv-duo-bridge",
+   "weiziqian/E-mount-protocol-RE",
+   "wiliamzhou07/sony-alpha-fw-research",
+   "wilsonxu7/copy_script_for_A7M4",
+   "wsuo/goofish-monitor",
+   "wzlqzs/xianyu-shihuo",
+   "x-Anth0-x/Focal",
+   "xcsilent/a7iv-video-extensions",
+   "xeruslynx86/alphadeck-a6700",
+   "xiajiyao/shoten-gte-custom-firmware",
+   "xuan-cyx/Sony-a7c-now-menu-features",
+   "yeyuaaaaaa/Sony-A1-RE",
+   "yixinyiyi7788/ai-goofish-monitor",
+   "youngjae798/FILM_IOS",
+   "zhangjb029/ILCE-9_Slog_Project",
+   "zhouzongyu/ai-goofish",
+   "zhudashuai1996/zhudashuai1996-sony-a7m4-jp-chinese-menu",
+   "zxx1201/recipe-lab-cn-mod",
+   "zyh00127/a7m4-og2"
+  ]
+ }
+}
