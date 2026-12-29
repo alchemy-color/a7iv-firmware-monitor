@@ -18,6 +18,7 @@ REPOS = ["Erlla/sony-a7m4-custom-firmware", "leogenot/sony-a7m4-custom-firmware-
          "ArcaneLantern/a7iv-open-gate-test", "zyh00127/a7m4-og2",
          "Sumu559/sony-a7m4-tool-mac", "happyfrog2026/alpha-recovery-tools",
          "Hearts-Ace/lutgo-mobile"]
+OWN = "alchemy-color/a7iv-firmware-monitor"  # this monitor, not news
 SEARCHES = ["a7iv firmware", "a7m4 firmware", "ilce-7m4", "a7iv open gate", "a7m4 raw video", "a7iv raw",
             # Broader: names, README text and Chinese terms (firmware, custom firmware, flashing, raw video)
             "a7m4", "a7iv", "a7m4 firmware in:readme", "a7iv firmware in:readme", "ilce-7m4 firmware in:readme",
@@ -152,7 +153,7 @@ def search(_, old, __):
         for r in gh(f"search/repositories?q={urllib.parse.quote_plus(q)}&sort=updated&per_page=100")["items"]:
             found[r["full_name"]] = {"url": r["html_url"], "stars": r["stargazers_count"],
                                      "created": r["created_at"][:10], "about": cut(r["description"], 300)}
-    ev = [{"kind": "new_project", "repo": n, **v} for n, v in found.items() if n not in old and n not in REPOS] if old is not None else []
+    ev = [{"kind": "new_project", "repo": n, **v} for n, v in found.items() if n not in old and n not in REPOS and n != OWN] if old is not None else []
     return sorted(set(old or []) | set(found)), ev
 
 def sony(_, old, __):
