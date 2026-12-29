@@ -229,6 +229,14 @@ if(more.stale&&i!=4)para(`${{more.stale}}. This was last checked by hand on ${{m
 box.showModal()}});
 const more=document.getElementById("more");if(more)more.onclick=()=>{{document.getElementById("cell-p").textContent="";document.getElementById("cell-h").textContent="News";body.replaceChildren(document.getElementById("allnews").content.cloneNode(true));box.showModal()}};
 box.onclick=ev=>{{if(ev.target==box||ev.target.className=="x")box.close()}};
+// Glide sideways and back once, when the table first comes into view, to show there are more columns.
+const pan=document.querySelector(".scroll"),stops=["wheel","pointerdown","touchstart","keydown"];
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches){{let off=false,start;const stop=()=>{{off=true;stops.forEach(s=>removeEventListener(s,stop))}};
+const see=new IntersectionObserver(es=>{{if(!es.some(x=>x.isIntersecting))return;see.disconnect();
+const far=Math.min(pan.scrollWidth-pan.clientWidth,pan.clientWidth*.4,320);if(far<20)return;
+const step=now=>{{if(off)return;start??=now;const k=Math.min((now-start)/2000,1);pan.scrollLeft=far*(1-Math.cos(2*Math.PI*k))/2;k<1?requestAnimationFrame(step):stop()}};
+setTimeout(()=>{{if(pan.scrollLeft)return;stops.forEach(s=>addEventListener(s,stop,{{passive:true}}));requestAnimationFrame(step)}},600)}},{{rootMargin:"0px 0px -25% 0px"}});
+see.observe(pan)}}
 </script></body></html>'''
     (HERE / ("index.html" if me is None else "dashboard.html")).write_text(page, "utf-8")
     print("dashboard refreshed")
