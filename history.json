@@ -1,1 +1,13 @@
-[]
+[
+ {
+  "date": "2026-12-29",
+  "items": [
+   {
+    "project": "GitHub search",
+    "what": "new project",
+    "title": "alchemy-color/a7iv-firmware-monitor",
+    "url": "https://github.com/alchemy-color/a7iv-firmware-monitor"
+   }
+  ]
+ }
+]
