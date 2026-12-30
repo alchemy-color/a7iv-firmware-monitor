@@ -18,6 +18,10 @@ header{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline;justify-con
 .aslink{font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline;text-decoration-color:var(--edge);text-underline-offset:3px;cursor:pointer}.aslink:hover{color:var(--accent)}
 .bar2{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.bar2 h2{margin-right:auto}.bar2 h2 small{font-weight:400;margin-left:4px}
 
+/* Folding sections. The checklist keeps its verdict when closed. */
+.bar2 h2{flex:1 1 auto}.fold{font:inherit;color:inherit;letter-spacing:inherit;background:none;border:0;padding:4px 0;width:100%;text-align:left;cursor:pointer}.fold::before{content:"▾";display:inline-block;width:18px;font-size:.85em;color:var(--mute)}.shut .fold::before{content:"▸"}.fold:hover,.fold:hover::before{color:var(--accent)}
+.shut>:not(.bar2,h2,p:has(>b:only-child)),.shut .bar2>:not(h2){display:none!important}.cam.shut>p{display:none}.gate.shut:has(+.cam:not(.shut)),.gate.shut+.cam:not(.shut),.gate:not(.shut):has(+.cam.shut),.gate:not(.shut)+.cam.shut,.news.shut:has(+.users:not(.shut)),.news.shut+.users:not(.shut),.news:not(.shut):has(+.users.shut),.news:not(.shut)+.users.shut{grid-column:1/-1}.top section.shut{align-self:start}section.shut{padding-top:10px;padding-bottom:10px}
+
 /* Labels */
 .tag,.role{display:inline-block;font-size:.76rem;font-weight:600;line-height:1.5;border:1px solid;border-radius:6px;padding:0 7px;white-space:nowrap}
 .tag{color:var(--warn);background:var(--warn-bg);border-color:transparent}.tag.worked,.tag.ok,.tag.cConfirmed,.tag.cSeveral{color:var(--good);background:var(--good-bg)}

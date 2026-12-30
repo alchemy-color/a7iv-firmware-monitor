@@ -343,7 +343,12 @@ pan.addEventListener("scroll",()=>{{place();if(!gliding&&pan.scrollLeft>60)done(
 G("guide-hide").onclick=hide;G("guide-show").onclick=()=>show(1);
 addEventListener("keydown",ev=>{{if(ev.key=="Escape"&&!guide.hidden&&!box.open)hide()}});
 new ResizeObserver(place).observe(document.body);addEventListener("resize",place);
-let seen=false;try{{seen=localStorage.guide=="seen"}}catch{{}}if(!seen)show(1,false);
+// Sections fold from their title and stay as the visitor left them. Alarms are not sections, so they never fold.
+let shut=[];try{{shut=JSON.parse(localStorage.shut||"[]")}}catch{{}}
+document.querySelectorAll("main section").forEach(s=>{{const h=s.querySelector("h2"),b=document.createElement("button"),k=s.classList[0];b.type="button";b.className="fold";b.append(...h.childNodes);h.append(b);
+const set=on=>{{s.classList.toggle("shut",on);b.setAttribute("aria-expanded",!on)}};set(shut.includes(k));
+b.onclick=()=>{{const on=!s.classList.contains("shut");set(on);shut=shut.filter(x=>x!=k);if(on)shut.push(k);if(on&&k=="projects"&&!guide.hidden)hide();try{{localStorage.shut=JSON.stringify(shut)}}catch{{}}}}}});
+let seen=false;try{{seen=localStorage.guide=="seen"}}catch{{}}if(!seen&&!shut.includes("projects"))show(1,false);
 </script></body></html>'''
     (HERE / ("index.html" if me is None else "dashboard.html")).write_text(page, "utf-8")
     print("dashboard refreshed")
