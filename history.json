@@ -4,6 +4,41 @@
   "items": [
    {
     "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "new release",
+    "major": false,
+    "title": "A7M4-ToolKit-v0.1.7-beta1",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.7-beta1"
+   },
+   {
+    "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "new issue:",
+    "major": false,
+    "title": "LogC3 曲线 中灰输出有偏移",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/134"
+   },
+   {
+    "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "proposed:",
+    "major": false,
+    "title": "Show several aspect-ratio frame guides at once (Method 33)",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/pull/133"
+   },
+   {
+    "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "merged:",
+    "major": false,
+    "title": "Open Sony's BIG6 Home screen in movie from a HOME key or swipe down",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/pull/132"
+   },
+   {
+    "project": "Hearts-Ace/lutgo-mobile",
+    "what": "new release",
+    "major": false,
+    "title": "v0.1.6",
+    "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.6"
+   },
+   {
+    "project": "Erlla/sony-a7m4-custom-firmware",
     "what": "release notes changed for",
     "major": false,
     "title": "A7M4-ToolKit-v0.1.7-alpha2",
