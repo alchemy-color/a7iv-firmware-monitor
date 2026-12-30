@@ -1,0 +1,782 @@
+{
+ "_note": "Reviewed history up to 2026-12-30, from public posts. history.json continues it. cases: result is worked, problem or bricked; a reviewed case replaces the automatic one with the same url.",
+ "cases": [
+  {
+   "date": "2026-12-29",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "problem",
+   "text": "alpha2: full-frame 4K jumps back to normal 4K.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/126"
+  },
+  {
+   "date": "2026-12-29",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "worked",
+   "text": "Chinese camera: alpha1 records raw video, open gate and full-frame 4K.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/123"
+  },
+  {
+   "date": "2026-12-29",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "worked",
+   "text": "Timecode sync works with an LTC device.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/125"
+  },
+  {
+   "date": "2026-12-28",
+   "project": "ArcaneLantern/arcane-lantern-patch-kit",
+   "result": "problem",
+   "text": "Open gate worked, then the loader removed itself after the battery was out. The camera was left as Sony made it.",
+   "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/54"
+  },
+  {
+   "date": "2026-12-27",
+   "project": "ArcaneLantern/arcane-lantern-patch-kit",
+   "result": "worked",
+   "text": "PAL camera: temporary loader test worked with 12 features.",
+   "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/45"
+  },
+  {
+   "date": "2026-12-26",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "worked",
+   "text": "Chinese camera with a new mainboard: v0.1.6 installed after a tool fix.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/115"
+  },
+  {
+   "date": "2026-12-23",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "problem",
+   "text": "v0.1.6: 5.7K open gate froze until the battery was removed.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/103"
+  },
+  {
+   "date": "2026-12-21",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "problem",
+   "text": "Custom looks couldn't be imported again after clearing them.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/97"
+  },
+  {
+   "date": "2026-12-21",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "worked",
+   "text": "Three EU cameras: installed, and it works perfectly.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/81#issuecomment-7917252523"
+  },
+  {
+   "date": "2026-12-21",
+   "project": "ArcaneLantern/arcane-lantern-patch-kit",
+   "result": "worked",
+   "text": "Temporary loader test worked with eight features.",
+   "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/17"
+  },
+  {
+   "date": "2026-12-20",
+   "project": "ArcaneLantern/a7iv-open-gate-test",
+   "result": "worked",
+   "text": "The hot pixel fix works. The remaining time display is wrong at 5.7K.",
+   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/40"
+  },
+  {
+   "date": "2026-12-20",
+   "project": "ArcaneLantern/a7iv-open-gate-test",
+   "result": "worked",
+   "text": "PAL camera: open gate and the BIG6 home screen work.",
+   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/41"
+  },
+  {
+   "date": "2026-12-20",
+   "project": "ArcaneLantern/arcane-lantern-patch-kit",
+   "result": "worked",
+   "text": "Temporary loader test worked.",
+   "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/11"
+  },
+  {
+   "date": "2026-12-19",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "worked",
+   "text": "v0.1.6: screen colour calibration loads and works.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/94"
+  },
+  {
+   "date": "2026-12-18",
+   "project": "xcsilent/a7iv-video-extensions",
+   "result": "worked",
+   "text": "Installed from an Android phone in ten minutes. Camera not named.",
+   "url": "https://github.com/xcsilent/a7iv-video-extensions/issues/2"
+  },
+  {
+   "date": "2026-12-17",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "problem",
+   "text": "v0.1.6-beta2 froze after a few photos with auto review on.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/87"
+  },
+  {
+   "date": "2026-12-17",
+   "project": "ArcaneLantern/arcane-lantern-patch-kit",
+   "result": "worked",
+   "text": "The developer's temporary loader test worked.",
+   "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/2"
+  },
+  {
+   "date": "2026-12-16",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "problem",
+   "text": "Memory Recall restores the wrong recording format.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/82"
+  },
+  {
+   "date": "2026-12-16",
+   "project": "ArcaneLantern/arcane-lantern-patch-kit",
+   "result": "bricked",
+   "text": "An FX2, not an α7 IV, was left restarting by an early loader. This is when the project published it; the event was earlier.",
+   "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/blob/HEAD/loader/RULES.md"
+  },
+  {
+   "date": "2026-12-12",
+   "project": "ArcaneLantern/a7iv-open-gate-test",
+   "result": "worked",
+   "text": "Open gate tested at 25 and 30p, up to a measured speed limit.",
+   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/35"
+  },
+  {
+   "date": "2026-12-10",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "problem",
+   "text": "Full-frame 4K froze when the shutter was slower than the frame rate. Issue closed as completed.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/65"
+  },
+  {
+   "date": "2026-12-10",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "problem",
+   "text": "Full-frame 4K 60p got stuck until the battery was removed.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/69"
+  },
+  {
+   "date": "2026-12-09",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "worked",
+   "text": "Hong Kong camera: installed on the second try.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-7557553237"
+  },
+  {
+   "date": "2026-12-09",
+   "project": "ArcaneLantern/a7iv-open-gate-test",
+   "result": "problem",
+   "text": "BIG6 home screen got stuck. Resetting the camera's settings cured it.",
+   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/32"
+  },
+  {
+   "date": "2026-12-03",
+   "project": "ArcaneLantern/a7iv-open-gate-test",
+   "result": "worked",
+   "text": "Kit 2.1 works on Windows and fixes the setup error.",
+   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/8#issuecomment-7387868821"
+  },
+  {
+   "date": "2026-12-01",
+   "project": "ArcaneLantern/a7iv-open-gate-test",
+   "result": "problem",
+   "text": "Swiss/EU camera: 4K open gate refused at step 4, before writing anything.",
+   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/19"
+  },
+  {
+   "date": "2026-11-30",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "problem",
+   "text": "Bursts with FL2 or a custom look sometimes froze for 3 to 5 seconds.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/56"
+  },
+  {
+   "date": "2026-11-30",
+   "project": "ArcaneLantern/a7iv-open-gate-test",
+   "result": "problem",
+   "text": "Hot pixels in dark open gate footage. The same owner later confirmed a fix.",
+   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/18"
+  },
+  {
+   "date": "2026-11-27",
+   "project": "leogenot/sony-a7m4-custom-firmware-open-gate",
+   "result": "worked",
+   "text": "Installed on four cameras, all working well.",
+   "url": "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate/issues/9"
+  },
+  {
+   "date": "2026-11-27",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "worked",
+   "text": "Installed with a Sigma lens attached.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-7213050425"
+  },
+  {
+   "date": "2026-11-26",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "bricked",
+   "text": "The developer's own camera got stuck restarting on test build alpha-dci-0.4. No recovery report found.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/38#issuecomment-7189932565"
+  },
+  {
+   "date": "2026-11-26",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "worked",
+   "text": "Chinese camera: installed after changing from a third-party to a Sony lens.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-7183957989"
+  },
+  {
+   "date": "2026-11-26",
+   "project": "ArcaneLantern/a7iv-open-gate-test",
+   "result": "problem",
+   "text": "Open gate setup stopped at step 1. Fixed in kit 2.1.",
+   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/8"
+  },
+  {
+   "date": "2026-11-24",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "worked",
+   "text": "European camera: v0.1.3 installed and working, but Chinese menu text showed as boxes.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/49"
+  },
+  {
+   "date": "2026-11-24",
+   "project": "ArcaneLantern/a7iv-open-gate-test",
+   "result": "worked",
+   "text": "Beta 0.1 works without issues.",
+   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/6#issuecomment-7144247115"
+  },
+  {
+   "date": "2026-11-18",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "worked",
+   "text": "South Korean camera: installed, and every feature tested works.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-6976495066"
+  },
+  {
+   "date": "2026-11-12",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "worked",
+   "text": "Chinese camera: installed, after connection errors.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-6832149653"
+  },
+  {
+   "date": "2026-11-11",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "worked",
+   "text": "Canadian camera: installed.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-6790195236"
+  },
+  {
+   "date": "2026-11-11",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "worked",
+   "text": "Hong Kong camera: installed after several stalled attempts.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/24#issuecomment-6796659886"
+  },
+  {
+   "date": "2026-11-09",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "worked",
+   "text": "v0.1.1 installed and in normal use.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/19"
+  },
+  {
+   "date": "2026-10-25",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "bricked",
+   "text": "Stuck restarting after an AI flashed colour profiles from the guide. No outcome found.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/4#issuecomment-6404396052"
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-29",
+   "project": "Hearts-Ace/lutgo-mobile",
+   "what": "new release:",
+   "title": "v0.1.5",
+   "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.5",
+   "major": false
+  },
+  {
+   "date": "2026-12-29",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "what": "proposed by leogenot:",
+   "title": "waveform position, size and smoothing",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/pull/129",
+   "major": false
+  },
+  {
+   "date": "2026-12-28",
+   "project": "Sumu559/sony-a7m4-tool-mac",
+   "what": "new release:",
+   "title": "Mac tool 1.04",
+   "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/releases/tag/v1.04-mac-dark",
+   "major": false
+  },
+  {
+   "date": "2026-12-27",
+   "project": "xcsilent/a7iv-video-extensions",
+   "what": "new release:",
+   "title": "v0.21",
+   "url": "https://github.com/xcsilent/a7iv-video-extensions/releases/tag/v0.21-release",
+   "major": false
+  },
+  {
+   "date": "2026-12-27",
+   "project": "happyfrog2026/alpha-recovery-tools",
+   "what": "new release:",
+   "title": "v0.5.3",
+   "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/v0.5.3",
+   "major": false
+  },
+  {
+   "date": "2026-12-27",
+   "project": "happyfrog2026/alpha-recovery-tools",
+   "what": "new release:",
+   "title": "v0.5.2",
+   "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/v0.5.2",
+   "major": false
+  },
+  {
+   "date": "2026-12-27",
+   "project": "Hearts-Ace/lutgo-mobile",
+   "what": "new release:",
+   "title": "v0.1.4",
+   "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.4",
+   "major": false
+  },
+  {
+   "date": "2026-12-26",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "what": "new test release:",
+   "title": "v0.1.7-alpha2",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.7-alpha2",
+   "major": false
+  },
+  {
+   "date": "2026-12-26",
+   "project": "happyfrog2026/alpha-recovery-tools",
+   "what": "new release:",
+   "title": "v0.3.0",
+   "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/v0.3.0",
+   "major": false
+  },
+  {
+   "date": "2026-12-26",
+   "project": "Hearts-Ace/lutgo-mobile",
+   "what": "new release:",
+   "title": "v0.1.3",
+   "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.3",
+   "major": false
+  },
+  {
+   "date": "2026-12-25",
+   "project": "Hearts-Ace/lutgo-mobile",
+   "what": "new release:",
+   "title": "v0.1.2",
+   "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.2",
+   "major": false
+  },
+  {
+   "date": "2026-12-25",
+   "project": "Hearts-Ace/lutgo-mobile",
+   "what": "new release:",
+   "title": "v0.1.1",
+   "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.1",
+   "major": false
+  },
+  {
+   "date": "2026-12-24",
+   "project": "happyfrog2026/alpha-recovery-tools",
+   "what": "added",
+   "title": "α7R III support",
+   "url": "https://github.com/happyfrog2026/alpha-recovery-tools/pull/2",
+   "major": false
+  },
+  {
+   "date": "2026-12-24",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "what": "fixed",
+   "title": "backup names in unlock tool 1.04",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/pull/107",
+   "major": false
+  },
+  {
+   "date": "2026-12-23",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "what": "new release:",
+   "title": "unlock tool 1.04",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/M4%E7%9B%B8%E6%9C%BA%E5%B7%A5%E5%85%B7-v0.1.4",
+   "major": false
+  },
+  {
+   "date": "2026-12-23",
+   "project": "happyfrog2026/alpha-recovery-tools",
+   "what": "new release:",
+   "title": "v0.2.2",
+   "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/v0.2.2",
+   "major": false
+  },
+  {
+   "date": "2026-12-23",
+   "project": "Hearts-Ace/lutgo-mobile",
+   "what": "project started:",
+   "title": "lutgo-mobile",
+   "url": "https://github.com/Hearts-Ace/lutgo-mobile",
+   "major": false
+  },
+  {
+   "date": "2026-12-23",
+   "project": "leogenot/sony-a7m4-custom-firmware-open-gate",
+   "what": "added",
+   "title": "a feature picker for memory cards, never tested on a camera",
+   "url": "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate/pull/24",
+   "major": false
+  },
+  {
+   "date": "2026-12-18",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "what": "new release:",
+   "title": "v0.1.6",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.6",
+   "major": true
+  },
+  {
+   "date": "2026-12-18",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "what": "new test release:",
+   "title": "v0.1.7-alpha1",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.7-alpha1",
+   "major": false
+  },
+  {
+   "date": "2026-12-18",
+   "project": "leogenot/sony-a7m4-custom-firmware-open-gate",
+   "what": "changed direction:",
+   "title": "Erlla's features as memory card modules, not a full firmware",
+   "url": "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate/pull/21#issuecomment-7842626714",
+   "major": true
+  },
+  {
+   "date": "2026-12-17",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "what": "new test release:",
+   "title": "v0.1.6-beta3",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.6-beta3",
+   "major": false
+  },
+  {
+   "date": "2026-12-17",
+   "project": "xcsilent/a7iv-video-extensions",
+   "what": "new release:",
+   "title": "v0.2",
+   "url": "https://github.com/xcsilent/a7iv-video-extensions/releases/tag/v0.2-release",
+   "major": false
+  },
+  {
+   "date": "2026-12-16",
+   "project": "ArcaneLantern/arcane-lantern-patch-kit",
+   "what": "bricking report:",
+   "title": "An FX2, not an α7 IV, was left restarting by an early loader. This is when the project published it; the event was earlier.",
+   "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/blob/HEAD/loader/RULES.md",
+   "major": true
+  },
+  {
+   "date": "2026-12-15",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "what": "new test release:",
+   "title": "v0.1.6-beta2",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.6-beta2",
+   "major": false
+  },
+  {
+   "date": "2026-12-15",
+   "project": "xcsilent/a7iv-video-extensions",
+   "what": "new release:",
+   "title": "v0.1",
+   "url": "https://github.com/xcsilent/a7iv-video-extensions/releases/tag/v0.1-release",
+   "major": false
+  },
+  {
+   "date": "2026-12-13",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "what": "new test release:",
+   "title": "v0.1.6-beta1",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.6-beta1",
+   "major": false
+  },
+  {
+   "date": "2026-12-13",
+   "project": "Sumu559/sony-a7m4-tool-mac",
+   "what": "project started:",
+   "title": "sony-a7m4-tool-mac",
+   "url": "https://github.com/Sumu559/sony-a7m4-tool-mac",
+   "major": false
+  },
+  {
+   "date": "2026-12-13",
+   "project": "Sumu559/sony-a7m4-tool-mac",
+   "what": "new release:",
+   "title": "Mac tool 1.03",
+   "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/releases/tag/v1.03-mac",
+   "major": false
+  },
+  {
+   "date": "2026-12-12",
+   "project": "Max-Sum/a7iv-experiments",
+   "what": "project started:",
+   "title": "a7iv-experiments",
+   "url": "https://github.com/Max-Sum/a7iv-experiments",
+   "major": false
+  },
+  {
+   "date": "2026-12-09",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "what": "new release:",
+   "title": "v0.1.5",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.5",
+   "major": true
+  },
+  {
+   "date": "2026-12-06",
+   "project": "ArcaneLantern/arcane-lantern-patch-kit",
+   "what": "project started:",
+   "title": "arcane-lantern-patch-kit",
+   "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit",
+   "major": false
+  },
+  {
+   "date": "2026-12-06",
+   "project": "ArcaneLantern/a7iv-open-gate-test",
+   "what": "added",
+   "title": "an anamorphic stabilisation option",
+   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/pull/29",
+   "major": false
+  },
+  {
+   "date": "2026-12-05",
+   "project": "zyh00127/a7m4-og2",
+   "what": "project started:",
+   "title": "a7m4-og2",
+   "url": "https://github.com/zyh00127/a7m4-og2",
+   "major": false
+  },
+  {
+   "date": "2026-12-05",
+   "project": "zyh00127/a7m4-og2",
+   "what": "new release:",
+   "title": "v1.0.0-og2",
+   "url": "https://github.com/zyh00127/a7m4-og2/releases/tag/v1.0.0-og2",
+   "major": true
+  },
+  {
+   "date": "2026-12-04",
+   "project": "xcsilent/a7iv-video-extensions",
+   "what": "project started:",
+   "title": "a7iv-video-extensions",
+   "url": "https://github.com/xcsilent/a7iv-video-extensions",
+   "major": false
+  },
+  {
+   "date": "2026-12-03",
+   "project": "ArcaneLantern/a7iv-open-gate-test",
+   "what": "fixed",
+   "title": "the setup error 0x10000004",
+   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/pull/16",
+   "major": false
+  },
+  {
+   "date": "2026-12-03",
+   "project": "ArcaneLantern/a7iv-open-gate-test",
+   "what": "added",
+   "title": "a hot pixel fix",
+   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/pull/20",
+   "major": false
+  },
+  {
+   "date": "2026-11-27",
+   "project": "happyfrog2026/alpha-recovery-tools",
+   "what": "new release:",
+   "title": "v0.1.59",
+   "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/latest",
+   "major": false
+  },
+  {
+   "date": "2026-11-26",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "what": "bricking report:",
+   "title": "The developer's own camera got stuck restarting on test build alpha-dci-0.4. No recovery report found.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/38#issuecomment-7189932565",
+   "major": true
+  },
+  {
+   "date": "2026-11-25",
+   "project": "leogenot/sony-a7m4-custom-firmware-open-gate",
+   "what": "new release:",
+   "title": "beta-0.2",
+   "url": "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate/releases/tag/beta-0.2",
+   "major": true
+  },
+  {
+   "date": "2026-11-25",
+   "project": "leogenot/sony-a7m4-custom-firmware-open-gate",
+   "what": "added",
+   "title": "open gate that stays on without a USB cable",
+   "url": "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate/pull/1",
+   "major": false
+  },
+  {
+   "date": "2026-11-25",
+   "project": "leogenot/sony-a7m4-custom-firmware-open-gate",
+   "what": "added",
+   "title": "an Open Gate page in the camera menu",
+   "url": "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate/pull/2",
+   "major": false
+  },
+  {
+   "date": "2026-11-25",
+   "project": "leogenot/sony-a7m4-custom-firmware-open-gate",
+   "what": "withdrew",
+   "title": "test build alpha-dci-0.4, which left a camera stuck restarting",
+   "url": "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate/pull/7",
+   "major": true
+  },
+  {
+   "date": "2026-11-24",
+   "project": "leogenot/sony-a7m4-custom-firmware-open-gate",
+   "what": "new release:",
+   "title": "beta-0.1",
+   "url": "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate/releases/tag/beta-0.1",
+   "major": true
+  },
+  {
+   "date": "2026-11-21",
+   "project": "leogenot/sony-a7m4-custom-firmware-open-gate",
+   "what": "project started:",
+   "title": "sony-a7m4-custom-firmware-open-gate",
+   "url": "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate",
+   "major": false
+  },
+  {
+   "date": "2026-11-21",
+   "project": "ArcaneLantern/a7iv-open-gate-test",
+   "what": "added",
+   "title": "a macOS version",
+   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/pull/1",
+   "major": false
+  },
+  {
+   "date": "2026-11-20",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "what": "new release:",
+   "title": "v0.1.4",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.4",
+   "major": true
+  },
+  {
+   "date": "2026-11-20",
+   "project": "chengong-art/a7m4-lut-log-shooting",
+   "what": "project started:",
+   "title": "a7m4-lut-log-shooting",
+   "url": "https://github.com/chengong-art/a7m4-lut-log-shooting",
+   "major": false
+  },
+  {
+   "date": "2026-11-20",
+   "project": "ArcaneLantern/a7iv-open-gate-test",
+   "what": "project started:",
+   "title": "a7iv-open-gate-test",
+   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test",
+   "major": false
+  },
+  {
+   "date": "2026-11-20",
+   "project": "happyfrog2026/alpha-recovery-tools",
+   "what": "project started:",
+   "title": "alpha-recovery-tools",
+   "url": "https://github.com/happyfrog2026/alpha-recovery-tools",
+   "major": false
+  },
+  {
+   "date": "2026-11-18",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "what": "new release:",
+   "title": "v0.1.3",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.3",
+   "major": true
+  },
+  {
+   "date": "2026-11-10",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "what": "new release:",
+   "title": "unlock tool V1.03",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-Agent-ToolKit-V1.03",
+   "major": false
+  },
+  {
+   "date": "2026-11-10",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "what": "new release:",
+   "title": "unlock tool V1.01",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-Agent-ToolKit-V1.01",
+   "major": false
+  },
+  {
+   "date": "2026-11-10",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "what": "new release:",
+   "title": "unlock tool V1.00",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-Agent-ToolKit-V1.00",
+   "major": false
+  },
+  {
+   "date": "2026-11-09",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "what": "new release:",
+   "title": "v0.1.2",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.2",
+   "major": true
+  },
+  {
+   "date": "2026-11-08",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "what": "new release:",
+   "title": "luts-v1.0.1",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/luts-v1.0.1",
+   "major": false
+  },
+  {
+   "date": "2026-11-06",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "what": "new release:",
+   "title": "v0.1.1",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.1",
+   "major": true
+  },
+  {
+   "date": "2026-11-06",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "what": "new release:",
+   "title": "v0.1.0",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.0",
+   "major": true
+  },
+  {
+   "date": "2026-10-25",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "what": "bricking report:",
+   "title": "Stuck restarting after an AI flashed colour profiles from the guide. No outcome found.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/4#issuecomment-6404396052",
+   "major": true
+  },
+  {
+   "date": "2026-10-12",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "what": "project started:",
+   "title": "sony-a7m4-custom-firmware",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware",
+   "major": false
+  }
+ ]
+}

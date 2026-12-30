@@ -62,6 +62,20 @@ def bug(title,labels=()):
     if OTHER.search(names) and not A7IV.search(names): return False
     return bool(l&{"bug","problem"} or "result: partly" in l or "result: fails" in l or (BUG.search(title) and not ASK.search(title)))
 
+# An owner saying that an install or feature worked. Questions, conditions and "not" don't count.
+GOOD=re.compile(r"刷(?:机|入|写)?成功|成功(?:跑通|刷|安装|写入|升级)|安装成功|成功安装|终于成功|成功\s*[，,]\s*感谢|已?跑通|大成功|\b(?:works?|working|worked|runs?|running) (?:perfectly|flawlessly|great|well|smoothly|fine|without (?:any )?(?:issues?|problems?))|\bsuccessful(?:ly)? (?:install|flash|updat)\w*|\b(?:install|flash|updat)ed \w* ?successfully|\bflawless\b|\beverything (?:is )?work(?:s|ing)\b",re.I)
+NOTGOOD=re.compile(r"\b(?:not|never|no|if|unless|until|would|should|could|hope|once|does|n['’]t|anyone|sharing|share)\b[^.,]{0,30}$|(?:没有?|未|不|无法|如果|能否|是否|才能|怎么|希望|之前)[^，。]{0,8}$",re.I)
+def worked(title, text=""):
+    """A sentence reporting success on this camera, or None. ArcaneLantern's form states camera and result."""
+    cam=re.search(r"(?mi)^#+ Camera\s+([^\n]+)",text or ""); res=re.search(r"(?mi)^#+ Result\s+([^\n]+)",text or "")
+    names=title+" "+(cam[1] if cam else "")
+    if OTHER.search(names) and not A7IV.search(names): return None
+    if res: return title if re.match(r"works\b",res[1].strip(),re.I) else None
+    for s in plain(title+".\n\n"+re.sub(r"(?m)^\s*>.*$","",text or "")):
+        for part in re.split(r"(?<=[，。,;])",s):
+            m=GOOD.search(part)
+            if m and not re.search(r"[?？]|吗",part) and not NOTGOOD.search(part[:m.start()]): return cut(s,220)
+
 EUROPE=re.compile(r"\b(?:EU|CEC|UK|Europe(?:an)?|Spain|Spanish|German\w*|France|French|Ital(?:y|ian)|Swiss|Switzerland|Austria\w*|Poland|Polish|Netherlands|Dutch|Belgi\w+|Swed\w+|Denmark|Danish|Norw\w+|Finland|Finnish|Ireland|Irish|Greece|Greek|Czech\w*|Hungar\w+|Romania\w*)\b|欧版|欧洲|歐版|歐洲|欧水|德版|德国|法国|英版|英国|葡萄牙|西班牙|意大利|瑞士",re.I)
 BUILD=re.compile(r"alpha[ -]?\d|0\.?1\.?7[ -]?a(?:lpha)?[ -]?\d",re.I)
 def europe(text):
@@ -161,6 +175,11 @@ def repo(name, old, since):
             e = {"kind": "new_issue" if i["created_at"] >= since else "issue_updated", "number": i["number"],
                  "type": "pull request" if "pull_request" in i else "issue", "title": i["title"], "state": i["state"],
                  "url": i["html_url"], "body": cut(i["body"])}
+            def success(who, url, text, title=i["title"]):
+                if who not in MAINTAINER and "pull_request" not in i and (q := worked(title, text)):
+                    ev.append({"kind": "user_success", "title": q, "url": url, "note": "An owner's success, found by wording. Open it and note the camera, region and build before relying on it."})
+            if i["created_at"] >= since:
+                success(i["author_association"], i["html_url"], i["body"])
             if i["author_association"] in MAINTAINER and i["created_at"] >= since:
                 notice(i["title"] + ".\n\n" + (i["body"] or ""), i["html_url"])
             if ((i.get("pull_request") or {}).get("merged_at") or "") >= since and not CHORE.search(i["title"]) and not announcement(i["body"]):
@@ -169,6 +188,8 @@ def repo(name, old, since):
                 c = gh(f"repos/{name}/issues/{i['number']}/comments?since={since}&per_page=100", True)
                 for x in c:
                     region(x["html_url"], i["title"], x["updated_at"], x["body"])
+                    if not (OTHER.search(i["title"]) and not A7IV.search(i["title"])):
+                        success(x["author_association"], x["html_url"], x["body"], "")
                     if x["author_association"] in MAINTAINER:
                         notice(x["body"], x["html_url"])
                     if q := bricking(x["body"]):
@@ -214,28 +235,35 @@ def sony(_, old, __):
     return v, [{"kind": "sony_firmware", "version": x, "url": SONY} for x in v if old and x not in old]
 
 SAY = {"announcement": "announces:", "merged": "merged:", "possible_bricking": "possible bricking report, not confirmed:", "new_release": "new release", "release_files_changed": "replaced the download for", "release_notes_changed": "release notes changed for",
-       "release_removed": "release removed:", "repo_archived": "project archived", "new_issue": "new issue:", "new_project": "new project", "sony_firmware": "new official firmware"}
+       "release_removed": "release removed:", "repo_archived": "project archived", "new_issue": "new issue:", "new_project": "new project", "user_success": "worked:", "sony_firmware": "new official firmware"}
 
 MAJOR_KINDS = {"announcement", "possible_bricking", "repo_archived", "release_removed", "sony_firmware"}
 
 def record(result):
     """Add this run's main changes to history.json, for the news box."""
     items = []
+    info = json.loads((HERE / "projects.json").read_text("utf-8"))
+    p = HERE / "history.json"
+    days = json.loads(p.read_text("utf-8")) if p.exists() else []
+    good = {x["url"] for v in result["events"].values() for x in v if x["kind"] == "user_success"}
+    listed = {x["url"] for d in days for x in d["items"] if x.get("case")}
     for src, evs in result["events"].items():
         for x in evs:
             if x["kind"] not in SAY or (x["kind"] == "new_project" and not A7IV.search(x["repo"] + " " + (x["about"] or ""))):
                 continue
             if x["kind"] == "new_issue" and (CHORE.search(x["title"]) or (x["type"] == "pull request" and x["state"] == "closed") or (OTHER.search(x["title"]) and not A7IV.search(x["title"]))):
                 continue
+            case = {"possible_bricking": "bricked", "user_success": "worked"}.get(x["kind"]) or ("problem" if x["kind"] == "new_issue" and x["type"] == "issue" and bug(x["title"]) else None)
+            if case and x["url"] in listed or x["kind"] == "new_issue" and x["url"] in good:
+                continue
+            firmware = info.get(src, {}).get("type") == "Custom firmware" and not re.search(r"lut|agent|相机工具", x.get("tag") or "", re.I)
             if x["kind"] == "merged" and re.match(r"add(?:s|ed)? ", x["title"], re.I):
                 x = x | {"title": x["title"].split(" ", 1)[1], "said": "added"}
             if x["kind"] == "new_issue" and x["type"] == "pull request":
                 x = x | {"said": "proposed:"}
-            items.append({"project": "Sony" if src == "sony" else "GitHub search" if src == "github-search" else src, "what": x.get("said") or SAY[x["kind"]], "major": x["kind"] in MAJOR_KINDS or (x["kind"] == "new_release" and not x["prerelease"]),
-                          "title": x.get("title") or x.get("tag") or x.get("repo") or x.get("version") or "details", "url": x["url"]})
+            items.append({"project": "Sony" if src == "sony" else "GitHub search" if src == "github-search" else src, "what": x.get("said") or SAY[x["kind"]], "major": x["kind"] in MAJOR_KINDS or (x["kind"] == "new_release" and not x["prerelease"] and firmware),
+                          "title": x.get("title") or x.get("tag") or x.get("repo") or x.get("version") or "details", "url": x["url"]} | ({"case": case} if case else {}))
     items.sort(key=lambda x: (not x["major"], x["what"] != SAY["possible_bricking"]))
-    p = HERE / "history.json"
-    days = json.loads(p.read_text("utf-8")) if p.exists() else []
     if items:
         date = result["checked"][:10]
         if days and days[0]["date"] == date: days[0]["items"] = items + days[0]["items"]
