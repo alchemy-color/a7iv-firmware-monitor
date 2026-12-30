@@ -1,6 +1,21 @@
 {
+ "chengong-art/a7m4-lut-log-shooting": {
+  "checked": "2026-12-30T10:01:29Z",
+  "data": {
+   "releases": {},
+   "archived": false,
+   "pushed": "2026-12-30T02:09:11Z",
+   "open_issues": 1,
+   "url": "https://github.com/chengong-art/a7m4-lut-log-shooting",
+   "issues": {},
+   "brick_seen": [],
+   "alerts": [],
+   "europe": [],
+   "notices": []
+  }
+ },
  "xcsilent/a7iv-video-extensions": {
-  "checked": "2026-12-30T09:58:27Z",
+  "checked": "2026-12-30T10:01:29Z",
   "data": {
    "releases": {
     "v0.21-release": {
@@ -82,23 +97,8 @@
    "notices": []
   }
  },
- "chengong-art/a7m4-lut-log-shooting": {
-  "checked": "2026-12-30T09:58:27Z",
-  "data": {
-   "releases": {},
-   "archived": false,
-   "pushed": "2026-12-30T02:09:11Z",
-   "open_issues": 1,
-   "url": "https://github.com/chengong-art/a7m4-lut-log-shooting",
-   "issues": {},
-   "brick_seen": [],
-   "alerts": [],
-   "europe": [],
-   "notices": []
-  }
- },
  "leogenot/sony-a7m4-custom-firmware-open-gate": {
-  "checked": "2026-12-30T09:58:27Z",
+  "checked": "2026-12-30T10:01:29Z",
   "data": {
    "releases": {
     "beta-0.2": {
@@ -194,8 +194,23 @@
    ]
   }
  },
+ "Max-Sum/a7iv-experiments": {
+  "checked": "2026-12-30T10:01:29Z",
+  "data": {
+   "releases": {},
+   "archived": false,
+   "pushed": "2026-12-17T09:10:24Z",
+   "open_issues": 0,
+   "url": "https://github.com/Max-Sum/a7iv-experiments",
+   "issues": {},
+   "brick_seen": [],
+   "alerts": [],
+   "europe": [],
+   "notices": []
+  }
+ },
  "Erlla/sony-a7m4-custom-firmware": {
-  "checked": "2026-12-30T09:58:27Z",
+  "checked": "2026-12-30T10:01:29Z",
   "data": {
    "releases": {
     "A7M4-ToolKit-v0.1.7-alpha2": {
@@ -502,7 +517,7 @@
      "title": "[bug]017a2 「多重曝光」触发 条件苛刻",
      "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/127",
      "state": "open",
-     "updated": "2026-12-29T18:05:49Z",
+     "updated": "2026-12-30T09:59:11Z",
      "bug": true
     },
     "126": {
@@ -850,186 +865,8 @@
    "notices": []
   }
  },
- "Max-Sum/a7iv-experiments": {
-  "checked": "2026-12-30T09:58:27Z",
-  "data": {
-   "releases": {},
-   "archived": false,
-   "pushed": "2026-12-17T09:10:24Z",
-   "open_issues": 0,
-   "url": "https://github.com/Max-Sum/a7iv-experiments",
-   "issues": {},
-   "brick_seen": [],
-   "alerts": [],
-   "europe": [],
-   "notices": []
-  }
- },
- "ArcaneLantern/a7iv-open-gate-test": {
-  "checked": "2026-12-30T09:58:27Z",
-  "data": {
-   "releases": {},
-   "archived": false,
-   "pushed": "2026-12-23T23:07:59Z",
-   "open_issues": 30,
-   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test",
-   "issues": {
-    "41": {
-     "title": "A7 IV: Big 6 HOME key assignment survives cold boot (key keeps working without re-applying)",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/41",
-     "state": "open",
-     "updated": "2026-12-21T04:56:59Z",
-     "bug": false
-    },
-    "40": {
-     "title": "Display wrong time left to record",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/40",
-     "state": "open",
-     "updated": "2026-12-20T14:23:52Z",
-     "bug": true
-    },
-    "39": {
-     "title": "OpenGate A7 R IV",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/39",
-     "state": "open",
-     "updated": "2026-12-18T13:33:25Z",
-     "bug": false
-    },
-    "38": {
-     "title": "A7IV 5.7k or 4k opengate 30p?",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/38",
-     "state": "open",
-     "updated": "2026-12-23T23:37:31Z",
-     "bug": false
-    },
-    "32": {
-     "title": "Big 6 Home Screen Stuck on A7iv",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/32",
-     "state": "open",
-     "updated": "2026-12-20T12:35:17Z",
-     "bug": true
-    },
-    "31": {
-     "title": "HDMI Output Aspect Ratio Issue with Open Gate Mode (4224 × 2816) on Sony A7S III",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/31",
-     "state": "open",
-     "updated": "2026-12-20T12:35:24Z",
-     "bug": false
-    },
-    "30": {
-     "title": "Research: Full-frame 4K30 HEVC 70–100 Mbps on A7 IV",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/30",
-     "state": "open",
-     "updated": "2026-12-20T13:05:19Z",
-     "bug": false
-    },
-    "25": {
-     "title": "Android app: vertical size/codec lists and remember the last choices",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/25",
-     "state": "open",
-     "updated": "2026-12-05T21:33:27Z",
-     "bug": false
-    },
-    "19": {
-     "title": "A7 IV, firmware 6.02 (Swiss/EU unit, set to NTSC for the test), macOS, kit 2.0",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/19",
-     "state": "open",
-     "updated": "2026-12-01T18:26:52Z",
-     "bug": false
-    },
-    "18": {
-     "title": "hot pixels while using open gate on a7iv",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/18",
-     "state": "open",
-     "updated": "2026-12-03T06:10:22Z",
-     "bug": true
-    },
-    "15": {
-     "title": "Hola, estoy interesado en el proyecto Open Gate que hiceiron para la Sony A7 IV. ¿Podrían crear una version para sony fx9?",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/15",
-     "state": "open",
-     "updated": "2026-11-30T00:47:54Z",
-     "bug": false
-    },
-    "14": {
-     "title": "Port the code to microcontrollers",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/14",
-     "state": "open",
-     "updated": "2026-11-29T12:56:36Z",
-     "bug": false
-    },
-    "13": {
-     "title": "Sony A75",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/13",
-     "state": "open",
-     "updated": "2026-12-05T17:40:14Z",
-     "bug": false
-    },
-    "11": {
-     "title": "FX3A support (open-gate 3:2)",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/11",
-     "state": "open",
-     "updated": "2026-11-27T19:21:08Z",
-     "bug": false
-    },
-    "10": {
-     "title": "Make Android app via Github actions",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/10",
-     "state": "open",
-     "updated": "2026-11-29T00:35:17Z",
-     "bug": false
-    },
-    "9": {
-     "title": "Opengate Sony A74",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/9",
-     "state": "open",
-     "updated": "2026-11-27T07:42:15Z",
-     "bug": false
-    },
-    "7": {
-     "title": "Original A7S (ILCE-7S): encoder limits and software modification research",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/7",
-     "state": "open",
-     "updated": "2026-11-26T07:22:30Z",
-     "bug": false
-    },
-    "6": {
-     "title": "Open gate built into Erlla's custom firmware (v0.1.3) and kept across power cycles",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/6",
-     "state": "open",
-     "updated": "2026-11-25T12:06:28Z",
-     "bug": false
-    },
-    "5": {
-     "title": "Custom grid",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/5",
-     "state": "open",
-     "updated": "2026-11-22T18:11:49Z",
-     "bug": false
-    },
-    "4": {
-     "title": "Cine El and Preview LUT",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/4",
-     "state": "open",
-     "updated": "2026-12-05T18:09:39Z",
-     "bug": false
-    },
-    "2": {
-     "title": "macOS native app (Older topic: Using an Android emulator on macOS)",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/2",
-     "state": "open",
-     "updated": "2026-11-23T17:59:25Z",
-     "bug": false
-    }
-   },
-   "brick_seen": [],
-   "alerts": [],
-   "europe": [],
-   "notices": []
-  }
- },
  "ArcaneLantern/arcane-lantern-patch-kit": {
-  "checked": "2026-12-30T09:58:27Z",
+  "checked": "2026-12-30T10:01:29Z",
   "data": {
    "releases": {},
    "archived": false,
@@ -1191,8 +1028,171 @@
    "notices": []
   }
  },
+ "ArcaneLantern/a7iv-open-gate-test": {
+  "checked": "2026-12-30T10:01:29Z",
+  "data": {
+   "releases": {},
+   "archived": false,
+   "pushed": "2026-12-23T23:07:59Z",
+   "open_issues": 30,
+   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test",
+   "issues": {
+    "41": {
+     "title": "A7 IV: Big 6 HOME key assignment survives cold boot (key keeps working without re-applying)",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/41",
+     "state": "open",
+     "updated": "2026-12-21T04:56:59Z",
+     "bug": false
+    },
+    "40": {
+     "title": "Display wrong time left to record",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/40",
+     "state": "open",
+     "updated": "2026-12-20T14:23:52Z",
+     "bug": true
+    },
+    "39": {
+     "title": "OpenGate A7 R IV",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/39",
+     "state": "open",
+     "updated": "2026-12-18T13:33:25Z",
+     "bug": false
+    },
+    "38": {
+     "title": "A7IV 5.7k or 4k opengate 30p?",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/38",
+     "state": "open",
+     "updated": "2026-12-23T23:37:31Z",
+     "bug": false
+    },
+    "32": {
+     "title": "Big 6 Home Screen Stuck on A7iv",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/32",
+     "state": "open",
+     "updated": "2026-12-20T12:35:17Z",
+     "bug": true
+    },
+    "31": {
+     "title": "HDMI Output Aspect Ratio Issue with Open Gate Mode (4224 × 2816) on Sony A7S III",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/31",
+     "state": "open",
+     "updated": "2026-12-20T12:35:24Z",
+     "bug": false
+    },
+    "30": {
+     "title": "Research: Full-frame 4K30 HEVC 70–100 Mbps on A7 IV",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/30",
+     "state": "open",
+     "updated": "2026-12-20T13:05:19Z",
+     "bug": false
+    },
+    "25": {
+     "title": "Android app: vertical size/codec lists and remember the last choices",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/25",
+     "state": "open",
+     "updated": "2026-12-05T21:33:27Z",
+     "bug": false
+    },
+    "19": {
+     "title": "A7 IV, firmware 6.02 (Swiss/EU unit, set to NTSC for the test), macOS, kit 2.0",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/19",
+     "state": "open",
+     "updated": "2026-12-01T18:26:52Z",
+     "bug": false
+    },
+    "18": {
+     "title": "hot pixels while using open gate on a7iv",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/18",
+     "state": "open",
+     "updated": "2026-12-03T06:10:22Z",
+     "bug": true
+    },
+    "15": {
+     "title": "Hola, estoy interesado en el proyecto Open Gate que hiceiron para la Sony A7 IV. ¿Podrían crear una version para sony fx9?",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/15",
+     "state": "open",
+     "updated": "2026-11-30T00:47:54Z",
+     "bug": false
+    },
+    "14": {
+     "title": "Port the code to microcontrollers",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/14",
+     "state": "open",
+     "updated": "2026-11-29T12:56:36Z",
+     "bug": false
+    },
+    "13": {
+     "title": "Sony A75",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/13",
+     "state": "open",
+     "updated": "2026-12-05T17:40:14Z",
+     "bug": false
+    },
+    "11": {
+     "title": "FX3A support (open-gate 3:2)",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/11",
+     "state": "open",
+     "updated": "2026-11-27T19:21:08Z",
+     "bug": false
+    },
+    "10": {
+     "title": "Make Android app via Github actions",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/10",
+     "state": "open",
+     "updated": "2026-11-29T00:35:17Z",
+     "bug": false
+    },
+    "9": {
+     "title": "Opengate Sony A74",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/9",
+     "state": "open",
+     "updated": "2026-11-27T07:42:15Z",
+     "bug": false
+    },
+    "7": {
+     "title": "Original A7S (ILCE-7S): encoder limits and software modification research",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/7",
+     "state": "open",
+     "updated": "2026-11-26T07:22:30Z",
+     "bug": false
+    },
+    "6": {
+     "title": "Open gate built into Erlla's custom firmware (v0.1.3) and kept across power cycles",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/6",
+     "state": "open",
+     "updated": "2026-11-25T12:06:28Z",
+     "bug": false
+    },
+    "5": {
+     "title": "Custom grid",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/5",
+     "state": "open",
+     "updated": "2026-11-22T18:11:49Z",
+     "bug": false
+    },
+    "4": {
+     "title": "Cine El and Preview LUT",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/4",
+     "state": "open",
+     "updated": "2026-12-05T18:09:39Z",
+     "bug": false
+    },
+    "2": {
+     "title": "macOS native app (Older topic: Using an Android emulator on macOS)",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/2",
+     "state": "open",
+     "updated": "2026-11-23T17:59:25Z",
+     "bug": false
+    }
+   },
+   "brick_seen": [],
+   "alerts": [],
+   "europe": [],
+   "notices": []
+  }
+ },
  "zyh00127/a7m4-og2": {
-  "checked": "2026-12-30T09:58:27Z",
+  "checked": "2026-12-30T10:01:29Z",
   "data": {
    "releases": {
     "v1.0.0-og2": {
@@ -1227,7 +1227,7 @@
   }
  },
  "Sumu559/sony-a7m4-tool-mac": {
-  "checked": "2026-12-30T09:58:27Z",
+  "checked": "2026-12-30T10:01:29Z",
   "data": {
    "releases": {
     "v1.04-mac-dark": {
@@ -1278,8 +1278,94 @@
    "notices": []
   }
  },
+ "Hearts-Ace/lutgo-mobile": {
+  "checked": "2026-12-30T10:01:29Z",
+  "data": {
+   "releases": {
+    "v0.1.5": {
+     "name": "Lutgo Android v0.1.5 公开内测",
+     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.5",
+     "prerelease": false,
+     "published": "2026-12-29T15:53:52Z",
+     "body_sha": "b397c4c60f170a6a17216387b86e3b37c8b4eabb076ff180e2554d51c3f6fb4f",
+     "assets": {
+      "LutgoMobile-v0.1.5-release.apk": [
+       94388377,
+       "sha256:00f53dd94ecb18e353aa853cc0cea79baef4752dcc7beedc7d5a31e54429f288",
+       "2026-12-29T15:53:51Z"
+      ]
+     }
+    },
+    "v0.1.4": {
+     "name": "Lutgo Android v0.1.4 公开内测",
+     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.4",
+     "prerelease": false,
+     "published": "2026-12-27T12:04:33Z",
+     "body_sha": "6187f74baf4ef50b81a3dc2f1a524c4b382cdc79765e2a041591bc9ee1f3f9f4",
+     "assets": {
+      "LutgoMobile-v0.1.4-release.apk": [
+       94421145,
+       "sha256:015a3bc26f9d2ef25cc27c46250ab1779b68d33c8b89c06293e0e17b15450876",
+       "2026-12-27T12:04:32Z"
+      ]
+     }
+    },
+    "v0.1.3": {
+     "name": "Lutgo Android v0.1.3 公开内测",
+     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.3",
+     "prerelease": false,
+     "published": "2026-12-26T05:15:40Z",
+     "body_sha": "c60ccee6194fe4673a91a1243e60523fdb9e3472de5da54dd107e6d795c65d0a",
+     "assets": {
+      "LutgoMobile-v0.1.3-release.apk": [
+       95048925,
+       "sha256:047b34af51feed9a6555798a9267b4877eaf02a335637d898ae4f0994a543432",
+       "2026-12-26T05:15:39Z"
+      ]
+     }
+    },
+    "v0.1.2": {
+     "name": "Lutgo Android v0.1.2 公开内测",
+     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.2",
+     "prerelease": false,
+     "published": "2026-12-25T12:41:40Z",
+     "body_sha": "b0f3dfef9daa4f9f15a0f0c3c51841b490431fa7d5a056d1b86a87c600570296",
+     "assets": {
+      "LutgoMobile-v0.1.2-release.apk": [
+       96471921,
+       "sha256:a2a4f207760cf4b55507f93eb02c392cf6c7207efd5beb0263fe3a91f329183e",
+       "2026-12-25T12:41:39Z"
+      ]
+     }
+    },
+    "v0.1.1": {
+     "name": "Lutgo Android v0.1.1 公开内测",
+     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.1",
+     "prerelease": false,
+     "published": "2026-12-25T07:06:39Z",
+     "body_sha": "580c05c3f9f03c8796a5cb150939487092406a4d641dbfc4fffc3a298fed8d45",
+     "assets": {
+      "LutgoMobile-v0.1.1-release.apk": [
+       96406385,
+       "sha256:2d9c18a2588e8da2fa0f795e35ca60a40e8c4761213275dd980ae72e3e106f3a",
+       "2026-12-25T07:06:38Z"
+      ]
+     }
+    }
+   },
+   "archived": false,
+   "pushed": "2026-12-29T15:53:52Z",
+   "open_issues": 0,
+   "url": "https://github.com/Hearts-Ace/lutgo-mobile",
+   "issues": {},
+   "brick_seen": [],
+   "alerts": [],
+   "europe": [],
+   "notices": []
+  }
+ },
  "happyfrog2026/alpha-recovery-tools": {
-  "checked": "2026-12-30T09:58:27Z",
+  "checked": "2026-12-30T10:01:29Z",
   "data": {
    "releases": {
     "v0.5.3": {
@@ -1389,94 +1475,8 @@
    "notices": []
   }
  },
- "Hearts-Ace/lutgo-mobile": {
-  "checked": "2026-12-30T09:58:27Z",
-  "data": {
-   "releases": {
-    "v0.1.5": {
-     "name": "Lutgo Android v0.1.5 公开内测",
-     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.5",
-     "prerelease": false,
-     "published": "2026-12-29T15:53:52Z",
-     "body_sha": "b397c4c60f170a6a17216387b86e3b37c8b4eabb076ff180e2554d51c3f6fb4f",
-     "assets": {
-      "LutgoMobile-v0.1.5-release.apk": [
-       94388377,
-       "sha256:00f53dd94ecb18e353aa853cc0cea79baef4752dcc7beedc7d5a31e54429f288",
-       "2026-12-29T15:53:51Z"
-      ]
-     }
-    },
-    "v0.1.4": {
-     "name": "Lutgo Android v0.1.4 公开内测",
-     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.4",
-     "prerelease": false,
-     "published": "2026-12-27T12:04:33Z",
-     "body_sha": "6187f74baf4ef50b81a3dc2f1a524c4b382cdc79765e2a041591bc9ee1f3f9f4",
-     "assets": {
-      "LutgoMobile-v0.1.4-release.apk": [
-       94421145,
-       "sha256:015a3bc26f9d2ef25cc27c46250ab1779b68d33c8b89c06293e0e17b15450876",
-       "2026-12-27T12:04:32Z"
-      ]
-     }
-    },
-    "v0.1.3": {
-     "name": "Lutgo Android v0.1.3 公开内测",
-     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.3",
-     "prerelease": false,
-     "published": "2026-12-26T05:15:40Z",
-     "body_sha": "c60ccee6194fe4673a91a1243e60523fdb9e3472de5da54dd107e6d795c65d0a",
-     "assets": {
-      "LutgoMobile-v0.1.3-release.apk": [
-       95048925,
-       "sha256:047b34af51feed9a6555798a9267b4877eaf02a335637d898ae4f0994a543432",
-       "2026-12-26T05:15:39Z"
-      ]
-     }
-    },
-    "v0.1.2": {
-     "name": "Lutgo Android v0.1.2 公开内测",
-     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.2",
-     "prerelease": false,
-     "published": "2026-12-25T12:41:40Z",
-     "body_sha": "b0f3dfef9daa4f9f15a0f0c3c51841b490431fa7d5a056d1b86a87c600570296",
-     "assets": {
-      "LutgoMobile-v0.1.2-release.apk": [
-       96471921,
-       "sha256:a2a4f207760cf4b55507f93eb02c392cf6c7207efd5beb0263fe3a91f329183e",
-       "2026-12-25T12:41:39Z"
-      ]
-     }
-    },
-    "v0.1.1": {
-     "name": "Lutgo Android v0.1.1 公开内测",
-     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.1",
-     "prerelease": false,
-     "published": "2026-12-25T07:06:39Z",
-     "body_sha": "580c05c3f9f03c8796a5cb150939487092406a4d641dbfc4fffc3a298fed8d45",
-     "assets": {
-      "LutgoMobile-v0.1.1-release.apk": [
-       96406385,
-       "sha256:2d9c18a2588e8da2fa0f795e35ca60a40e8c4761213275dd980ae72e3e106f3a",
-       "2026-12-25T07:06:38Z"
-      ]
-     }
-    }
-   },
-   "archived": false,
-   "pushed": "2026-12-29T15:53:52Z",
-   "open_issues": 0,
-   "url": "https://github.com/Hearts-Ace/lutgo-mobile",
-   "issues": {},
-   "brick_seen": [],
-   "alerts": [],
-   "europe": [],
-   "notices": []
-  }
- },
  "sony": {
-  "checked": "2026-12-30T09:58:27Z",
+  "checked": "2026-12-30T10:01:29Z",
   "data": [
    "1.01",
    "1.10",
@@ -1495,7 +1495,7 @@
   ]
  },
  "github-search": {
-  "checked": "2026-12-30T09:58:27Z",
+  "checked": "2026-12-30T10:01:29Z",
   "data": [
    "06JS/Sony-A6700-screen-color-calibration",
    "16480000/sony-a7iv-qemu",
