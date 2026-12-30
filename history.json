@@ -3,6 +3,13 @@
   "date": "2026-12-30",
   "items": [
    {
+    "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "release notes changed for",
+    "major": false,
+    "title": "A7M4-ToolKit-v0.1.7-alpha2",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.7-alpha2"
+   },
+   {
     "project": "leogenot/sony-a7m4-custom-firmware-open-gate",
     "what": "announces:",
     "major": true,

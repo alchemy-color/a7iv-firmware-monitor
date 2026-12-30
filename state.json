@@ -1,6 +1,6 @@
 {
  "chengong-art/a7m4-lut-log-shooting": {
-  "checked": "2026-12-30T10:01:29Z",
+  "checked": "2026-12-30T10:06:19Z",
   "data": {
    "releases": {},
    "archived": false,
@@ -15,7 +15,7 @@
   }
  },
  "xcsilent/a7iv-video-extensions": {
-  "checked": "2026-12-30T10:01:29Z",
+  "checked": "2026-12-30T10:06:19Z",
   "data": {
    "releases": {
     "v0.21-release": {
@@ -98,7 +98,7 @@
   }
  },
  "leogenot/sony-a7m4-custom-firmware-open-gate": {
-  "checked": "2026-12-30T10:01:29Z",
+  "checked": "2026-12-30T10:06:19Z",
   "data": {
    "releases": {
     "beta-0.2": {
@@ -194,23 +194,8 @@
    ]
   }
  },
- "Max-Sum/a7iv-experiments": {
-  "checked": "2026-12-30T10:01:29Z",
-  "data": {
-   "releases": {},
-   "archived": false,
-   "pushed": "2026-12-17T09:10:24Z",
-   "open_issues": 0,
-   "url": "https://github.com/Max-Sum/a7iv-experiments",
-   "issues": {},
-   "brick_seen": [],
-   "alerts": [],
-   "europe": [],
-   "notices": []
-  }
- },
  "Erlla/sony-a7m4-custom-firmware": {
-  "checked": "2026-12-30T10:01:29Z",
+  "checked": "2026-12-30T10:06:19Z",
   "data": {
    "releases": {
     "A7M4-ToolKit-v0.1.7-alpha2": {
@@ -218,7 +203,7 @@
      "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.7-alpha2",
      "prerelease": true,
      "published": "2026-12-26T10:03:13Z",
-     "body_sha": "eaf1170547ea018bc0d5ce82bcfd8aeee32125d6caa7b13221e8d7e369062d10",
+     "body_sha": "40be79831e069408dc466eeb20938b614546fd263a6387d544c299417acaaccb",
      "assets": {
       "BODYDATA.DAT": [
        757480856,
@@ -865,8 +850,23 @@
    "notices": []
   }
  },
+ "Max-Sum/a7iv-experiments": {
+  "checked": "2026-12-30T10:06:19Z",
+  "data": {
+   "releases": {},
+   "archived": false,
+   "pushed": "2026-12-17T09:10:24Z",
+   "open_issues": 0,
+   "url": "https://github.com/Max-Sum/a7iv-experiments",
+   "issues": {},
+   "brick_seen": [],
+   "alerts": [],
+   "europe": [],
+   "notices": []
+  }
+ },
  "ArcaneLantern/arcane-lantern-patch-kit": {
-  "checked": "2026-12-30T10:01:29Z",
+  "checked": "2026-12-30T10:06:19Z",
   "data": {
    "releases": {},
    "archived": false,
@@ -1029,7 +1029,7 @@
   }
  },
  "ArcaneLantern/a7iv-open-gate-test": {
-  "checked": "2026-12-30T10:01:29Z",
+  "checked": "2026-12-30T10:06:19Z",
   "data": {
    "releases": {},
    "archived": false,
@@ -1192,7 +1192,7 @@
   }
  },
  "zyh00127/a7m4-og2": {
-  "checked": "2026-12-30T10:01:29Z",
+  "checked": "2026-12-30T10:06:19Z",
   "data": {
    "releases": {
     "v1.0.0-og2": {
@@ -1227,7 +1227,7 @@
   }
  },
  "Sumu559/sony-a7m4-tool-mac": {
-  "checked": "2026-12-30T10:01:29Z",
+  "checked": "2026-12-30T10:06:19Z",
   "data": {
    "releases": {
     "v1.04-mac-dark": {
@@ -1278,8 +1278,27 @@
    "notices": []
   }
  },
+ "sony": {
+  "checked": "2026-12-30T10:06:19Z",
+  "data": [
+   "1.01",
+   "1.10",
+   "1.11",
+   "2.00",
+   "2.01",
+   "3.00",
+   "3.01",
+   "3.02",
+   "4.00",
+   "5.00",
+   "5.01",
+   "6.00",
+   "6.01",
+   "6.02"
+  ]
+ },
  "Hearts-Ace/lutgo-mobile": {
-  "checked": "2026-12-30T10:01:29Z",
+  "checked": "2026-12-30T10:06:19Z",
   "data": {
    "releases": {
     "v0.1.5": {
@@ -1365,7 +1384,7 @@
   }
  },
  "happyfrog2026/alpha-recovery-tools": {
-  "checked": "2026-12-30T10:01:29Z",
+  "checked": "2026-12-30T10:06:19Z",
   "data": {
    "releases": {
     "v0.5.3": {
@@ -1475,27 +1494,8 @@
    "notices": []
   }
  },
- "sony": {
-  "checked": "2026-12-30T10:01:29Z",
-  "data": [
-   "1.01",
-   "1.10",
-   "1.11",
-   "2.00",
-   "2.01",
-   "3.00",
-   "3.01",
-   "3.02",
-   "4.00",
-   "5.00",
-   "5.01",
-   "6.00",
-   "6.01",
-   "6.02"
-  ]
- },
  "github-search": {
-  "checked": "2026-12-30T10:01:29Z",
+  "checked": "2026-12-30T10:06:19Z",
   "data": [
    "06JS/Sony-A6700-screen-color-calibration",
    "16480000/sony-a7iv-qemu",
