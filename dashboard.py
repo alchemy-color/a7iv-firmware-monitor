@@ -56,7 +56,7 @@ def by_day(found):
 def who(x):
     return f'<b class="who">{e(x["project"].split("/")[0])}</b>'
 
-ICON = quote('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#5cc7bb"/><path d="M50 16C44 36 37 48 26 48 17 48 12 41 12 32 12 23 17 16 26 16 37 16 42 30 45 40 47 46 50 48 54 46" fill="none" stroke="#0f1415" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+ICON = quote('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="8" x2="56" y1="0" y2="0"><stop offset=".25" stop-color="#5cc7bb"/><stop offset=".8" stop-color="#f1b84b"/></linearGradient><rect width="64" height="64" rx="14" fill="#0f1415"/><path d="M33 57V20C33 5 53 6 53 18 53 26 46 30 41 30 51 30 57 35 57 42 57 54 40 55 33 45 29 38 27 22 18 22 10 22 7 28 7 35 7 43 11 48 18 48 26 48 31 38 33 28" transform="translate(4.48 4.48) scale(.86)" fill="none" stroke="url(#g)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>')  # alpha turning into beta
 NEAR = ("EU", "PAL")  # regions that count as European
 
 def cases(past, days, titles):
