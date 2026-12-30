@@ -3,6 +3,13 @@
   "date": "2026-12-30",
   "items": [
    {
+    "project": "Sumu559/sony-a7m4-tool-mac",
+    "what": "new issue:",
+    "major": false,
+    "title": "[Mac 1.04-dark] p1 写入前中止：缺少 squashfs 工具和 cffi / p1 patch aborts: squashfs tools and cffi missing from the bundle",
+    "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/issues/2"
+   },
+   {
     "project": "Erlla/sony-a7m4-custom-firmware",
     "what": "new test build:",
     "major": true,
