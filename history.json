@@ -4,10 +4,17 @@
   "items": [
    {
     "project": "Erlla/sony-a7m4-custom-firmware",
-    "what": "new release",
-    "major": false,
+    "what": "new test build:",
+    "major": true,
     "title": "A7M4-ToolKit-v0.1.7-beta1",
     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.7-beta1"
+   },
+   {
+    "project": "leogenot/sony-a7m4-custom-firmware-open-gate",
+    "what": "announces:",
+    "major": true,
+    "title": "This project has stopped. Use Erlla's firmware instead.",
+    "url": "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate#readme"
    },
    {
     "project": "Erlla/sony-a7m4-custom-firmware",
@@ -43,13 +50,6 @@
     "major": false,
     "title": "A7M4-ToolKit-v0.1.7-alpha2",
     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.7-alpha2"
-   },
-   {
-    "project": "leogenot/sony-a7m4-custom-firmware-open-gate",
-    "what": "announces:",
-    "major": true,
-    "title": "This project has stopped. Use Erlla's firmware instead.",
-    "url": "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate#readme"
    },
    {
     "project": "Erlla/sony-a7m4-custom-firmware",

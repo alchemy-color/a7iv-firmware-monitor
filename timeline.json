@@ -2,6 +2,20 @@
  "_note": "Reviewed history up to 2026-12-30, from public posts. history.json continues it. cases: result is worked, problem or bricked; a reviewed case replaces the automatic one with the same url.",
  "cases": [
   {
+   "date": "2026-12-30",
+   "project": "Sumu559/sony-a7m4-tool-mac",
+   "result": "problem",
+   "text": "Mac tool 1.04 stops before writing because parts are missing. After repairing it, the owner unlocked a camera on 6.02, installed from the card and it starts normally.",
+   "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/issues/2"
+  },
+  {
+   "date": "2026-12-30",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "result": "problem",
+   "text": "ARRI LogC3 footage looks about 0.7 stop too bright in DaVinci Resolve. The developer confirms a bug.",
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/134"
+  },
+  {
    "date": "2026-12-29",
    "project": "Erlla/sony-a7m4-custom-firmware",
    "result": "problem",

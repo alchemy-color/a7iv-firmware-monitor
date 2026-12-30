@@ -95,3 +95,4 @@ main{padding:14px 12px 32px;gap:12px}section{padding:14px}h1{font-size:1.35rem}.
 .chart{--c1:142px;--c2:80px}summary.row>:first-child{padding-left:22px;padding-right:2px}summary.row>:first-child::before{left:5px}.role{white-space:normal}.type{font-size:.8rem}.bar i{width:8px}.bar{margin-right:5px}.role{font-size:.7rem;padding:0 5px}.more{padding:10px 14px}
 .btn,.chips button,#major{min-height:36px}.ev{font-size:.82rem}.ev td,.ev th{padding:6px 4px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.fresh{border:1px solid var(--accent);background:#14211f;border-radius:12px;padding:11px 18px}.fresh[hidden]{display:none}

@@ -268,7 +268,7 @@ def build():
 {css}</style></head><body><main>
 <header><h1>α7 IV firmware monitor</h1><p class="mute">Checked <time id="t" datetime="{e(checked)}">{e(checked or "never")}</time> · Sony's latest: {e(sony)}</p></header>
 <div class="stop" id="late" hidden><b>No check in over 36 hours.</b> {late}</div>{warnings}{fail}
-{intro}{brief}<div class="top">{gate}{camera}{short}</div>
+{intro}<div class="fresh" id="fresh" role="status" hidden></div>{brief}<div class="top">{gate}{camera}{short}</div>
 <section class="projects"><div class="bar2"><h2>Projects <small>{sum("/" in k for k in state)}</small></h2><button type="button" class="btn" id="guide-show">Show helper</button><button type="button" class="btn" id="notes-open" aria-expanded="false" aria-controls="notes">Notes</button></div><p class="mute key"><span style="--k:var(--good)">Working</span><span style="--k:var(--warn)">Partial, untested or buggy</span><span style="--k:var(--bad)">Open bugs</span><span class="k-u">Unknown</span><span class="k-n">Not offered</span></p><div id="notes" class="how" hidden><ul><li><b>Using the table:</b> click a cell for details, a name to open the project, a heading to sort. Scroll sideways for more.</li><li><b>Safety:</b> 1 is very risky, 5 is low risk. AI-assisted judgement from public reports, last reviewed {e(nice(info.get("_checked", "?")))}. Not a guarantee.</li><li><b>None found</b> or no region listed means no report was found. It doesn't mean safe, or that it fails.</li><li><b>Automatic:</b> news, bugs and possible bricking alerts, picked by wording, so some may be missed. “Not reviewed” means nobody has read that report yet.</li><li><b>Brief:</b> written by AI from public sources, usually once a day, and not checked by a person first.</li><li><b>By hand:</b> ratings, features and new projects in the table.</li></ul></div><div class="scroll"><div class="chart" style="--n:{len(cols)}"><div class="row groups">{top}</div><div class="row head">{head}</div>{rows}</div></div></section>
 {legal}</main><aside id="guide" role="region" aria-label="Helper" aria-live="polite" hidden><b id="guide-h"></b><p id="guide-p"></p><div><small id="guide-n"></small><button type="button" id="guide-hide">Hide</button></div></aside><dialog id="cell" aria-labelledby="cell-h"><button type="button" class="x" aria-label="Close">×</button><small id="cell-p"></small><h2 id="cell-h"></h2><div id="cell-b"></div></dialog><script>
 const t=document.getElementById("t"),d=new Date(t.dateTime);
@@ -343,6 +343,14 @@ pan.addEventListener("scroll",()=>{{place();if(!gliding&&pan.scrollLeft>60)done(
 G("guide-hide").onclick=hide;G("guide-show").onclick=()=>show(1);
 addEventListener("keydown",ev=>{{if(ev.key=="Escape"&&!guide.hidden&&!box.open)hide()}});
 new ResizeObserver(place).observe(document.body);addEventListener("resize",place);
+// Between checks, the page itself asks GitHub for newer releases. Asked at most every 20 minutes; silent if GitHub doesn't answer.
+const known={json.dumps({n: list(v["data"]["releases"]) for n, v in state.items() if "/" in n}).replace("<", chr(92) + "u003c")};
+(async()=>{{let c={{}};try{{c=JSON.parse(localStorage.live||"{{}}")}}catch{{}}
+if(!(Date.now()-c.at<12e5)){{const got=await Promise.all(Object.keys(known).map(async n=>{{try{{const r=await fetch("https://api.github.com/repos/"+n+"/releases?per_page=5");return r.ok?(await r.json()).filter(x=>!x.draft).map(x=>({{n,tag:x.tag_name,url:x.html_url,at:x.published_at}})):null}}catch{{return null}}}}));
+if(got.every(x=>!x))return;c={{at:Date.now(),list:got.flat().filter(Boolean)}};try{{localStorage.live=JSON.stringify(c)}}catch{{}}}}
+const fresh=c.list.filter(x=>known[x.n]&&!known[x.n].includes(x.tag)&&new Date(x.at)>d&&x.url.startsWith("https://github.com/")).sort((a,b)=>a.at<b.at?1:-1);if(!fresh.length)return;
+const box=document.getElementById("fresh"),b=document.createElement("b");b.textContent="Released since the last check: ";box.append(b);
+fresh.forEach((x,i)=>{{const a=document.createElement("a"),h=Math.floor((Date.now()-new Date(x.at))/36e5);a.href=x.url;a.textContent=x.n.split("/")[0]+" "+x.tag;box.append(i?", ":"",a," ("+(h<1?"less than an hour":h<48?h+" hour"+(h==1?"":"s"):Math.floor(h/24)+" days")+" ago)")}});box.append(". Not reviewed yet.");box.hidden=false}})();
 // Sections fold from their title and stay as the visitor left them. Alarms are not sections, so they never fold.
 let shut=[];try{{shut=JSON.parse(localStorage.shut||"[]")}}catch{{}}
 document.querySelectorAll("main section").forEach(s=>{{const h=s.querySelector("h2"),b=document.createElement("button"),k=s.classList[0];b.type="button";b.className="fold";b.append(...h.childNodes);h.append(b);

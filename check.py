@@ -259,9 +259,11 @@ def record(result):
             firmware = info.get(src, {}).get("type") == "Custom firmware" and not re.search(r"lut|agent|相机工具", x.get("tag") or "", re.I)
             if x["kind"] == "merged" and re.match(r"add(?:s|ed)? ", x["title"], re.I):
                 x = x | {"title": x["title"].split(" ", 1)[1], "said": "added"}
+            if x["kind"] == "new_release" and x["prerelease"] and firmware:
+                x = x | {"said": "new test build:"}
             if x["kind"] == "new_issue" and x["type"] == "pull request":
                 x = x | {"said": "proposed:"}
-            items.append({"project": "Sony" if src == "sony" else "GitHub search" if src == "github-search" else src, "what": x.get("said") or SAY[x["kind"]], "major": x["kind"] in MAJOR_KINDS or (x["kind"] == "new_release" and not x["prerelease"] and firmware),
+            items.append({"project": "Sony" if src == "sony" else "GitHub search" if src == "github-search" else src, "what": x.get("said") or SAY[x["kind"]], "major": x["kind"] in MAJOR_KINDS or (x["kind"] == "new_release" and firmware),
                           "title": x.get("title") or x.get("tag") or x.get("repo") or x.get("version") or "details", "url": x["url"]} | ({"case": case} if case else {}))
     items.sort(key=lambda x: (not x["major"], x["what"] != SAY["possible_bricking"]))
     if items:

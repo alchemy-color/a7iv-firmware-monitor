@@ -3,11 +3,11 @@
  "_checked": "2026-12-30",
  "Erlla/sony-a7m4-custom-firmware": {
   "type": "Custom firmware",
-  "version": "v0.1.7-alpha2",
-  "tag": "A7M4-ToolKit-v0.1.7-alpha2",
+  "version": "v0.1.7-beta1",
+  "tag": "A7M4-ToolKit-v0.1.7-beta1",
   "safety": 2,
-  "for": "alpha2",
-  "why": "Permanent install and a test build with open bugs. The stable v0.1.6 (no raw) rates 3: far more widely downloaded, but it can still brick a camera. Not yet confirmed on a European camera.",
+  "for": "beta1",
+  "why": "Permanent install and a test build published on 30 December, with no owner reports yet. The stable v0.1.6 (no raw) rates 3: far more widely downloaded, but it can still brick a camera. No European owner has confirmed beta1.",
   "bricking": [
    "b",
    "1 CAMERA BRICKED",
@@ -22,20 +22,21 @@
      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/49"
     ],
     [
-     "The developer warns that flashing can permanently brick the camera. No bricking report found that names alpha2.",
+     "The developer warns that flashing can permanently brick the camera. No bricking report found that names beta1 or alpha2.",
      "https://github.com/Erlla/sony-a7m4-custom-firmware#readme"
     ]
    ]
   ],
   "features": [
-   "Raw video: CinemaDNG at 2.3K and 3.5K, SRAW from 2.3K to 7K (alpha2)",
+   "Raw video: CinemaDNG at 2.3K and 3.5K, SRAW from 2.3K to 7K, with timecode (beta1)",
    "Open gate: 3.5K up to 60p, 4K and 5.7K at 24/25p",
    "Uncropped full-frame 4K 50p/60p",
    "5.8K oversampled 50p (PAL)",
-   "USB-C SSD recording (alpha2)",
-   "3D LUTs, custom looks and waveform",
-   "ARRI LogC3 and RED Log3G10 (alpha2; developer unsure the log is correct)",
-   "20 fps full-frame bursts and 1/25600 s shutter (alpha2)"
+   "USB-C SSD recording (beta1)",
+   "Shutter angle and the BIG6 cinema home screen (beta1)",
+   "3D LUTs, also in playback, custom looks and a movable waveform",
+   "ARRI LogC3 and RED Log3G10 (beta1; the developer confirms a LogC3 brightness bug)",
+   "20 fps full-frame bursts and 1/25600 s shutter (beta1)"
   ],
   "chart": {
    "raw": [
@@ -43,14 +44,14 @@
     "t",
     "12-bit SRAW from 2.3K to 7K, and uncompressed CinemaDNG at 2.3K and 3.5K",
     "In testing",
-    "Added in the alpha test builds. The developer warns that an SSD can drop frames and suggests a fast CFexpress card."
+    "Part of the v0.1.7 test builds. Beta1 adds live timecode. The developer warns that a slow SSD can drop frames and suggests a fast CFexpress card."
    ],
    "ssd": [
     "Yes",
     "t",
     "Records to an exFAT SSD; hard drives won't do",
     "In testing",
-    "Part of the alpha2 test build. The developer measured 5.8K 50p raw writing at up to 943 MB/s."
+    "Part of the v0.1.7 test builds. The developer measured 5.8K 50p raw writing at up to 943 MB/s."
    ],
    "og": [
     "To 5.7K",
@@ -83,11 +84,11 @@
     "n"
    ],
    "ff": [
-    "Bug in alpha2",
+    "Fix unconfirmed",
     "t",
     "H.264 or H.265, 10-bit 4:2:2",
-    "Working, with open bugs",
-    "Recorded on a camera, but in alpha2 users report it can't be selected directly. One gets to it by picking an open gate format first. An alpha1 report of lower quality when started from photo mode is also open."
+    "Fixed in beta1, per the developer",
+    "In alpha2 it could not be selected directly. The developer says beta1 fixes that for both the movie and photo dials. No owner has confirmed it, and the report is still open."
    ],
    "os4k": [
     "H.265",
@@ -158,11 +159,11 @@
     "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-7933337949"
    ]
   ],
-  "region_note": "Owner reports found so far are for earlier builds or don't name one. None names alpha2. The developer guarantees mainland China cameras only.",
-  "region_tag": "not alpha2",
-  "stage": "Very active. v0.1.7-alpha2 is a test build from 26 December, with open bugs. v0.1.6 came out on 18 December. leogenot now contributes: shutter angle and a movable waveform were added on 30 December, after alpha2, so they aren't in a release yet.",
+  "region_note": "Owner reports found so far are for earlier builds or don't name one. None names beta1 or alpha2. The developer guarantees mainland China cameras only.",
+  "region_tag": "not beta1",
+  "stage": "Very active. v0.1.7-beta1 came out on 30 December, four days after alpha2. The developer says it fixes full-frame 4K switching and adds shutter angle, the BIG6 home screen and a movable waveform, all three by leogenot. Its file was uploaded again under the same name about four hours after release. The newest stable build is still v0.1.6.",
   "brick_state": "The project now has a computer tool that checks and backs up the camera's updater. The outcome for that camera isn't known.",
-  "reviewed": "2026-12-30T09:56:14Z"
+  "reviewed": "2026-12-30T20:32:00Z"
  },
  "leogenot/sony-a7m4-custom-firmware-open-gate": {
   "type": "Custom firmware",
@@ -1191,7 +1192,9 @@
   "Erlla/sony-a7m4-custom-firmware#78": "PAL: colors go wrong when switching from MR3 to Auto",
   "Erlla/sony-a7m4-custom-firmware#76": "Recording from photo mode freezes or fails with full-frame 4K or open gate",
   "Erlla/sony-a7m4-custom-firmware#60": "Mode dial sometimes stops responding during interval shooting",
-  "ArcaneLantern/arcane-lantern-patch-kit#13": "α7 IV: only 9 of 10 card modules were applied"
+  "ArcaneLantern/arcane-lantern-patch-kit#13": "α7 IV: only 9 of 10 card modules were applied",
+  "Erlla/sony-a7m4-custom-firmware#134": "ARRI LogC3 footage looks about 0.7 stop too bright in DaVinci Resolve (bug confirmed by the developer)",
+  "Sumu559/sony-a7m4-tool-mac#2": "1.04 dark stops before writing: two parts are missing from the download"
  },
  "_groups": {
   "Overview": {},
@@ -1304,6 +1307,9 @@
   "reviewed": "2026-12-29T20:06:28Z"
  },
  "_titles": {
-  "Erlla/sony-a7m4-custom-firmware/issues/131": "Request: double exposure in the Fn menu, plus 9:16 and 1:1 frame guides"
+  "Erlla/sony-a7m4-custom-firmware/issues/131": "Request: double exposure in the Fn menu, plus 9:16 and 1:1 frame guides",
+  "Erlla/sony-a7m4-custom-firmware/issues/134": "ARRI LogC3 footage looks too bright in DaVinci Resolve",
+  "Erlla/sony-a7m4-custom-firmware/pull/133": "Show several aspect ratio guides at once",
+  "Sumu559/sony-a7m4-tool-mac/issues/2": "1.04 dark stops before writing: two parts are missing from the download"
  }
 }
