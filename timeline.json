@@ -13,7 +13,8 @@
    "project": "Erlla/sony-a7m4-custom-firmware",
    "result": "worked",
    "text": "Chinese camera: alpha1 records raw video, open gate and full-frame 4K.",
-   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/123"
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/123",
+   "region": "China"
   },
   {
    "date": "2026-12-29",
@@ -34,14 +35,16 @@
    "project": "ArcaneLantern/arcane-lantern-patch-kit",
    "result": "worked",
    "text": "PAL camera: temporary loader test worked with 12 features.",
-   "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/45"
+   "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/45",
+   "region": "PAL"
   },
   {
    "date": "2026-12-26",
    "project": "Erlla/sony-a7m4-custom-firmware",
    "result": "worked",
    "text": "Chinese camera with a new mainboard: v0.1.6 installed after a tool fix.",
-   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/115"
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/115",
+   "region": "China"
   },
   {
    "date": "2026-12-23",
@@ -62,7 +65,8 @@
    "project": "Erlla/sony-a7m4-custom-firmware",
    "result": "worked",
    "text": "Three EU cameras: installed, and it works perfectly.",
-   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/81#issuecomment-7917252523"
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/81#issuecomment-7917252523",
+   "region": "EU"
   },
   {
    "date": "2026-12-21",
@@ -83,7 +87,8 @@
    "project": "ArcaneLantern/a7iv-open-gate-test",
    "result": "worked",
    "text": "PAL camera: open gate and the BIG6 home screen work.",
-   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/41"
+   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/41",
+   "region": "PAL"
   },
   {
    "date": "2026-12-20",
@@ -125,7 +130,8 @@
    "project": "Erlla/sony-a7m4-custom-firmware",
    "result": "problem",
    "text": "Memory Recall restores the wrong recording format.",
-   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/82"
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/82",
+   "region": "EU"
   },
   {
    "date": "2026-12-16",
@@ -160,7 +166,8 @@
    "project": "Erlla/sony-a7m4-custom-firmware",
    "result": "worked",
    "text": "Hong Kong camera: installed on the second try.",
-   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-7557553237"
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-7557553237",
+   "region": "Hong Kong"
   },
   {
    "date": "2026-12-09",
@@ -181,7 +188,8 @@
    "project": "ArcaneLantern/a7iv-open-gate-test",
    "result": "problem",
    "text": "Swiss/EU camera: 4K open gate refused at step 4, before writing anything.",
-   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/19"
+   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/19",
+   "region": "EU"
   },
   {
    "date": "2026-11-30",
@@ -223,7 +231,8 @@
    "project": "Erlla/sony-a7m4-custom-firmware",
    "result": "worked",
    "text": "Chinese camera: installed after changing from a third-party to a Sony lens.",
-   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-7183957989"
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-7183957989",
+   "region": "China"
   },
   {
    "date": "2026-11-26",
@@ -237,42 +246,48 @@
    "project": "Erlla/sony-a7m4-custom-firmware",
    "result": "worked",
    "text": "European camera: v0.1.3 installed and working, but Chinese menu text showed as boxes.",
-   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/49"
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/49",
+   "region": "EU"
   },
   {
    "date": "2026-11-24",
    "project": "ArcaneLantern/a7iv-open-gate-test",
    "result": "worked",
    "text": "Beta 0.1 works without issues.",
-   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/6#issuecomment-7144247115"
+   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/6#issuecomment-7144247115",
+   "region": "EU"
   },
   {
    "date": "2026-11-18",
    "project": "Erlla/sony-a7m4-custom-firmware",
    "result": "worked",
    "text": "South Korean camera: installed, and every feature tested works.",
-   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-6976495066"
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-6976495066",
+   "region": "South Korea"
   },
   {
    "date": "2026-11-12",
    "project": "Erlla/sony-a7m4-custom-firmware",
    "result": "worked",
    "text": "Chinese camera: installed, after connection errors.",
-   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-6832149653"
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-6832149653",
+   "region": "China"
   },
   {
    "date": "2026-11-11",
    "project": "Erlla/sony-a7m4-custom-firmware",
    "result": "worked",
    "text": "Canadian camera: installed.",
-   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-6790195236"
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-6790195236",
+   "region": "Canada"
   },
   {
    "date": "2026-11-11",
    "project": "Erlla/sony-a7m4-custom-firmware",
    "result": "worked",
    "text": "Hong Kong camera: installed after several stalled attempts.",
-   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/24#issuecomment-6796659886"
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/24#issuecomment-6796659886",
+   "region": "Hong Kong"
   },
   {
    "date": "2026-11-09",
