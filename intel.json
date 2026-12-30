@@ -1,0 +1,160 @@
+{
+ "links": {
+  "Erlla": {
+   "Erlla/sony-a7m4-custom-firmware": {
+    "commits": 62,
+    "prs": 0,
+    "first": "2026-11-19",
+    "last": "2026-12-30"
+   },
+   "Hearts-Ace/lutgo-mobile": {
+    "commits": 5,
+    "prs": 0,
+    "first": "2026-12-25",
+    "last": "2026-12-29"
+   }
+  },
+  "Max-Sum": {
+   "Max-Sum/a7iv-experiments": {
+    "commits": 1,
+    "prs": 0,
+    "first": "2026-12-17",
+    "last": "2026-12-17"
+   },
+   "ArcaneLantern/a7iv-open-gate-test": {
+    "commits": 0,
+    "prs": 2,
+    "first": "2026-12-12",
+    "last": "2026-12-12"
+   }
+  },
+  "leogenot": {
+   "Erlla/sony-a7m4-custom-firmware": {
+    "commits": 24,
+    "prs": 3,
+    "first": "2026-12-29",
+    "last": "2026-12-30"
+   },
+   "leogenot/sony-a7m4-custom-firmware-open-gate": {
+    "commits": 87,
+    "prs": 25,
+    "first": "2026-11-21",
+    "last": "2026-12-30"
+   },
+   "ArcaneLantern/a7iv-open-gate-test": {
+    "commits": 12,
+    "prs": 1,
+    "first": "2026-11-20",
+    "last": "2026-11-20"
+   }
+  }
+ },
+ "quiet": {
+  "zyh00127/a7m4-og2": "2026-12-05"
+ },
+ "projects": {
+  "Erlla/sony-a7m4-custom-firmware": {
+   "forks": [
+    {
+     "repo": "leogenot/sony-a7m4-custom-firmware",
+     "pushed": "2026-12-30"
+    },
+    {
+     "repo": "haquanghuyfoto/sony-a7m4-custom-firmware",
+     "pushed": "2026-12-28"
+    },
+    {
+     "repo": "cr9294sc/sony-a7m4",
+     "pushed": "2026-12-25"
+    },
+    {
+     "repo": "baizhiyuan/sony-a7m4-custom-firmware",
+     "pushed": "2026-12-24"
+    },
+    {
+     "repo": "xyzji/sony-a7m4-custom-firmware",
+     "pushed": "2026-12-23"
+    }
+   ]
+  },
+  "leogenot/sony-a7m4-custom-firmware-open-gate": {
+   "forks": [
+    {
+     "repo": "Sloopdog/sony-a7m4-custom-firmware-open-gate",
+     "pushed": "2026-12-07"
+    }
+   ]
+  },
+  "xcsilent/a7iv-video-extensions": {
+   "forks": [
+    {
+     "repo": "Dragon617/a7iv-video-extensions",
+     "pushed": "2026-12-18"
+    }
+   ]
+  },
+  "chengong-art/a7m4-lut-log-shooting": {
+   "forks": []
+  },
+  "Max-Sum/a7iv-experiments": {
+   "forks": []
+  },
+  "ArcaneLantern/arcane-lantern-patch-kit": {
+   "forks": [
+    {
+     "repo": "Maximapple/arcane-lantern-patch-kit",
+     "pushed": "2026-12-29"
+    },
+    {
+     "repo": "Stormbreaker-248/fx3-patch-kit",
+     "pushed": "2026-12-27"
+    },
+    {
+     "repo": "alexeiu/arcane-lantern-patch-kit",
+     "pushed": "2026-12-23"
+    }
+   ]
+  },
+  "ArcaneLantern/a7iv-open-gate-test": {
+   "forks": [
+    {
+     "repo": "Maximapple/a7iv-open-gate-test",
+     "pushed": "2026-12-25"
+    },
+    {
+     "repo": "DCMiner-80/a7iv-open-gate-test",
+     "pushed": "2026-12-19"
+    },
+    {
+     "repo": "Max-Sum/a7iv-open-gate-test",
+     "pushed": "2026-12-12"
+    },
+    {
+     "repo": "garethnunns/a7iv-open-gate-test",
+     "pushed": "2026-12-11"
+    },
+    {
+     "repo": "leogenot/a7iv-open-gate-test",
+     "pushed": "2026-12-10"
+    }
+   ]
+  },
+  "zyh00127/a7m4-og2": {
+   "forks": []
+  },
+  "Sumu559/sony-a7m4-tool-mac": {
+   "forks": []
+  },
+  "happyfrog2026/alpha-recovery-tools": {
+   "forks": [
+    {
+     "repo": "dedexiaoge/alpha-recovery-tools",
+     "pushed": "2026-12-26"
+    }
+   ]
+  },
+  "Hearts-Ace/lutgo-mobile": {
+   "forks": []
+  }
+ }
+}
