@@ -1,7 +1,7 @@
 name: Daily check
 on:
   schedule:
-    - cron: "17 8 * * *"
+    - cron: "43 5,11,17,23 * * *"  # GitHub can delay or skip a run, so try four times a day
   workflow_dispatch:
 permissions:
   contents: write

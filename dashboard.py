@@ -40,19 +40,23 @@ def newest_first(text):
     """Later checks the same day are added under '## HH:MM ...'; show the latest one first."""
     return "\n".join(reversed(re.split(r"(?m)^(?=## \d\d:\d\d)", text)))
 
-def history(days):
-    out = []
-    for i, d in enumerate(days):
-        items = "".join(f'<li><b>{e(x["project"])}</b>: {e(x["what"])} {link(x["url"], x["title"])}</li>' for x in d["items"])
-        out.append(f'<details{" open" if i == 0 else ""}><summary>{e(d["date"])}</summary><ul>{items}</ul></details>')
+def feed(days, reports, titles):
+    """News box: automatic news by day, or on the private page the major ones plus the points of the written reports."""
+    out, found = [], {}
+    for d in days:
+        for x in d["items"]:
+            if reports is None or x.get("major"):
+                found.setdefault(d["date"], []).append((bool(x.get("major")), f'<b>{e(x["project"].split("/")[0])}</b> {e(x["what"])} {link(x["url"], titles.get(x["url"].removeprefix("https://github.com/"), x["title"]))}'))
+    for day, text in reports or []:
+        for m in re.finditer(r"(?m)^- (.+)$", newest_first(text)):
+            line = re.split(r"(?<=[a-z)\]”])\. (?=[A-Z])", m[1])[0].rstrip(".") + "."
+            big = line.startswith("**Major")
+            if big and any(k for k, _ in found.get(day, [])): continue  # already listed from the check itself
+            found.setdefault(day, []).append((big, inline(line)))
+    for day in sorted(found, reverse=True):
+        items = sorted(found[day], key=lambda x: not x[0])
+        out.append(f'<h3>{e(day)}</h3><ul>' + "".join(f'<li{" class=major" if k else ""}>{"<span class=tag>Major</span> " if k else ""}{x}</li>' for k, x in items) + "</ul>")
     return "".join(out)
-
-def headlines(reports, days, private):
-    """The newest few items, one sentence each."""
-    if not private:
-        return [f'<b>{e(x["project"].split("/")[-1])}</b>: {e(x["what"])} {link(x["url"], x["title"])}' for d in days for x in d["items"]][:3]
-    lines = [m[1] for t in reports for m in re.finditer(r"(?m)^- (.+)$", newest_first(t))]
-    return [inline(re.split(r"(?<=[a-z)\]”])\. (?=[A-Z])", x)[0].rstrip(".") + ".") for x in lines[:3]]
 
 def checklist(gate, state):
     """Install checklist from personal.json. Everything except the region item updates by itself."""
@@ -109,6 +113,9 @@ def build():
             version += f'<br><span class="newer">Newer: {e(rel[0][0])}</span>'
         cells_type = f'<button type="button" tabindex="-1" class="type">{e(p.get("type", "Not reviewed"))}</button>'
         role = f' <span class="role">{e(roles[name])}</span>' if name in roles else ""
+        ended = p.get("ended")
+        if ended: role += f' <span class="role ended">{e(ended[0])}</span>'
+        over = f'<div class="danger w"><b>{e(ended[0])}.</b> {e(ended[1])} {link(ended[2], "Source")}</div>' if ended else ""
         chart = p.get("chart", {})
         cells = "".join(f'<button type="button" tabindex="-1" class="c {e(t)}{" g" if c in first else ""}" data-k="{e(c)}" data-d="{e(more[0] if more else "")}" data-s="{e(more[1] if len(more) > 1 else "")}" data-t="{e(more[2] if len(more) > 2 else "")}">{e(x)}</button>' for c in cols for x, t, *more in [chart.get(c, ["?", "u"])])
         found, mybugs = d.get("issues", {}), []
@@ -123,10 +130,11 @@ def build():
         warnings += [(a["date"], name, a) for a in alerts]
         alertlist = "".join(f'<li>{link(a["url"], a["title"])} <small>{e(a["date"][:10])}</small><br>“{e(a["quote"])}”</li>' for a in alerts)
         alertlist = f'<div class="danger w"><b>⚠ Not checked yet, found by its wording</b><ul>{alertlist}</ul></div>' if alerts else ""
+        said = [x for x in d.get("notices", []) if x["date"] > seen]
         fresh = [t for t, x in rel if (x.get("published") or "") > seen]
-        stale = f"New release since review: {fresh[0]}" if seen and fresh else "Updated since review" if seen and (d.get("pushed") or "") > seen else ""
+        stale = "Major announcement since review" if seen and said else f"New release since review: {fresh[0]}" if seen and fresh else "Updated since review" if seen and (d.get("pushed") or "") > seen else ""
         if stale:
-            version += f'<br><span class="{"newer" if fresh else ""}">{e(stale)}</span>'
+            version += f'<br><span class="{"newer" if fresh or said else ""}">{e(stale)}</span>'
         regs = p.get("regions", []) + mine.get("regions", {}).get(name, [])
         tag = p.get("region_tag")
         shown = ", ".join(x[0] for x in regs) + (f" ({tag})" if tag else "") if regs else "None named"
@@ -149,7 +157,7 @@ def build():
         most = f"{n_y} working" if n_y else f"{n_t} partial" if n_t else chart["raw"][0] if kind else "None"
         most = f'<button type="button" tabindex="-1" class="c {"y" if n_y else "t" if n_t else "n"}" data-n="{n_y * 100 + n_t}">{e(most)}{f"<small>+ {n_t} partial</small>" if n_y and n_t else ""}</button>'
         rows.append((-(n or 0), kind, name.lower(), f'<details class="p"><summary class="row"><span><b>{e(name.split("/")[0])}</b>{role}<br><small>{version}</small></span>{cells_type}{meter}{most}{brick}{cells}</summary>'
-                     f'<div class="more" data-stage="{e(p.get("stage", ""))}" data-stale="{e(stale)}" data-seen="{e(seen[:10])}" data-issues="{n_all}" data-url="{e("https://github.com/" + name + "/issues")}" data-brick="{e(p.get("brick_state", ""))}" data-for-build="{e(p["version"] if p.get("version") not in (None, "No release") else "")}"><h3>{link("https://github.com/" + name, name)}</h3><div data-for="2">{rate}</div><div data-for="4">{bricklist}{alertlist}</div><div data-for="5">{reglist}</div><div data-for="6">{buglist}</div>{details}<ul>{feats}</ul>'
+                     f'<div class="more" data-stage="{e(p.get("stage", ""))}" data-stale="{e(stale)}" data-seen="{e(seen[:10])}" data-issues="{n_all}" data-url="{e("https://github.com/" + name + "/issues")}" data-brick="{e(p.get("brick_state", ""))}" data-for-build="{e(p["version"] if p.get("version") not in (None, "No release") else "")}"><h3>{link("https://github.com/" + name, name)}</h3>{over}<div data-for="2">{rate}</div><div data-for="4">{bricklist}{alertlist}</div><div data-for="5">{reglist}</div><div data-for="6">{buglist}</div>{details}<ul>{feats}</ul>'
                      f'<p class="mute">Newest release: {new} · Last change: {e((d.get("pushed") or "?")[:10])} · Open issues: {e(d.get("open_issues", "?"))}</p></div></details>'))
     rows = "".join(r[3] for r in sorted(rows))  # safest first, firmware before tools
     heads = [("Project", "Project", ""), ("Type", "Type", ""), ("Safety", "Safety", ""), ("Most features", "Most features", ""), ("Reported bricking", "Reported bricking", ""), ("Regions reported working", "Regions reported working", ""), ("Known bugs", "Known bugs", "")] + [(cols[c], short, " g" if c in first else "") for g in groups.values() for c, short in g.items()]
@@ -159,20 +167,20 @@ def build():
     warnings = f'<div class="alarm" role="alert"><b>⚠ POSSIBLE NEW BRICKING REPORT</b><p>Found automatically by its wording and not checked yet. Don\'t install anything from this project until you have read it.</p><ul>{warnings}</ul></div>' if warnings else ""
     sony = (state.get("sony", {}).get("data") or ["?"])[-1]
     reports = sorted((HERE / "reports").glob("*.md"), reverse=True)[:7]
-    days = load("history.json", [])[:14]
-    heads4 = headlines([p.read_text("utf-8") for p in reports], days, me is not None)
-    news = history(days) if me is None else "".join(f'<details{" open" if i == 0 else ""}><summary>{e(p.stem)}</summary>{markdown(newest_first(p.read_text("utf-8")))}</details>' for i, p in enumerate(reports))
+    written = None if me is None else [(p.stem, p.read_text("utf-8")) for p in reports]
+    items = feed(load("history.json", [])[:30], written, info.get("_titles", {}))
+    news = "".join(f'<details{" open" if i == 0 else ""}><summary>{e(p.stem)}</summary>{markdown(newest_first(p.read_text("utf-8")))}</details>' for i, p in enumerate(reports))
     fail = f'<div class="stop"><b>{len(errors)} source{"s" if len(errors) != 1 else ""} failed in the last check:</b><ul>' + "".join(f"<li>{e(k)}: {e(v)}</li>" for k, v in errors.items()) + "</ul></div>" if errors else ""
     cam = mine.get("camera")
     camera = f'<section class="cam"><h2>{e(cam["title"])}</h2><p><b>{e(cam["verdict"])}</b></p><ul>{"".join(f"<li>{inline(x)}</li>" for x in cam["points"])}</ul></section>' if cam else ""
     gate = mine.get("gate")
     gate = checklist(gate | {"reviewed": info.get(gate["project"], {}).get("reviewed", "")}, state) if gate else ""
-    short = "".join(f"<li>{x}</li>" for x in heads4)
-    short = f'<section><h2>News</h2><ul>{short}</ul><p class="foot"><button type="button" id="more">All news</button></p></section><template id="allnews">{news}</template>' if heads4 else ""
+    full = '<button type="button" id="more">Full reports</button>' if news else ""
+    short = f'<section class="news"><div class="newsbar"><h2>News</h2><button type="button" id="major" aria-pressed="false">Major only</button>{full}</div><div class="feed" tabindex="0" role="region" aria-label="News">{items or "<p>Nothing new yet.</p>"}</div></section><template id="allnews">{news}</template>'
     late = "The daily check may have stopped." if me is None else "Open the Claude app and look at the monitor under Scheduled."
     intro = "" if me else """<div class="notice"><b>Custom firmware can brick your camera and void its warranty.</b> Information only, use at your own risk. <button type="button" class="aslink" id="disclaimer-open">Disclaimer</button></div>"""
     auto = "" if me else "Updates automatically every day · "
-    legal = "" if me else """<section class="wide legal"><p><b>Updates.</b> GitHub checks for news, bugs and possible bricking reports once a day. New α7 IV projects appear in News first and join the table after a manual review. Ratings and features are also updated by hand.</p></section><template id="disclaimer"><p>Information only, not advice or a recommendation. Provided as is, without warranty, and may be wrong or out of date. Ratings are AI-assisted opinions, not test results. Anything you install is at your own risk. As far as the law allows, the maintainer accepts no liability for any loss or damage, including bricked cameras. Not affiliated with Sony or any listed project. Trademarks belong to their owners.</p></template>"""
+    legal = "" if me else """<section class="wide legal"><p><b>Updates.</b> GitHub checks for news, bugs and possible bricking reports several times a day. Major announcements are recognized by their wording, so some may be missed. New α7 IV projects appear in News first and join the table after a manual review. Ratings and features are also updated by hand.</p></section><template id="disclaimer"><p>Information only, not advice or a recommendation. Provided as is, without warranty, and may be wrong or out of date. Ratings are AI-assisted opinions, not test results. Anything you install is at your own risk. As far as the law allows, the maintainer accepts no liability for any loss or damage, including bricked cameras. Not affiliated with Sony or any listed project. Trademarks belong to their owners.</p></template>"""
     page = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="1800">
 <title>α7 IV firmware monitor</title><style>
@@ -182,6 +190,8 @@ main{{max-width:2200px;margin:0 auto;padding:14px 16px 40px}}h1{{font-size:1.5re
 a{{color:var(--accent)}}small,.mute{{color:var(--mute)}}section{{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:14px}}
 header{{display:flex;flex-wrap:wrap;gap:2px 24px;align-items:baseline;justify-content:space-between}}header p{{margin:0;font-size:.9rem}}
 .top{{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin-top:10px}}.top:empty{{display:none}}.top section{{margin:0;padding:12px 16px;font-size:.92rem;line-height:1.4;display:flex;flex-direction:column}}.top h2{{margin:0 0 4px}}.top p{{margin:0 0 4px}}.top ul{{margin:2px 0;padding-left:18px}}.top li{{padding:2px 0}}.top .foot{{margin:auto 0 0;padding-top:6px}}.foot button,.aslink{{font:inherit;color:var(--accent);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}}
+.role.ended{{color:#f3d48c;border-color:#f3d48c}}.newsbar{{display:flex;gap:14px;align-items:baseline}}.newsbar h2{{margin:0 auto 0 0!important}}.newsbar button{{font:inherit;font-size:.85rem;color:var(--accent);background:none;border:0;padding:0;cursor:pointer}}#major[aria-pressed=true]{{font-weight:700;text-decoration:underline}}
+.feed{{overflow-y:auto;max-height:240px;margin-top:4px;padding-right:8px}}.top .feed h3{{margin:8px 0 2px;font-size:.8rem;color:var(--mute)}}.top .feed h3:first-child{{margin-top:0}}.feed .major>.tag{{color:#f3d48c;border-color:#f3d48c}}.feed.big li:not(.major),.feed.big ul:not(:has(.major)),.feed.big h3:not(:has(+ul .major)){{display:none}}
 .gate.wait{{border-color:#f0c674}}.gate.go{{border-color:var(--accent)}}.wait>p>b{{color:#f3d48c}}.top .ticks{{list-style:none;padding:0}}.ticks li{{display:flex;gap:8px;color:var(--ink)}}.ticks li::before{{content:"○";color:#f3d48c}}.ticks .ok::before{{content:"✓";color:var(--accent)}}.ticks small{{white-space:nowrap}}.notice{{background:var(--card);border:1px solid #f0c674;border-radius:10px;padding:10px 16px;margin-top:10px;font-size:.92rem}}
 #guide{{position:absolute;z-index:5;width:min(270px,calc(100vw - 24px));box-sizing:border-box;background:#243031;border:1px solid var(--accent);border-radius:12px;padding:12px 14px;box-shadow:0 8px 30px #0009}}#guide[hidden]{{display:none}}#guide p{{margin:4px 0 10px;font-size:.92rem}}#guide div{{display:flex;gap:8px;align-items:center}}#guide small{{margin-right:auto}}#guide button{{font:inherit;font-size:.9rem;color:var(--ink);background:none;border:1px solid var(--line);border-radius:6px;padding:4px 12px;cursor:pointer}}#guide::before{{content:"";position:absolute;width:12px;height:12px;background:#243031;border:solid var(--accent);border-width:1px 0 0 1px;left:calc(var(--a) - 7px);top:-7px;transform:rotate(45deg)}}#guide.above::before{{top:auto;bottom:-7px;transform:rotate(225deg)}}#guide.right::before{{left:auto;right:-7px;top:22px;transform:rotate(135deg)}}
 .spot{{outline:3px solid var(--accent)!important;outline-offset:-3px;border-radius:5px}}
@@ -236,6 +246,7 @@ else if(i==6){{state(open?`${{open}} likely bug${{open==1?"":"s"}} among ${{more
 else state("",note||(src&&src.childElementCount?"No reports from other regions were found.":more.stage))}}
 if(more.stale&&i!=6)para(`${{more.stale}}. This was last checked by hand on ${{more.seen}} and may be out of date.`,"newer");
 box.showModal()}});
+document.getElementById("major").onclick=ev=>{{const on=document.querySelector(".feed").classList.toggle("big");ev.currentTarget.setAttribute("aria-pressed",on);document.querySelector(".feed").scrollTop=0}};
 document.getElementById("notes-open").onclick=ev=>{{const n=document.getElementById("notes");n.hidden=!n.hidden;ev.currentTarget.setAttribute("aria-expanded",!n.hidden)}};
 for(const [b,h,x] of [["more","News","allnews"],["disclaimer-open","Disclaimer","disclaimer"]]){{const el=document.getElementById(b);if(el)el.onclick=()=>{{document.getElementById("cell-p").textContent="";document.getElementById("cell-h").textContent=h;body.replaceChildren(document.getElementById(x).content.cloneNode(true));box.showModal()}}}}
 box.onclick=ev=>{{if(ev.target==box||ev.target.className=="x")box.close()}};

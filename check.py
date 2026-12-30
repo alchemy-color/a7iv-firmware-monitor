@@ -7,7 +7,7 @@ check.py --done   accept pending.json as seen and refresh the dashboard (run aft
 Only reads from GitHub (through the gh CLI) and Sony's support page.
 A source that fails keeps its old state, so nothing is silently skipped.
 """
-import concurrent.futures as cf, datetime as dt, hashlib, json, os, re, subprocess, sys, urllib.parse, urllib.request
+import base64, concurrent.futures as cf, datetime as dt, hashlib, json, os, re, subprocess, sys, urllib.parse, urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -32,6 +32,9 @@ def gh(path, paged=False):
         raise RuntimeError(r.stderr.strip()[:300] or "gh failed")
     d = json.loads(r.stdout)
     return [x for page in d for x in page] if paged else d
+
+def now_iso():
+    return dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 A7IV = re.compile(r"a7 ?iv|α7 ?iv|a7m4|7m4", re.I)
 
@@ -71,6 +74,32 @@ def cut(s, n=1500):
     s = s or ""
     return s if len(s) <= n else s[:n] + " [cut]"
 
+# Announcements about a whole project: stopped, moved, merged, changed hands, withdrawn or unsafe.
+_P=r"(?:project|repo(?:sitory)?|development|this (?:tool|app|firmware|fork|kit))"
+MAJOR=re.compile(rf"\b{_P}\b[^.\n]{{0,40}}\b(?:stopped|discontinued|abandoned|retired|deprecated|archived|unmaintained|paused|on hold|has ended|shut(?:ting)? down|is closed|is being re-?\w+)\b|\b(?:stopp(?:ed|ing)|end(?:ed|ing)|paus(?:ed|ing)|discontinu(?:ed|ing)|abandon(?:ed|ing)) (?:the |this |all |my )?(?:project|development|work on this)\b|\bno longer (?:being )?(?:actively )?(?:maintained|developed|updated|supported)\b|\b(?:will not|won['’]t) be (?:updated|maintained|developed|supported)\b|\b{_P} (?:has |is |was )?(?:now )?(?:moved|moving|merged|merging|continues|continued) (?:to|in|into|at|with|on)\b|\b(?:new|looking for an?(?:other)?) maintainer\b|\btaken over by\b|(?:\b(?:release|build|version|firmware|package|download|alpha|beta)s?|\d)\b[^.\n]{{0,20}}\b(?:has been|have been|was|were|is|are) (?:withdrawn|recalled|pulled|taken down)\b|\b(?:withdr(?:ew|awn)|recalled|pulled) (?:the |this )?(?:release|build|version|firmware|package|download)\b|\bstop using\b|停止(?:维护|更新|开发)|停更|不再(?:维护|更新|开发)|(?:项目|仓库|本仓)[^。\n]{{0,10}}(?:弃用|废弃|归档|停止|迁移|转移|搬到|合并到|暂停)|暂停(?:维护|更新|开发)|已(?:下架|撤回)|(?:固件|版本|安装包)[^。\n]{{0,8}}(?:下架|撤回)|请勿(?:刷入|安装|使用)(?:此|该|本|v?\d)|停止使用",re.I)
+def plain(t):
+    """Markdown to sentences, without code, tables and quoted replies' markers."""
+    t=re.sub(r"(?s)```.*?```|<!--.*?-->|<[^>]+>"," ",t or "")
+    t="\n".join("" if l.lstrip(" >").startswith("|") else re.sub(r"^[ >]+","",l) for l in t.splitlines())
+    t=re.sub(r"!\[[^\]]*\]\([^)]*\)|\[![A-Z]+\]","",t); t=re.sub(r"\[([^\]]*)\]\([^)]*\)",r"\1",t); t=re.sub(r"[*`]|(?m:^#+ )","",t)
+    t=re.sub(r"\n(?=\s*(?:[-+•]|\d+\.)\s)","\n\n",t)
+    return [s.strip() for p in re.split(r"\n\s*\n",t) for s in re.split(r"(?<=[.!?])\s+(?=[A-Z“\"(])|(?<=[。！？])"," ".join(p.split())) if s.strip()]
+def announcement(t):
+    """The first project-wide announcement and the sentence after it, or None."""
+    ss=plain(t)
+    for i,s in enumerate(ss):
+        if len(s)<400 and MAJOR.search(s) and not re.search(r"\b(?:if|unless|until|when|never)\b[^.]{0,30}$",s[:MAJOR.search(s).start()],re.I): return " ".join(ss[i:i+2])[:260]
+
+MAINTAINER = {"OWNER", "MEMBER", "COLLABORATOR"}
+CHORE = re.compile(r"^\W*(?:docs?|ci|chore|tests?|refactor|build|style|sync)\b|readme|roadmap|licen[cs]e", re.I)
+
+def readme(name):
+    try:
+        return base64.b64decode(gh(f"repos/{name}/readme")["content"]).decode("utf-8", "replace")
+    except RuntimeError as x:
+        if "Not Found" in str(x): return ""
+        raise
+
 def repo(name, old, since):
     info = gh(f"repos/{name}")
     rel = {}
@@ -102,10 +131,24 @@ def repo(name, old, since):
         region(i["html_url"], i["title"], i["updated_at"], i["title"] + "\n" + (i["body"] or ""))
         if known is not None and i["number"] in said and i["number"] not in known:
             alert(i["html_url"], i["title"], i["updated_at"], said[i["number"]])
+    # Project-wide announcements: the top of the README, and what maintainers write in issues and release notes.
+    notices, told = list((old or {}).get("notices", [])), False
+    def notice(text, url, tell=True):
+        nonlocal told
+        q = announcement(text)
+        if q and q not in {x["quote"] for x in notices}:
+            notices.append({"quote": q, "url": url, "date": now_iso()})
+            if tell and not told:
+                told = True
+                ev.append({"kind": "announcement", "title": q, "url": url, "note": "A major change, found by wording. Open it and confirm. If true, report it first, as a bullet that starts with **Major:**, and name the projects it affects."})
+    top = "\n\n".join([info["description"] or ""] + plain(readme(name))[:40])
+    notice(top, info["html_url"] + "#readme", old is not None and ("notices" in old or info["pushed_at"] >= since))
     if old:
         for t, r in rel.items():
             kind = "new_release" if t not in before else "release_files_changed" if r["assets"] != before[t]["assets"] \
                 else "release_notes_changed" if r["body_sha"] != before[t]["body_sha"] else None
+            if kind and kind != "release_files_changed":
+                notice(r["_body"], r["url"])
             if kind:
                 ev.append({"kind": kind, "tag": t, "url": r["url"], "prerelease": r["prerelease"],
                            "assets": r["assets"], "old_assets": before.get(t, {}).get("assets"), "notes": cut(r["_body"], 4000)})
@@ -118,10 +161,16 @@ def repo(name, old, since):
             e = {"kind": "new_issue" if i["created_at"] >= since else "issue_updated", "number": i["number"],
                  "type": "pull request" if "pull_request" in i else "issue", "title": i["title"], "state": i["state"],
                  "url": i["html_url"], "body": cut(i["body"])}
+            if i["author_association"] in MAINTAINER and i["created_at"] >= since:
+                notice(i["title"] + ".\n\n" + (i["body"] or ""), i["html_url"])
+            if ((i.get("pull_request") or {}).get("merged_at") or "") >= since and not CHORE.search(i["title"]) and not announcement(i["body"]):
+                ev.append({"kind": "merged", "title": re.sub(r"^(?:feat|fix)(?:\([^)]*\))?:\s*", "", i["title"]), "url": i["html_url"]})
             if i["comments"]:
                 c = gh(f"repos/{name}/issues/{i['number']}/comments?since={since}&per_page=100", True)
                 for x in c:
                     region(x["html_url"], i["title"], x["updated_at"], x["body"])
+                    if x["author_association"] in MAINTAINER:
+                        notice(x["body"], x["html_url"])
                     if q := bricking(x["body"]):
                         alert(x["html_url"], i["title"], x["updated_at"], q)
                 e["new_comments"] = [{"by": x["user"]["login"] if x["user"] else "?", "text": cut(x["body"], 800)} for x in c][-15:]
@@ -145,7 +194,7 @@ def repo(name, old, since):
     for r in rel.values():
         r.pop("_body")
     return {"releases": rel, "archived": info["archived"], "pushed": info["pushed_at"], "open_issues": info["open_issues_count"], "url": info["html_url"],
-            "issues": issues, "brick_seen": sorted(set(known or []) | set(said)), "alerts": alerts[-50:], "europe": regional[-50:]}, ev
+            "issues": issues, "brick_seen": sorted(set(known or []) | set(said)), "alerts": alerts[-50:], "europe": regional[-50:], "notices": notices[-50:]}, ev
 
 def search(_, old, __):
     found = {}
@@ -164,19 +213,27 @@ def sony(_, old, __):
         raise RuntimeError("Sony page layout changed: version list not found")
     return v, [{"kind": "sony_firmware", "version": x, "url": SONY} for x in v if old and x not in old]
 
-SAY = {"possible_bricking": "possible bricking report, not confirmed:", "new_release": "new release", "release_files_changed": "release files changed for", "release_notes_changed": "release notes changed for",
-       "release_removed": "release removed:", "repo_archived": "project archived", "new_issue": "opened", "new_project": "new project", "sony_firmware": "new official firmware"}
+SAY = {"announcement": "announces:", "merged": "merged:", "possible_bricking": "possible bricking report, not confirmed:", "new_release": "new release", "release_files_changed": "replaced the download for", "release_notes_changed": "release notes changed for",
+       "release_removed": "release removed:", "repo_archived": "project archived", "new_issue": "new issue:", "new_project": "new project", "sony_firmware": "new official firmware"}
+
+MAJOR_KINDS = {"announcement", "possible_bricking", "repo_archived", "release_removed", "sony_firmware"}
 
 def record(result):
-    """Add this run's main changes to history.json, for the public page."""
+    """Add this run's main changes to history.json, for the news box."""
     items = []
     for src, evs in result["events"].items():
         for x in evs:
             if x["kind"] not in SAY or (x["kind"] == "new_project" and not A7IV.search(x["repo"] + " " + (x["about"] or ""))):
                 continue
-            items.append({"project": "Sony" if src == "sony" else "GitHub search" if src == "github-search" else src, "what": SAY[x["kind"]],
+            if x["kind"] == "new_issue" and (CHORE.search(x["title"]) or (x["type"] == "pull request" and x["state"] == "closed") or (OTHER.search(x["title"]) and not A7IV.search(x["title"]))):
+                continue
+            if x["kind"] == "merged" and re.match(r"add(?:s|ed)? ", x["title"], re.I):
+                x = x | {"title": x["title"].split(" ", 1)[1], "said": "added"}
+            if x["kind"] == "new_issue" and x["type"] == "pull request":
+                x = x | {"said": "proposed:"}
+            items.append({"project": "Sony" if src == "sony" else "GitHub search" if src == "github-search" else src, "what": x.get("said") or SAY[x["kind"]], "major": x["kind"] in MAJOR_KINDS or (x["kind"] == "new_release" and not x["prerelease"]),
                           "title": x.get("title") or x.get("tag") or x.get("repo") or x.get("version") or "details", "url": x["url"]})
-    items.sort(key=lambda x: x["what"] != SAY["possible_bricking"])
+    items.sort(key=lambda x: (not x["major"], x["what"] != SAY["possible_bricking"]))
     p = HERE / "history.json"
     days = json.loads(p.read_text("utf-8")) if p.exists() else []
     if items:
@@ -192,8 +249,7 @@ def main():
         STATE_TMP.write_text(json.dumps(d["state"], indent=1, ensure_ascii=False), "utf-8")
         os.replace(STATE_TMP, STATE)
         (HERE / "last_run.json").write_text(json.dumps({"checked": d["result"]["checked"], "errors": d["result"]["errors"]}, indent=1, ensure_ascii=False), "utf-8")
-        if not (HERE / "personal.json").exists():
-            record(d["result"])
+        record(d["result"])
         print("state saved")
         import dashboard
         return dashboard.build()

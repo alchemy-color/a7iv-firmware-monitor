@@ -31,7 +31,7 @@ The first command shows what is new. The second saves it and rebuilds the page.
 Open an issue with a link to a public source.
 
 ## Updates
-GitHub checks for news, bugs and possible bricking reports once a day. New α7 IV projects appear in News first and join the table after a manual review. Ratings and features are also updated by hand.
+GitHub checks for news, bugs and possible bricking reports several times a day. Major announcements are recognized by their wording, so some may be missed. New α7 IV projects appear in News first and join the table after a manual review. Ratings and features are also updated by hand.
 
 ## Disclaimer
 Information only, not advice or a recommendation. Provided as is, without warranty, and may be wrong or out of date. Ratings are AI-assisted opinions, not test results. Anything you install is at your own risk. As far as the law allows, the maintainer accepts no liability for any loss or damage, including bricked cameras. Not affiliated with Sony or any listed project. Trademarks belong to their owners.

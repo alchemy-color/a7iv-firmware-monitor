@@ -1,6 +1,6 @@
 {
- "_note": "Hand-written from each project's public docs, release notes and issues. Update when a build or its test status changes. safety: 1 (very risky) to 5 (low risk). chart cells: [text, tone, optional detail shown when the row is open]; tones: y yes, t caution or partial, n no, u unknown. regions: [region, what was reported, source link] for reported successes only; region_note adds limits. version: the build rated here (left out: show the newest release); tag: its GitHub release, so the page can point out a newer one. bricking: [b = a camera was reported stuck or bricked, w = the developer warns of it, label, short note, [[what happened, source link]]]; left out when nothing was found. chart cells: [label, tone, what it is here, state, note on the state]; stage: the whole project's state; brick_state: what changed since. _about and _types: plain explanations shown in the cell overlay. _issues: English titles for issues; a title here also counts an issue as a bug, false means it is not one. reviewed: when this entry was last checked by hand; changes and bricking alerts after it are flagged on the page.",
- "_checked": "2026-12-29",
+ "_note": "Hand-written from each project's public docs, release notes and issues. Update when a build or its test status changes. safety: 1 (very risky) to 5 (low risk). chart cells: [text, tone, optional detail shown when the row is open]; tones: y yes, t caution or partial, n no, u unknown. regions: [region, what was reported, source link] for reported successes only; region_note adds limits. version: the build rated here (left out: show the newest release); tag: its GitHub release, so the page can point out a newer one. bricking: [b = a camera was reported stuck or bricked, w = the developer warns of it, label, short note, [[what happened, source link]]]; left out when nothing was found. chart cells: [label, tone, what it is here, state, note on the state]; stage: the whole project's state; brick_state: what changed since. _about and _types: plain explanations shown in the cell overlay. _issues: English titles for issues; a title here also counts an issue as a bug, false means it is not one. reviewed: when this entry was last checked by hand; changes and bricking alerts after it are flagged on the page. ended: [tag, text, link] for a project that has stopped. _titles: English titles for news items, by GitHub path.",
+ "_checked": "2026-12-30",
  "Erlla/sony-a7m4-custom-firmware": {
   "type": "Custom firmware",
   "version": "v0.1.7-alpha2",
@@ -87,7 +87,7 @@
     "t",
     "H.264 or H.265, 10-bit 4:2:2",
     "Working, with open bugs",
-    "Recorded on a camera, but one user reports it can't be selected in alpha2. An alpha1 report of lower quality when started from photo mode is also open."
+    "Recorded on a camera, but in alpha2 users report it can't be selected directly. One gets to it by picking an open gate format first. An alpha1 report of lower quality when started from photo mode is also open."
    ],
    "os4k": [
     "H.265",
@@ -160,9 +160,9 @@
   ],
   "region_note": "Owner reports found so far are for earlier builds or don't name one. None names alpha2. The developer guarantees mainland China cameras only.",
   "region_tag": "not alpha2",
-  "stage": "Very active. v0.1.7-alpha2 is a test build from 26 December, with open bugs. v0.1.6 came out on 18 December.",
+  "stage": "Very active. v0.1.7-alpha2 is a test build from 26 December, with open bugs. v0.1.6 came out on 18 December. leogenot now contributes: shutter angle and a movable waveform were added on 30 December, after alpha2, so they aren't in a release yet.",
   "brick_state": "The project now has a computer tool that checks and backs up the camera's updater. The outcome for that camera isn't known.",
-  "reviewed": "2026-12-29T20:06:28Z"
+  "reviewed": "2026-12-30T09:56:14Z"
  },
  "leogenot/sony-a7m4-custom-firmware-open-gate": {
   "type": "Custom firmware",
@@ -170,7 +170,7 @@
   "tag": "beta-0.2",
   "safety": 3,
   "for": "Beta 0.2",
-  "why": "Permanent install. The developer tested open gate in NTSC and PAL on one camera. The alpha builds rate 1: one boot-looped a camera. The new card version is untested.",
+  "why": "Permanent install, and no more fixes are coming. The developer tested open gate in NTSC and PAL on one camera. The alpha builds rate 1: one boot-looped a camera. The memory card version was never tested on a camera.",
   "bricking": [
    "b",
    "1 CAMERA BRICKED",
@@ -222,11 +222,11 @@
     "n"
    ],
    "og60": [
-    "Planned",
-    "t",
+    "Dropped",
+    "n",
     "Open gate at up to 60p",
-    "Planned",
-    "On the roadmap as a memory card module. It needs helper programs on the camera first, and those aren't ready."
+    "Dropped",
+    "It was on the roadmap when the project stopped. The developer now works on Erlla's firmware."
    ],
    "ogbig": [
     "–",
@@ -241,36 +241,36 @@
     "n"
    ],
    "ff": [
-    "Planned",
-    "t",
+    "Dropped",
+    "n",
     "Uncropped full-frame 4K at 50 and 60p",
-    "Planned",
-    "On the roadmap as a memory card module. It needs helper programs on the camera first, and those aren't ready."
+    "Dropped",
+    "It was on the roadmap when the project stopped. The developer now works on Erlla's firmware."
    ],
    "os4k": [
-    "Planned",
-    "t",
+    "Dropped",
+    "n",
     "The 5.8K oversampled 50p mode",
-    "Planned",
-    "On the roadmap as a memory card module. It needs helper programs on the camera first, and those aren't ready."
+    "Dropped",
+    "It was on the roadmap when the project stopped. The developer now works on Erlla's firmware."
    ],
    "hevc25": [
     "–",
     "n"
    ],
    "oshd": [
-    "Planned",
-    "t",
+    "Dropped",
+    "n",
     "The 5.8K oversampled 50p mode",
-    "Planned",
-    "On the roadmap as a memory card module. It needs helper programs on the camera first, and those aren't ready."
+    "Dropped",
+    "It was on the roadmap when the project stopped. The developer now works on Erlla's firmware."
    ],
    "hd35": [
-    "Planned",
-    "t",
+    "Dropped",
+    "n",
     "Full-frame HD from a 3.5K sensor area",
-    "Planned",
-    "On the roadmap as a memory card module. It needs helper programs on the camera first, and those aren't ready."
+    "Dropped",
+    "It was on the roadmap when the project stopped. The developer now works on Erlla's firmware."
    ],
    "hd100": [
     "–",
@@ -292,9 +292,14 @@
    ]
   ],
   "region_note": "Another owner reports four working cameras without naming a region.",
-  "stage": "Beta 0.2 has been the newest release since 25 November. Work has moved to a version that loads features from the memory card.",
+  "stage": "Stopped on 30 December 2026. Beta 0.2 stays available but won't be updated.",
   "brick_state": "The build was withdrawn, and the build tools now refuse the fault that caused it.",
-  "reviewed": "2026-12-29T20:06:28Z"
+  "reviewed": "2026-12-30T09:57:22Z",
+  "ended": [
+   "Stopped",
+   "The developer stopped this project on 30 December 2026 and now contributes to Erlla's firmware. Beta 0.2 can still be downloaded but won't get fixes.",
+   "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate#readme"
+  ]
  },
  "xcsilent/a7iv-video-extensions": {
   "type": "Custom firmware, build it yourself",
@@ -1028,8 +1033,8 @@
    ]
   },
   "regions": [],
-  "stage": "Version 1.03 was tested on a camera. Version 1.04 is out, but its writing step is untested.",
-  "reviewed": "2026-12-29T20:06:28Z"
+  "stage": "Version 1.03 was tested on a camera. Version 1.04 is out, but its writing step is untested. Its download was replaced on 30 December because the first one was packaged wrongly.",
+  "reviewed": "2026-12-30T09:56:14Z"
  },
  "happyfrog2026/alpha-recovery-tools": {
   "type": "Recovery tool",
@@ -1297,5 +1302,8 @@
   "regions": [],
   "stage": "In beta on iPhone and Android, with frequent updates.",
   "reviewed": "2026-12-29T20:06:28Z"
+ },
+ "_titles": {
+  "Erlla/sony-a7m4-custom-firmware/issues/131": "Request: double exposure in the Fn menu, plus 9:16 and 1:1 frame guides"
  }
 }

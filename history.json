@@ -1,1 +1,49 @@
-[]
+[
+ {
+  "date": "2026-12-30",
+  "items": [
+   {
+    "project": "leogenot/sony-a7m4-custom-firmware-open-gate",
+    "what": "announces:",
+    "major": true,
+    "title": "This project has stopped. Use Erlla's firmware instead.",
+    "url": "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate#readme"
+   },
+   {
+    "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "proposed:",
+    "major": false,
+    "title": "Open Sony's BIG6 Home screen in movie from a HOME key or swipe down",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/pull/132"
+   },
+   {
+    "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "new issue:",
+    "major": false,
+    "title": "請求增加雙重曝光的FN選單自定選項，並且為錄影輔助標誌顯示新增 9:16 及 1:1 等模式",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/131"
+   },
+   {
+    "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "added",
+    "major": false,
+    "title": "Shutter Angle with exact exposure (Method 31)",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/pull/130"
+   },
+   {
+    "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "added",
+    "major": false,
+    "title": "Waveform Position, Size and Smoothing",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/pull/129"
+   },
+   {
+    "project": "Sumu559/sony-a7m4-tool-mac",
+    "what": "replaced the download for",
+    "major": false,
+    "title": "v1.04-mac-dark",
+    "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/releases/tag/v1.04-mac-dark"
+   }
+  ]
+ }
+]
