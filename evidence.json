@@ -1,13 +1,31 @@
 {
  "reports": [
   {
+   "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/issues/2",
+   "date": "2026-12-30",
+   "project": "Sumu559/sony-a7m4-tool-mac",
+   "build": "1.04 dark",
+   "region": "",
+   "result": "problem",
+   "owner": 1
+  },
+  {
+   "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/134",
+   "date": "2026-12-30",
+   "project": "Erlla/sony-a7m4-custom-firmware",
+   "build": "",
+   "region": "",
+   "result": "problem",
+   "owner": 2
+  },
+  {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/127",
    "date": "2026-12-29",
    "project": "Erlla/sony-a7m4-custom-firmware",
    "build": "v0.1.7-alpha2",
    "region": "",
    "result": "problem",
-   "owner": 1
+   "owner": 3
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/126#issuecomment-8204030119",
@@ -16,7 +34,7 @@
    "build": "v0.1.7-alpha2",
    "region": "",
    "result": "problem",
-   "owner": 2
+   "owner": 4
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/126#issuecomment-8193012364",
@@ -25,7 +43,7 @@
    "build": "v0.1.7-alpha2",
    "region": "",
    "result": "problem",
-   "owner": 1
+   "owner": 3
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/126",
@@ -34,7 +52,7 @@
    "build": "v0.1.7-alpha2",
    "region": "",
    "result": "problem",
-   "owner": 1
+   "owner": 3
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/123",
@@ -43,7 +61,7 @@
    "build": "v0.1.7-alpha1",
    "region": "China",
    "result": "worked",
-   "owner": 3
+   "owner": 5
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/125",
@@ -52,7 +70,7 @@
    "build": "",
    "region": "",
    "result": "worked",
-   "owner": 1
+   "owner": 3
   },
   {
    "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/54",
@@ -61,7 +79,7 @@
    "build": "Kit 0.3.x",
    "region": "",
    "result": "problem",
-   "owner": 4
+   "owner": 6
   },
   {
    "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/45",
@@ -70,7 +88,7 @@
    "build": "Kit 0.3.2",
    "region": "PAL",
    "result": "worked",
-   "owner": 5
+   "owner": 7
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/115",
@@ -79,7 +97,7 @@
    "build": "v0.1.6",
    "region": "China",
    "result": "worked",
-   "owner": 6
+   "owner": 8
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/103",
@@ -88,7 +106,7 @@
    "build": "v0.1.6",
    "region": "",
    "result": "problem",
-   "owner": 7
+   "owner": 9
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/97",
@@ -97,7 +115,7 @@
    "build": "",
    "region": "",
    "result": "problem",
-   "owner": 8
+   "owner": 10
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/81#issuecomment-7917252523",
@@ -106,7 +124,7 @@
    "build": "",
    "region": "EU",
    "result": "worked",
-   "owner": 9
+   "owner": 11
   },
   {
    "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/17",
@@ -115,7 +133,7 @@
    "build": "Kit 0.3.0",
    "region": "",
    "result": "worked",
-   "owner": 10
+   "owner": 12
   },
   {
    "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/40",
@@ -124,7 +142,7 @@
    "build": "",
    "region": "",
    "result": "worked",
-   "owner": 11
+   "owner": 13
   },
   {
    "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/41",
@@ -133,7 +151,7 @@
    "build": "Kit 2.3",
    "region": "PAL",
    "result": "worked",
-   "owner": 12
+   "owner": 14
   },
   {
    "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/11",
@@ -142,7 +160,7 @@
    "build": "Kit 0.3.0",
    "region": "",
    "result": "worked",
-   "owner": 13
+   "owner": 15
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/94",
@@ -151,7 +169,7 @@
    "build": "v0.1.6",
    "region": "",
    "result": "worked",
-   "owner": 14
+   "owner": 16
   },
   {
    "url": "https://github.com/xcsilent/a7iv-video-extensions/issues/2",
@@ -160,7 +178,7 @@
    "build": "",
    "region": "",
    "result": "worked",
-   "owner": 15
+   "owner": 17
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/87",
@@ -169,7 +187,7 @@
    "build": "v0.1.6-beta2",
    "region": "",
    "result": "problem",
-   "owner": 16
+   "owner": 18
   },
   {
    "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/2",
@@ -179,7 +197,7 @@
    "region": "",
    "result": "worked",
    "developer": true,
-   "owner": 17
+   "owner": 19
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/82",
@@ -188,7 +206,7 @@
    "build": "",
    "region": "EU",
    "result": "problem",
-   "owner": 9
+   "owner": 11
   },
   {
    "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/blob/HEAD/loader/RULES.md",
@@ -198,7 +216,7 @@
    "region": "",
    "result": "bricked",
    "other_camera": "FX2",
-   "owner": 18
+   "owner": 20
   },
   {
    "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/35",
@@ -207,7 +225,7 @@
    "build": "",
    "region": "",
    "result": "worked",
-   "owner": 19
+   "owner": 21
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/65",
@@ -216,7 +234,7 @@
    "build": "",
    "region": "",
    "result": "problem",
-   "owner": 20
+   "owner": 22
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/69",
@@ -225,7 +243,7 @@
    "build": "",
    "region": "",
    "result": "problem",
-   "owner": 21
+   "owner": 23
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-7557553237",
@@ -234,7 +252,7 @@
    "build": "",
    "region": "Hong Kong",
    "result": "worked",
-   "owner": 22
+   "owner": 24
   },
   {
    "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/32",
@@ -243,7 +261,7 @@
    "build": "",
    "region": "",
    "result": "problem",
-   "owner": 23
+   "owner": 25
   },
   {
    "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/8#issuecomment-7387868821",
@@ -252,7 +270,7 @@
    "build": "Kit 2.1",
    "region": "",
    "result": "worked",
-   "owner": 24
+   "owner": 26
   },
   {
    "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/19",
@@ -261,7 +279,7 @@
    "build": "Kit 2.0",
    "region": "EU",
    "result": "problem",
-   "owner": 25
+   "owner": 27
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/56",
@@ -270,7 +288,7 @@
    "build": "",
    "region": "",
    "result": "problem",
-   "owner": 26
+   "owner": 28
   },
   {
    "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/18",
@@ -279,7 +297,7 @@
    "build": "",
    "region": "",
    "result": "problem",
-   "owner": 11
+   "owner": 13
   },
   {
    "url": "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate/issues/9",
@@ -288,7 +306,7 @@
    "build": "",
    "region": "",
    "result": "worked",
-   "owner": 27
+   "owner": 29
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-7213050425",
@@ -297,7 +315,7 @@
    "build": "",
    "region": "",
    "result": "worked",
-   "owner": 28
+   "owner": 30
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/38#issuecomment-7189932565",
@@ -307,7 +325,7 @@
    "region": "",
    "result": "bricked",
    "developer": true,
-   "owner": 29
+   "owner": 31
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-7183957989",
@@ -316,7 +334,7 @@
    "build": "",
    "region": "China",
    "result": "worked",
-   "owner": 30
+   "owner": 32
   },
   {
    "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/8",
@@ -325,7 +343,7 @@
    "build": "",
    "region": "",
    "result": "problem",
-   "owner": 31
+   "owner": 33
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/49",
@@ -334,7 +352,7 @@
    "build": "v0.1.3",
    "region": "EU",
    "result": "worked",
-   "owner": 32
+   "owner": 34
   },
   {
    "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/6#issuecomment-7144247115",
@@ -343,7 +361,7 @@
    "build": "Beta 0.1",
    "region": "EU",
    "result": "worked",
-   "owner": 33
+   "owner": 35
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-6976495066",
@@ -352,7 +370,7 @@
    "build": "",
    "region": "South Korea",
    "result": "worked",
-   "owner": 34
+   "owner": 36
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-6832149653",
@@ -361,7 +379,7 @@
    "build": "",
    "region": "China",
    "result": "worked",
-   "owner": 35
+   "owner": 37
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/27#issuecomment-6790195236",
@@ -370,7 +388,7 @@
    "build": "",
    "region": "Canada",
    "result": "worked",
-   "owner": 36
+   "owner": 38
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/24#issuecomment-6796659886",
@@ -379,7 +397,7 @@
    "build": "",
    "region": "Hong Kong",
    "result": "worked",
-   "owner": 37
+   "owner": 39
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/19",
@@ -388,7 +406,7 @@
    "build": "v0.1.1",
    "region": "",
    "result": "worked",
-   "owner": 38
+   "owner": 40
   },
   {
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/4#issuecomment-6404396052",
@@ -397,7 +415,7 @@
    "build": "",
    "region": "",
    "result": "bricked",
-   "owner": 39
+   "owner": 41
   }
  ]
 }

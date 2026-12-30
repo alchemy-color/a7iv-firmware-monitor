@@ -1,33 +1,17 @@
 [
  {
   "date": "2026-12-30",
-  "headline": "leogenot moves to Erlla, alpha2 gets a second bug report, and xcsilent adds 100p for PAL",
+  "headline": "Erlla v0.1.7-beta1 is out, and leogenot has moved to that project",
   "items": [
    {
-    "what": "leogenot stopped their project and now works on Erlla's firmware.",
-    "means": "Beta 0.2 can still be downloaded but gets no more fixes. Their shutter angle and movable waveform are merged in Erlla's code, but no release has them yet.",
-    "affects": "leogenot's builds",
-    "certainty": "Confirmed",
+    "what": "Erlla released v0.1.7-beta1. The developer says it fixes full-frame 4K switching and adds shutter angle, the BIG6 home screen and a movable waveform.",
+    "means": "It is a test build, and no owner has reported on it yet. The newest stable build is still v0.1.6.",
+    "affects": "Erlla users",
+    "certainty": "Developer statement",
     "sources": [
      [
-      "statement",
-      "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate#readme"
-     ],
-     [
-      "shutter angle",
-      "https://github.com/Erlla/sony-a7m4-custom-firmware/pull/130"
-     ]
-    ]
-   },
-   {
-    "what": "An alpha2 owner reports that multiple exposure often fails to combine photos. Erlla says they haven't seen it. The full-frame 4K bug is still open.",
-    "means": "Alpha2 is a test build with two open bug reports of its own. No European owner has reported a result that names it.",
-    "affects": "Erlla v0.1.7-alpha2",
-    "certainty": "One report",
-    "sources": [
-     [
-      "multiple exposure",
-      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/127"
+      "beta1",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.7-beta1"
      ],
      [
       "4K bug",
@@ -36,30 +20,54 @@
     ]
    },
    {
-    "what": "xcsilent published 3.2K video at 100p, in PAL only and with a small crop. Their guide says it was verified on a camera.",
-    "means": "There is no ready-made firmware: you build it yourself, and the project says to use a spare camera only. No owner has reported on it yet.",
-    "affects": "PAL frame rates",
-    "certainty": "Developer statement",
+    "what": "Beta1's file was uploaded again about four hours after release, under the same name.",
+    "means": "A copy downloaded before 16:38 UTC on 30 December may differ from the current one. Compare it with the checksum in the release notes.",
+    "affects": "anyone who downloaded beta1",
+    "certainty": "Confirmed",
     "sources": [
      [
-      "guide",
-      "https://github.com/xcsilent/a7iv-video-extensions/blob/main/features/en/3k2-100p.md"
+      "beta1",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.7-beta1"
      ]
     ]
    },
    {
-    "what": "The Mac unlock tool's Continue button bug has no reply or fix. Version 1.04 was replaced on 30 December, and its developer says writing is untested.",
-    "means": "If the menu step stops during an unlock, no safe way to continue has been published.",
+    "what": "Mac unlock tool 1.04 stops before writing because parts are missing from the download. One owner repaired it, unlocked a camera on 6.02 and installed firmware.",
+    "means": "It is the first owner report found of a completed write with 1.04, but only after repairs. No fixed download has been published.",
     "affects": "unlocking from a Mac",
+    "certainty": "One report",
+    "sources": [
+     [
+      "issue 2",
+      "https://github.com/Sumu559/sony-a7m4-tool-mac/issues/2"
+     ]
+    ]
+   },
+   {
+    "what": "leogenot stopped their project and now works on Erlla's firmware.",
+    "means": "Beta 0.2 can still be downloaded but gets no more fixes. Beta1 is the first Erlla release with their work in it.",
+    "affects": "leogenot's builds",
     "certainty": "Confirmed",
     "sources": [
      [
-      "issue 1",
-      "https://github.com/Sumu559/sony-a7m4-tool-mac/issues/1"
+      "statement",
+      "https://github.com/leogenot/sony-a7m4-custom-firmware-open-gate#readme"
      ],
      [
-      "1.04",
-      "https://github.com/Sumu559/sony-a7m4-tool-mac/releases/tag/v1.04-mac-dark"
+      "beta1",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.7-beta1"
+     ]
+    ]
+   },
+   {
+    "what": "ARRI LogC3 footage looks about 0.7 stop too bright in DaVinci Resolve. Erlla confirms there is a bug.",
+    "means": "Exposure judged from LogC3 footage may be off until it is fixed. The report doesn't name the build.",
+    "affects": "ARRI LogC3 users",
+    "certainty": "Developer statement",
+    "sources": [
+     [
+      "issue 134",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/134"
      ]
     ]
    }
