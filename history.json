@@ -3,6 +3,56 @@
   "date": "2026-12-31",
   "items": [
    {
+    "project": "happyfrog2026/alpha-recovery-tools",
+    "what": "release removed:",
+    "major": true,
+    "title": "v0.5.3",
+    "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/v0.5.3"
+   },
+   {
+    "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "new issue:",
+    "major": false,
+    "title": "[Bug] ILCE-7M4 (A7 IV) fails to update from 6.00 to Erlla 6.01 (v0.1.7-beta1) — stuck in 5-blink error loop",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/141",
+    "case": "problem"
+   },
+   {
+    "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "proposed:",
+    "major": false,
+    "title": "Add Apple Silicon macOS 1.04 host tool (Windows UI parity + safety & USB keepalive)",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/pull/140"
+   },
+   {
+    "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "new issue:",
+    "major": false,
+    "title": "0.1.6正式版固件3.5K不能裁幅",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/139"
+   },
+   {
+    "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "new issue:",
+    "major": false,
+    "title": "再增加 2 条曲线 - Panasonic V-Log / V-Gamut FUJIFILM F-Log2",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/138"
+   },
+   {
+    "project": "happyfrog2026/alpha-recovery-tools",
+    "what": "new release",
+    "major": false,
+    "title": "v0.5.5",
+    "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/v0.5.5"
+   },
+   {
+    "project": "GitHub search",
+    "what": "new project",
+    "major": false,
+    "title": "Gerbeewang/CinePocket",
+    "url": "https://github.com/Gerbeewang/CinePocket"
+   },
+   {
     "project": "Erlla/sony-a7m4-custom-firmware",
     "what": "new issue:",
     "major": false,
