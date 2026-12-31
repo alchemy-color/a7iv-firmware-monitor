@@ -6,6 +6,20 @@
     "project": "Erlla/sony-a7m4-custom-firmware",
     "what": "new issue:",
     "major": false,
+    "title": "0.17b1 自定义lut没有 arri 和 red的映射，提个建议，一般波形图是视频用的，直方图是拍照用的，大佬可以把他们独立分开吗？现在打开波形图的话，不论拍照和视频都是一样不能独立设置",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/137"
+   },
+   {
+    "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "merged:",
+    "major": false,
+    "title": "Show several Aspect Marker ratios at once (Method 33)",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/pull/133"
+   },
+   {
+    "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "new issue:",
+    "major": false,
     "title": "LogC3 - ArriWG encoding",
     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/136"
    },
