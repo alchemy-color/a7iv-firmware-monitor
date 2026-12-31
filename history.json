@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-31",
+  "items": [
+   {
+    "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "new issue:",
+    "major": false,
+    "title": "LogC3 - ArriWG encoding",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/136"
+   },
+   {
+    "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "new issue:",
+    "major": false,
+    "title": "A7M4-ToolKit-v0.1.7-beta1 on European models",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/135"
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "items": [
    {
