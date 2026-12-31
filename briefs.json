@@ -1,5 +1,79 @@
 [
  {
+  "date": "2026-12-31",
+  "headline": "One beta1 install failed on an EU-region camera, which recovered",
+  "items": [
+   {
+    "what": "One owner's install of Erlla v0.1.7-beta1 failed on a camera described as Turkey / EU. The camera stopped responding until the battery was removed, then started normally. It is back on 6.02.",
+    "means": "It is a failed install, not a bricked camera. No developer had replied when checked, so the cause isn't known.",
+    "affects": "anyone considering beta1",
+    "certainty": "One report",
+    "sources": [
+     [
+      "issue 141",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/141"
+     ]
+    ]
+   },
+   {
+    "what": "From Sony 6.02, Erlla's instructions for the Android tool have two steps: set the version to 6.00, then skip the signature and version checks. The guide also says to use an original battery.",
+    "means": "The failed install's report mentions the version change and a third-party battery, but not the second step. Whether either caused the failure isn't known.",
+    "affects": "installing from Sony 6.02",
+    "certainty": "Confirmed",
+    "sources": [
+     [
+      "v0.1.6 notes",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.6"
+     ],
+     [
+      "guide",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/blob/main/no-fastboot-install/README.md"
+     ],
+     [
+      "issue 141",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/141"
+     ]
+    ]
+   },
+   {
+    "what": "leogenot, who wrote part of beta1, says it worked on their own camera.",
+    "means": "The reply doesn't state the camera's region or what was tested. It is a developer's word, not an independent owner's report.",
+    "affects": "anyone considering beta1",
+    "certainty": "Developer statement",
+    "sources": [
+     [
+      "reply",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/135#issuecomment-8234045044"
+     ]
+    ]
+   },
+   {
+    "what": "Erlla traced the ARRI LogC3 brightness bug to the camera's LUT preview, which is too dark. RED Log3G10 is affected too.",
+    "means": "Exposing by the in-camera LUT can make footage 0.7 to 0.9 stop too bright. The problem is in the preview, not the recording. No fix is released yet.",
+    "affects": "ARRI LogC3 and RED Log3G10 users",
+    "certainty": "Developer statement",
+    "sources": [
+     [
+      "explanation",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/134#issuecomment-8245189586"
+     ]
+    ]
+   },
+   {
+    "what": "CamRecovery15 v0.5.5 is out for Mac and Windows. Its developer says it fixes a \"data too large\" error when restoring a camera's storage.",
+    "means": "It matters only to people repairing a camera that won't start. No owner report on this version was found.",
+    "affects": "camera recovery",
+    "certainty": "Developer statement",
+    "sources": [
+     [
+      "v0.5.5",
+      "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/v0.5.5"
+     ]
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "headline": "Erlla v0.1.7-beta1 is out, and leogenot has moved to that project",
   "items": [

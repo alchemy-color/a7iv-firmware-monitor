@@ -2,10 +2,10 @@
  "links": {
   "Erlla": {
    "Erlla/sony-a7m4-custom-firmware": {
-    "commits": 54,
+    "commits": 37,
     "prs": 0,
-    "first": "2026-12-07",
-    "last": "2026-12-30"
+    "first": "2026-12-16",
+    "last": "2026-12-31"
    },
    "Hearts-Ace/lutgo-mobile": {
     "commits": 5,
@@ -30,7 +30,7 @@
   },
   "leogenot": {
    "Erlla/sony-a7m4-custom-firmware": {
-    "commits": 32,
+    "commits": 49,
     "prs": 4,
     "first": "2026-12-29",
     "last": "2026-12-30"
@@ -50,11 +50,16 @@
   }
  },
  "quiet": {
+  "Max-Sum/a7iv-experiments": "2026-12-17",
   "zyh00127/a7m4-og2": "2026-12-05"
  },
  "projects": {
   "Erlla/sony-a7m4-custom-firmware": {
    "forks": [
+    {
+     "repo": "NatePhotos/sony-a7m4-custom-firmware",
+     "pushed": "2026-12-31"
+    },
     {
      "repo": "leogenot/sony-a7m4-custom-firmware",
      "pushed": "2026-12-30"
@@ -70,10 +75,6 @@
     {
      "repo": "baizhiyuan/sony-a7m4-custom-firmware",
      "pushed": "2026-12-24"
-    },
-    {
-     "repo": "xyzji/sony-a7m4-custom-firmware",
-     "pushed": "2026-12-23"
     }
    ]
   },
