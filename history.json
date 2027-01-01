@@ -3,6 +3,21 @@
   "date": "2027-01-01",
   "items": [
    {
+    "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "new issue:",
+    "major": false,
+    "title": "[Bug]Raw视频录制，视频出现花屏、画面撕裂现象",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/145",
+    "case": "problem"
+   },
+   {
+    "project": "happyfrog2026/alpha-recovery-tools",
+    "what": "new release",
+    "major": false,
+    "title": "v0.5.6",
+    "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/v0.5.6"
+   },
+   {
     "project": "Sumu559/sony-a7m4-tool-mac",
     "what": "proposed:",
     "major": false,

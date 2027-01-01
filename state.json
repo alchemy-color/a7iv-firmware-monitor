@@ -1,6 +1,6 @@
 {
  "chengong-art/a7m4-lut-log-shooting": {
-  "checked": "2027-01-01T11:00:05Z",
+  "checked": "2027-01-01T19:49:27Z",
   "data": {
    "releases": {},
    "archived": false,
@@ -15,7 +15,7 @@
   }
  },
  "xcsilent/a7iv-video-extensions": {
-  "checked": "2027-01-01T11:00:05Z",
+  "checked": "2027-01-01T19:49:27Z",
   "data": {
    "releases": {
     "v0.21-release": {
@@ -91,7 +91,7 @@
   }
  },
  "leogenot/sony-a7m4-custom-firmware-open-gate": {
-  "checked": "2027-01-01T11:00:05Z",
+  "checked": "2027-01-01T19:49:27Z",
   "data": {
    "releases": {
     "beta-0.2": {
@@ -187,23 +187,8 @@
    ]
   }
  },
- "Max-Sum/a7iv-experiments": {
-  "checked": "2027-01-01T11:00:05Z",
-  "data": {
-   "releases": {},
-   "archived": false,
-   "pushed": "2026-12-17T09:10:24Z",
-   "open_issues": 0,
-   "url": "https://github.com/Max-Sum/a7iv-experiments",
-   "issues": {},
-   "brick_seen": [],
-   "alerts": [],
-   "europe": [],
-   "notices": []
-  }
- },
  "Erlla/sony-a7m4-custom-firmware": {
-  "checked": "2027-01-01T11:00:05Z",
+  "checked": "2027-01-01T19:49:27Z",
   "data": {
    "releases": {
     "A7M4-ToolKit-v0.1.7-beta1": {
@@ -503,14 +488,21 @@
    },
    "archived": false,
    "pushed": "2027-01-01T03:19:08Z",
-   "open_issues": 43,
+   "open_issues": 44,
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware",
    "issues": {
+    "145": {
+     "title": "[Bug]Raw视频录制，视频出现花屏、画面撕裂现象",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/145",
+     "state": "open",
+     "updated": "2027-01-01T14:53:03Z",
+     "bug": true
+    },
     "144": {
      "title": "[Bug] 照片模式 5:4 拍摄 + 机内回看裁切 3:2 输出 5840×128 异常残条",
      "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/144",
      "state": "open",
-     "updated": "2027-01-01T09:14:40Z",
+     "updated": "2027-01-01T14:01:30Z",
      "bug": true
     },
     "143": {
@@ -716,26 +708,12 @@
      "updated": "2026-12-26T10:08:46Z",
      "bug": true
     },
-    "91": {
-     "title": "[bug]照片模式下无法回放3.5KOG视频",
-     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/91",
-     "state": "closed",
-     "updated": "2026-12-18T15:17:56Z",
-     "bug": true
-    },
     "90": {
      "title": "希望S&Q模式能夠加入新的錄像格式，例如4K 3:2，3.5K OG，並且為XAVC-HS增加25/30P等選項",
      "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/90",
      "state": "open",
      "updated": "2026-12-17T22:35:58Z",
      "bug": false
-    },
-    "89": {
-     "title": "Bug 0.1.6 Beta3，打開Log拍攝模式後，打開選擇LUT，無論設定為Slog、slog800%、S709、User LUT，畫面都沒有正確顯示對應預覽色彩",
-     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/89",
-     "state": "closed",
-     "updated": "2026-12-18T11:54:23Z",
-     "bug": true
     },
     "88": {
      "title": "大佬 照片模式能支持CUBE 3D lut直出吗 转换成JSON的色彩不准确",
@@ -744,54 +722,12 @@
      "updated": "2026-12-17T13:04:52Z",
      "bug": false
     },
-    "87": {
-     "title": "BUG 0.1.6beta2 拍几张会卡死，无法写入。关闭自动检视就好",
-     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/87",
-     "state": "closed",
-     "updated": "2026-12-18T15:17:57Z",
-     "bug": true
-    },
-    "85": {
-     "title": "[bug]0.1.6 beta2 在菜单中从OG格式切换到非OG格式，比例显示异常",
-     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/85",
-     "state": "closed",
-     "updated": "2026-12-18T15:18:15Z",
-     "bug": true
-    },
-    "83": {
-     "title": "0.1.6 beta2 连拍有概率卡死",
-     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/83",
-     "state": "closed",
-     "updated": "2026-12-18T15:18:18Z",
-     "bug": true
-    },
-    "82": {
-     "title": "[Bug Report] Memory Recall (M1) restores XAVC S 4K instead of XAVC HS 3.5K Open Gate 60p",
-     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/82",
-     "state": "closed",
-     "updated": "2026-12-18T15:18:48Z",
-     "bug": true
-    },
     "81": {
      "title": "[Feature Request] Sony A7 IV - Advanced Autofocus, Open Gate Enhancements & USB-C SSD Recording",
      "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/81",
      "state": "open",
      "updated": "2026-12-21T16:26:33Z",
      "bug": false
-    },
-    "78": {
-     "title": "视频模式PAL制式下，由MR3切换到AUTO，颜色异常",
-     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/78",
-     "state": "closed",
-     "updated": "2026-12-18T15:18:54Z",
-     "bug": true
-    },
-    "76": {
-     "title": "照片模式下，设置了4KFF和4KOG后，按下录制键会卡死或者无法录制",
-     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/76",
-     "state": "closed",
-     "updated": "2026-12-18T15:18:59Z",
-     "bug": true
     },
     "74": {
      "title": "能否实现4KOG/4KFF在HS编码下的30P？",
@@ -820,13 +756,6 @@
      "state": "open",
      "updated": "2026-12-10T02:07:36Z",
      "bug": false
-    },
-    "60": {
-     "title": "大佬，我发现在间隔拍摄调节参数的时候小概率会出现模式转盘失灵的问题，还有电子快门声音在高速连拍的时候无法快速正常播放（v0.1.1",
-     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/60",
-     "state": "closed",
-     "updated": "2026-12-18T15:19:53Z",
-     "bug": true
     },
     "56": {
      "title": "大佬，1.0.3用fl2或自定义lut连拍时有概率卡死不写卡，黑屏3-5秒后恢复正常，副厂电池，v60sd卡，无损压缩+jpg",
@@ -900,8 +829,23 @@
    "notices": []
   }
  },
+ "Max-Sum/a7iv-experiments": {
+  "checked": "2027-01-01T19:49:27Z",
+  "data": {
+   "releases": {},
+   "archived": false,
+   "pushed": "2026-12-17T09:10:24Z",
+   "open_issues": 0,
+   "url": "https://github.com/Max-Sum/a7iv-experiments",
+   "issues": {},
+   "brick_seen": [],
+   "alerts": [],
+   "europe": [],
+   "notices": []
+  }
+ },
  "ArcaneLantern/a7iv-open-gate-test": {
-  "checked": "2027-01-01T11:00:05Z",
+  "checked": "2027-01-01T19:49:27Z",
   "data": {
    "releases": {},
    "archived": false,
@@ -1063,8 +1007,102 @@
    "notices": []
   }
  },
+ "zyh00127/a7m4-og2": {
+  "checked": "2027-01-01T19:49:27Z",
+  "data": {
+   "releases": {
+    "v1.0.0-og2": {
+     "name": "Sony A7 IV Open Gate (og2) — 4K 3:2 / 5.7K 3:2",
+     "url": "https://github.com/zyh00127/a7m4-og2/releases/tag/v1.0.0-og2",
+     "prerelease": false,
+     "published": "2026-12-05T15:26:50Z",
+     "body_sha": "366bda8317dd3b686d99330af18ec96adb0a6d0e9ae940dd3f785efe93e2f827",
+     "assets": {
+      "BODYDATA.DAT": [
+       757480856,
+       "sha256:5ae4dc9e09d2f6eaee6ac84f3990dde2f7bdcd137a07d32341957d389b521a86",
+       "2026-12-05T15:26:41Z"
+      ],
+      "SHA256SUMS.txt": [
+       257,
+       "sha256:bdc08fb06c712900bd957ab84b584be256e63f12fea3a3a05808e4f9afff5629",
+       "2026-12-05T15:25:01Z"
+      ]
+     }
+    }
+   },
+   "archived": false,
+   "pushed": "2026-12-05T15:32:15Z",
+   "open_issues": 0,
+   "url": "https://github.com/zyh00127/a7m4-og2",
+   "issues": {},
+   "brick_seen": [],
+   "alerts": [],
+   "europe": [],
+   "notices": []
+  }
+ },
+ "Sumu559/sony-a7m4-tool-mac": {
+  "checked": "2027-01-01T19:49:27Z",
+  "data": {
+   "releases": {
+    "v1.04-mac-dark": {
+     "name": "M4 相机工具 1.04 macOS 深色主题自包含版",
+     "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/releases/tag/v1.04-mac-dark",
+     "prerelease": false,
+     "published": "2026-12-28T18:27:20Z",
+     "body_sha": "474ed7225c8ec5ae5d2ee12d97a78d43a747a158aae08bd3d8286a94a23155e1",
+     "assets": {
+      "M4-Camera-Tool-Mac-1.04-dark.zip": [
+       19863062,
+       null,
+       "2026-12-30T07:00:08Z"
+      ]
+     }
+    },
+    "v1.03-mac": {
+     "name": "M4 相机工具 macOS 版 v1.03",
+     "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/releases/tag/v1.03-mac",
+     "prerelease": false,
+     "published": "2026-12-13T14:44:12Z",
+     "body_sha": "a03cec4ea2bd11673b0616bdb0afed5aaf9f42323a587eff0a1f2196e6168b2d",
+     "assets": {
+      "M4-Camera-Tool-Mac-1.03.zip": [
+       5087640,
+       "sha256:00af308661af0e6ff5e967f1fec051ede78673f9e88725341c59c456e0d9dad6",
+       "2026-12-14T10:02:35Z"
+      ]
+     }
+    }
+   },
+   "archived": false,
+   "pushed": "2026-12-30T08:02:15Z",
+   "open_issues": 3,
+   "url": "https://github.com/Sumu559/sony-a7m4-tool-mac",
+   "issues": {
+    "2": {
+     "title": "[Mac 1.04-dark] p1 写入前中止：缺少 squashfs 工具和 cffi / p1 patch aborts: squashfs tools and cffi missing from the bundle",
+     "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/issues/2",
+     "state": "open",
+     "updated": "2026-12-30T19:49:08Z",
+     "bug": false
+    },
+    "1": {
+     "title": "[Mac 1.03] 点击「继续」时误入 Windows 驱动检查，因 subprocess.CREATE_NO_WINDOW 报错中止",
+     "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/issues/1",
+     "state": "open",
+     "updated": "2026-12-23T14:13:26Z",
+     "bug": true
+    }
+   },
+   "brick_seen": [],
+   "alerts": [],
+   "europe": [],
+   "notices": []
+  }
+ },
  "ArcaneLantern/arcane-lantern-patch-kit": {
-  "checked": "2027-01-01T11:00:05Z",
+  "checked": "2027-01-01T19:49:27Z",
   "data": {
    "releases": {
     "desktop-v0.3.1": {
@@ -1144,14 +1182,35 @@
    },
    "archived": false,
    "pushed": "2027-01-01T07:06:06Z",
-   "open_issues": 23,
+   "open_issues": 26,
    "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit",
    "issues": {
+    "64": {
+     "title": "[Test] ILME-FX30 6.01: The start-up loader's RAM-only try, works (macOS Apple Silicon + next-0.3.2 + 5.7K HEVC All-Intra port)",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/64",
+     "state": "open",
+     "updated": "2027-01-01T16:47:53Z",
+     "bug": false
+    },
+    "63": {
+     "title": "[Test] ILCE-7SM3 5.01: The start-up loader's RAM-only try, works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/63",
+     "state": "open",
+     "updated": "2027-01-01T13:55:37Z",
+     "bug": false
+    },
+    "62": {
+     "title": "[Test] FX30 6.01 NTSC — Open Gate v9 from CFexpress Type A, 5.7K 3:2 recording and playback",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/62",
+     "state": "open",
+     "updated": "2027-01-01T12:05:20Z",
+     "bug": false
+    },
     "61": {
      "title": "[Test] ILCE-6700 2.00: The start-up loader's RAM-only try, works",
      "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/61",
      "state": "open",
-     "updated": "2027-01-01T10:45:30Z",
+     "updated": "2027-01-01T11:52:20Z",
      "bug": false
     },
     "60": {
@@ -1165,7 +1224,7 @@
      "title": "[Test] ILCE-7SM3 5.01: The start-up loader's RAM-only try, partly works",
      "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/59",
      "state": "open",
-     "updated": "2026-12-31T22:33:19Z",
+     "updated": "2027-01-01T12:09:27Z",
      "bug": false
     },
     "58": {
@@ -1284,7 +1343,7 @@
      "title": "Sony A7R V 4.00 — Open Gate PAL, ARRI/RED Log, Big 6 — Loader 1.9 RAM-only",
      "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/16",
      "state": "open",
-     "updated": "2027-01-01T08:16:06Z",
+     "updated": "2027-01-01T12:09:23Z",
      "bug": false
     },
     "15": {
@@ -1315,104 +1374,39 @@
    "notices": []
   }
  },
- "zyh00127/a7m4-og2": {
-  "checked": "2027-01-01T11:00:05Z",
-  "data": {
-   "releases": {
-    "v1.0.0-og2": {
-     "name": "Sony A7 IV Open Gate (og2) — 4K 3:2 / 5.7K 3:2",
-     "url": "https://github.com/zyh00127/a7m4-og2/releases/tag/v1.0.0-og2",
-     "prerelease": false,
-     "published": "2026-12-05T15:26:50Z",
-     "body_sha": "366bda8317dd3b686d99330af18ec96adb0a6d0e9ae940dd3f785efe93e2f827",
-     "assets": {
-      "BODYDATA.DAT": [
-       757480856,
-       "sha256:5ae4dc9e09d2f6eaee6ac84f3990dde2f7bdcd137a07d32341957d389b521a86",
-       "2026-12-05T15:26:41Z"
-      ],
-      "SHA256SUMS.txt": [
-       257,
-       "sha256:bdc08fb06c712900bd957ab84b584be256e63f12fea3a3a05808e4f9afff5629",
-       "2026-12-05T15:25:01Z"
-      ]
-     }
-    }
-   },
-   "archived": false,
-   "pushed": "2026-12-05T15:32:15Z",
-   "open_issues": 0,
-   "url": "https://github.com/zyh00127/a7m4-og2",
-   "issues": {},
-   "brick_seen": [],
-   "alerts": [],
-   "europe": [],
-   "notices": []
-  }
- },
- "Sumu559/sony-a7m4-tool-mac": {
-  "checked": "2027-01-01T11:00:05Z",
-  "data": {
-   "releases": {
-    "v1.04-mac-dark": {
-     "name": "M4 相机工具 1.04 macOS 深色主题自包含版",
-     "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/releases/tag/v1.04-mac-dark",
-     "prerelease": false,
-     "published": "2026-12-28T18:27:20Z",
-     "body_sha": "474ed7225c8ec5ae5d2ee12d97a78d43a747a158aae08bd3d8286a94a23155e1",
-     "assets": {
-      "M4-Camera-Tool-Mac-1.04-dark.zip": [
-       19863062,
-       null,
-       "2026-12-30T07:00:08Z"
-      ]
-     }
-    },
-    "v1.03-mac": {
-     "name": "M4 相机工具 macOS 版 v1.03",
-     "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/releases/tag/v1.03-mac",
-     "prerelease": false,
-     "published": "2026-12-13T14:44:12Z",
-     "body_sha": "a03cec4ea2bd11673b0616bdb0afed5aaf9f42323a587eff0a1f2196e6168b2d",
-     "assets": {
-      "M4-Camera-Tool-Mac-1.03.zip": [
-       5087640,
-       "sha256:00af308661af0e6ff5e967f1fec051ede78673f9e88725341c59c456e0d9dad6",
-       "2026-12-14T10:02:35Z"
-      ]
-     }
-    }
-   },
-   "archived": false,
-   "pushed": "2026-12-30T08:02:15Z",
-   "open_issues": 3,
-   "url": "https://github.com/Sumu559/sony-a7m4-tool-mac",
-   "issues": {
-    "2": {
-     "title": "[Mac 1.04-dark] p1 写入前中止：缺少 squashfs 工具和 cffi / p1 patch aborts: squashfs tools and cffi missing from the bundle",
-     "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/issues/2",
-     "state": "open",
-     "updated": "2026-12-30T19:49:08Z",
-     "bug": false
-    },
-    "1": {
-     "title": "[Mac 1.03] 点击「继续」时误入 Windows 驱动检查，因 subprocess.CREATE_NO_WINDOW 报错中止",
-     "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/issues/1",
-     "state": "open",
-     "updated": "2026-12-23T14:13:26Z",
-     "bug": true
-    }
-   },
-   "brick_seen": [],
-   "alerts": [],
-   "europe": [],
-   "notices": []
-  }
- },
  "happyfrog2026/alpha-recovery-tools": {
-  "checked": "2027-01-01T11:00:05Z",
+  "checked": "2027-01-01T19:49:27Z",
   "data": {
    "releases": {
+    "v0.5.6": {
+     "name": "v0.5.6",
+     "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/v0.5.6",
+     "prerelease": false,
+     "published": "2027-01-01T14:13:45Z",
+     "body_sha": "b459ddfdff2f051d6923cb60d94cfc0273c252939605842832631fda002218b9",
+     "assets": {
+      "CamRecovery15-macOS-arm64-v0.5.6.dmg": [
+       92281856,
+       "sha256:b7bf01c1a1ea4ae5d9a508f13bdddfab0e7356ec20f958f578baa47634f020f3",
+       "2027-01-01T14:18:11Z"
+      ],
+      "CamRecovery15-macOS-arm64-v0.5.6.dmg.sha256": [
+       103,
+       "sha256:c567e0929da339904f3497e9e78a075b832c57a0ac0bfb43121f9ed2b14856b4",
+       "2027-01-01T14:18:14Z"
+      ],
+      "CamRecovery15-Windows-0.5.6-x64.exe": [
+       172171110,
+       "sha256:04ae5ea2ccfb1ac7c77e1a920abeb135d5cca298153e59e38722cd694c74e4ac",
+       "2027-01-01T14:26:36Z"
+      ],
+      "CamRecovery15-Windows-0.5.6-x64.exe.sha256": [
+       102,
+       "sha256:2cfb594b5feb2091ea5aa76db498582eacd17ac62c44571ceb092faab3c159dd",
+       "2027-01-01T14:26:39Z"
+      ]
+     }
+    },
     "v0.5.5": {
      "name": "v0.5.5",
      "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/v0.5.5",
@@ -1520,7 +1514,7 @@
     }
    },
    "archived": false,
-   "pushed": "2026-12-31T13:39:52Z",
+   "pushed": "2027-01-01T14:13:18Z",
    "open_issues": 0,
    "url": "https://github.com/happyfrog2026/alpha-recovery-tools",
    "issues": {},
@@ -1530,8 +1524,27 @@
    "notices": []
   }
  },
+ "sony": {
+  "checked": "2027-01-01T19:49:27Z",
+  "data": [
+   "1.01",
+   "1.10",
+   "1.11",
+   "2.00",
+   "2.01",
+   "3.00",
+   "3.01",
+   "3.02",
+   "4.00",
+   "5.00",
+   "5.01",
+   "6.00",
+   "6.01",
+   "6.02"
+  ]
+ },
  "Hearts-Ace/lutgo-mobile": {
-  "checked": "2027-01-01T11:00:05Z",
+  "checked": "2027-01-01T19:49:27Z",
   "data": {
    "releases": {
     "v0.1.6": {
@@ -1630,27 +1643,8 @@
    "notices": []
   }
  },
- "sony": {
-  "checked": "2027-01-01T11:00:05Z",
-  "data": [
-   "1.01",
-   "1.10",
-   "1.11",
-   "2.00",
-   "2.01",
-   "3.00",
-   "3.01",
-   "3.02",
-   "4.00",
-   "5.00",
-   "5.01",
-   "6.00",
-   "6.01",
-   "6.02"
-  ]
- },
  "github-search": {
-  "checked": "2027-01-01T11:00:05Z",
+  "checked": "2027-01-01T19:49:27Z",
   "data": [
    "06JS/Sony-A6700-screen-color-calibration",
    "16480000/sony-a7iv-qemu",
