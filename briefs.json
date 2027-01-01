@@ -1,5 +1,83 @@
 [
  {
+  "date": "2027-01-01",
+  "headline": "The failed beta1 install is explained, and one owner reports beta1 working",
+  "items": [
+   {
+    "what": "The owner whose beta1 install failed says they forgot to run \"Skip Signature and Version Check\". Erlla had suggested that cause. Another owner had the same failure with alpha2 until they ran it.",
+    "means": "From Sony 6.02, changing the version number alone isn't enough. The owner plans to try again and hasn't reported a result yet.",
+    "affects": "installing from Sony 6.02",
+    "certainty": "Several owners",
+    "sources": [
+     [
+      "first owner",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/141"
+     ],
+     [
+      "second owner",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/141#issuecomment-8271966203"
+     ],
+     [
+      "Erlla's question",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/141#issuecomment-8271433090"
+     ]
+    ]
+   },
+   {
+    "what": "One owner updated from alpha2 to v0.1.7-beta1 and says it worked.",
+    "means": "It is the first success found from an owner outside the project. The camera's region and what was tested aren't stated, so it says little about other cameras.",
+    "affects": "anyone considering beta1",
+    "certainty": "One report",
+    "sources": [
+     [
+      "report",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/141#issuecomment-8271966203"
+     ]
+    ]
+   },
+   {
+    "what": "Raw clips shot at a manual 2500 K are labelled 3200 K. Erlla confirms the bug and says the image data itself is right.",
+    "means": "Editing software may open these clips with the wrong white balance. Noting the setting while filming makes it easy to correct. No fix is released yet.",
+    "affects": "raw video on Erlla's firmware",
+    "certainty": "Developer statement",
+    "sources": [
+     [
+      "Erlla's reply",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/143#issuecomment-8272215687"
+     ]
+    ]
+   },
+   {
+    "what": "Erlla's project now includes a Mac unlock tool in English and Chinese. Its author reports a full run on a US camera, from Sony 6.02 to v0.1.6.",
+    "means": "It needs an Apple Silicon Mac and has to be built from source. The only full run found is the author's own.",
+    "affects": "unlocking from a Mac",
+    "certainty": "Developer statement",
+    "sources": [
+     [
+      "report",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/142"
+     ],
+     [
+      "Mac tool",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/pull/140"
+     ]
+    ]
+   },
+   {
+    "what": "ArcaneLantern's Patch Kit 0.3.1 is its first release with installers. Its notes say camera steps work on Windows only, and the Mac app stops before reaching the camera.",
+    "means": "On the α7 IV, the notes say to set Open Gate to Off before switching off if 5.7K or 6.9K was chosen. A saved setting could otherwise restart the camera in S&Q at 240 fps.",
+    "affects": "ArcaneLantern users",
+    "certainty": "Developer statement",
+    "sources": [
+     [
+      "0.3.1",
+      "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/releases/tag/desktop-v0.3.1"
+     ]
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "headline": "One beta1 install failed on an EU-region camera, which recovered",
   "items": [

@@ -2,10 +2,10 @@
  "links": {
   "Erlla": {
    "Erlla/sony-a7m4-custom-firmware": {
-    "commits": 37,
+    "commits": 34,
     "prs": 0,
-    "first": "2026-12-16",
-    "last": "2026-12-31"
+    "first": "2026-12-19",
+    "last": "2027-01-01"
    },
    "Hearts-Ace/lutgo-mobile": {
     "commits": 5,
@@ -104,7 +104,7 @@
    "forks": [
     {
      "repo": "Maximapple/arcane-lantern-patch-kit",
-     "pushed": "2026-12-29"
+     "pushed": "2026-12-31"
     },
     {
      "repo": "Stormbreaker-248/fx3-patch-kit",
@@ -120,7 +120,7 @@
    "forks": [
     {
      "repo": "Maximapple/a7iv-open-gate-test",
-     "pushed": "2026-12-25"
+     "pushed": "2026-12-31"
     },
     {
      "repo": "DCMiner-80/a7iv-open-gate-test",
@@ -144,7 +144,12 @@
    "forks": []
   },
   "Sumu559/sony-a7m4-tool-mac": {
-   "forks": []
+   "forks": [
+    {
+     "repo": "DBrotkatze/sony-a7m4-tool-mac",
+     "pushed": "2027-01-01"
+    }
+   ]
   },
   "happyfrog2026/alpha-recovery-tools": {
    "forks": [
