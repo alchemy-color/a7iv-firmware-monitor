@@ -1,21 +1,6 @@
 {
- "chengong-art/a7m4-lut-log-shooting": {
-  "checked": "2027-01-01T01:54:23Z",
-  "data": {
-   "releases": {},
-   "archived": false,
-   "pushed": "2026-12-30T02:09:11Z",
-   "open_issues": 1,
-   "url": "https://github.com/chengong-art/a7m4-lut-log-shooting",
-   "issues": {},
-   "brick_seen": [],
-   "alerts": [],
-   "europe": [],
-   "notices": []
-  }
- },
  "xcsilent/a7iv-video-extensions": {
-  "checked": "2027-01-01T01:54:23Z",
+  "checked": "2027-01-01T10:34:11Z",
   "data": {
    "releases": {
     "v0.21-release": {
@@ -90,8 +75,23 @@
    "notices": []
   }
  },
+ "chengong-art/a7m4-lut-log-shooting": {
+  "checked": "2027-01-01T10:34:11Z",
+  "data": {
+   "releases": {},
+   "archived": false,
+   "pushed": "2026-12-30T02:09:11Z",
+   "open_issues": 1,
+   "url": "https://github.com/chengong-art/a7m4-lut-log-shooting",
+   "issues": {},
+   "brick_seen": [],
+   "alerts": [],
+   "europe": [],
+   "notices": []
+  }
+ },
  "leogenot/sony-a7m4-custom-firmware-open-gate": {
-  "checked": "2027-01-01T01:54:23Z",
+  "checked": "2027-01-01T10:34:11Z",
   "data": {
    "releases": {
     "beta-0.2": {
@@ -188,7 +188,7 @@
   }
  },
  "Max-Sum/a7iv-experiments": {
-  "checked": "2027-01-01T01:54:23Z",
+  "checked": "2027-01-01T10:34:11Z",
   "data": {
    "releases": {},
    "archived": false,
@@ -202,8 +202,731 @@
    "notices": []
   }
  },
+ "ArcaneLantern/a7iv-open-gate-test": {
+  "checked": "2027-01-01T10:34:11Z",
+  "data": {
+   "releases": {},
+   "archived": false,
+   "pushed": "2026-12-31T02:18:14Z",
+   "open_issues": 30,
+   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test",
+   "issues": {
+    "41": {
+     "title": "A7 IV: Big 6 HOME key assignment survives cold boot (key keeps working without re-applying)",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/41",
+     "state": "open",
+     "updated": "2026-12-21T04:56:59Z",
+     "bug": false
+    },
+    "40": {
+     "title": "Display wrong time left to record",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/40",
+     "state": "open",
+     "updated": "2026-12-20T14:23:52Z",
+     "bug": true
+    },
+    "39": {
+     "title": "OpenGate A7 R IV",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/39",
+     "state": "open",
+     "updated": "2026-12-18T13:33:25Z",
+     "bug": false
+    },
+    "38": {
+     "title": "A7IV 5.7k or 4k opengate 30p?",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/38",
+     "state": "open",
+     "updated": "2026-12-23T23:37:31Z",
+     "bug": false
+    },
+    "32": {
+     "title": "Big 6 Home Screen Stuck on A7iv",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/32",
+     "state": "open",
+     "updated": "2026-12-20T12:35:17Z",
+     "bug": true
+    },
+    "31": {
+     "title": "HDMI Output Aspect Ratio Issue with Open Gate Mode (4224 × 2816) on Sony A7S III",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/31",
+     "state": "open",
+     "updated": "2026-12-20T12:35:24Z",
+     "bug": false
+    },
+    "30": {
+     "title": "Research: Full-frame 4K30 HEVC 70–100 Mbps on A7 IV",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/30",
+     "state": "open",
+     "updated": "2026-12-20T13:05:19Z",
+     "bug": false
+    },
+    "25": {
+     "title": "Android app: vertical size/codec lists and remember the last choices",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/25",
+     "state": "open",
+     "updated": "2026-12-05T21:33:27Z",
+     "bug": false
+    },
+    "19": {
+     "title": "A7 IV, firmware 6.02 (Swiss/EU unit, set to NTSC for the test), macOS, kit 2.0",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/19",
+     "state": "open",
+     "updated": "2026-12-01T18:26:52Z",
+     "bug": false
+    },
+    "18": {
+     "title": "hot pixels while using open gate on a7iv",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/18",
+     "state": "open",
+     "updated": "2026-12-03T06:10:22Z",
+     "bug": true
+    },
+    "15": {
+     "title": "Hola, estoy interesado en el proyecto Open Gate que hiceiron para la Sony A7 IV. ¿Podrían crear una version para sony fx9?",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/15",
+     "state": "open",
+     "updated": "2026-11-30T00:47:54Z",
+     "bug": false
+    },
+    "14": {
+     "title": "Port the code to microcontrollers",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/14",
+     "state": "open",
+     "updated": "2026-11-29T12:56:36Z",
+     "bug": false
+    },
+    "13": {
+     "title": "Sony A75",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/13",
+     "state": "open",
+     "updated": "2026-12-05T17:40:14Z",
+     "bug": false
+    },
+    "11": {
+     "title": "FX3A support (open-gate 3:2)",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/11",
+     "state": "open",
+     "updated": "2026-11-27T19:21:08Z",
+     "bug": false
+    },
+    "10": {
+     "title": "Make Android app via Github actions",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/10",
+     "state": "open",
+     "updated": "2026-11-29T00:35:17Z",
+     "bug": false
+    },
+    "9": {
+     "title": "Opengate Sony A74",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/9",
+     "state": "open",
+     "updated": "2026-11-27T07:42:15Z",
+     "bug": false
+    },
+    "7": {
+     "title": "Original A7S (ILCE-7S): encoder limits and software modification research",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/7",
+     "state": "open",
+     "updated": "2026-11-26T07:22:30Z",
+     "bug": false
+    },
+    "6": {
+     "title": "Open gate built into Erlla's custom firmware (v0.1.3) and kept across power cycles",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/6",
+     "state": "open",
+     "updated": "2026-11-25T12:06:28Z",
+     "bug": false
+    },
+    "5": {
+     "title": "Custom grid",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/5",
+     "state": "open",
+     "updated": "2026-11-22T18:11:49Z",
+     "bug": false
+    },
+    "4": {
+     "title": "Cine El and Preview LUT",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/4",
+     "state": "open",
+     "updated": "2026-12-05T18:09:39Z",
+     "bug": false
+    },
+    "2": {
+     "title": "macOS native app (Older topic: Using an Android emulator on macOS)",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/2",
+     "state": "open",
+     "updated": "2026-11-23T17:59:25Z",
+     "bug": false
+    }
+   },
+   "brick_seen": [],
+   "alerts": [],
+   "europe": [],
+   "notices": []
+  }
+ },
+ "zyh00127/a7m4-og2": {
+  "checked": "2027-01-01T10:34:11Z",
+  "data": {
+   "releases": {
+    "v1.0.0-og2": {
+     "name": "Sony A7 IV Open Gate (og2) — 4K 3:2 / 5.7K 3:2",
+     "url": "https://github.com/zyh00127/a7m4-og2/releases/tag/v1.0.0-og2",
+     "prerelease": false,
+     "published": "2026-12-05T15:26:50Z",
+     "body_sha": "366bda8317dd3b686d99330af18ec96adb0a6d0e9ae940dd3f785efe93e2f827",
+     "assets": {
+      "BODYDATA.DAT": [
+       757480856,
+       "sha256:5ae4dc9e09d2f6eaee6ac84f3990dde2f7bdcd137a07d32341957d389b521a86",
+       "2026-12-05T15:26:41Z"
+      ],
+      "SHA256SUMS.txt": [
+       257,
+       "sha256:bdc08fb06c712900bd957ab84b584be256e63f12fea3a3a05808e4f9afff5629",
+       "2026-12-05T15:25:01Z"
+      ]
+     }
+    }
+   },
+   "archived": false,
+   "pushed": "2026-12-05T15:32:15Z",
+   "open_issues": 0,
+   "url": "https://github.com/zyh00127/a7m4-og2",
+   "issues": {},
+   "brick_seen": [],
+   "alerts": [],
+   "europe": [],
+   "notices": []
+  }
+ },
+ "Sumu559/sony-a7m4-tool-mac": {
+  "checked": "2027-01-01T10:34:11Z",
+  "data": {
+   "releases": {
+    "v1.04-mac-dark": {
+     "name": "M4 相机工具 1.04 macOS 深色主题自包含版",
+     "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/releases/tag/v1.04-mac-dark",
+     "prerelease": false,
+     "published": "2026-12-28T18:27:20Z",
+     "body_sha": "474ed7225c8ec5ae5d2ee12d97a78d43a747a158aae08bd3d8286a94a23155e1",
+     "assets": {
+      "M4-Camera-Tool-Mac-1.04-dark.zip": [
+       19863062,
+       null,
+       "2026-12-30T07:00:08Z"
+      ]
+     }
+    },
+    "v1.03-mac": {
+     "name": "M4 相机工具 macOS 版 v1.03",
+     "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/releases/tag/v1.03-mac",
+     "prerelease": false,
+     "published": "2026-12-13T14:44:12Z",
+     "body_sha": "a03cec4ea2bd11673b0616bdb0afed5aaf9f42323a587eff0a1f2196e6168b2d",
+     "assets": {
+      "M4-Camera-Tool-Mac-1.03.zip": [
+       5087640,
+       "sha256:00af308661af0e6ff5e967f1fec051ede78673f9e88725341c59c456e0d9dad6",
+       "2026-12-14T10:02:35Z"
+      ]
+     }
+    }
+   },
+   "archived": false,
+   "pushed": "2026-12-30T08:02:15Z",
+   "open_issues": 3,
+   "url": "https://github.com/Sumu559/sony-a7m4-tool-mac",
+   "issues": {
+    "2": {
+     "title": "[Mac 1.04-dark] p1 写入前中止：缺少 squashfs 工具和 cffi / p1 patch aborts: squashfs tools and cffi missing from the bundle",
+     "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/issues/2",
+     "state": "open",
+     "updated": "2026-12-30T19:49:08Z",
+     "bug": false
+    },
+    "1": {
+     "title": "[Mac 1.03] 点击「继续」时误入 Windows 驱动检查，因 subprocess.CREATE_NO_WINDOW 报错中止",
+     "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/issues/1",
+     "state": "open",
+     "updated": "2026-12-23T14:13:26Z",
+     "bug": true
+    }
+   },
+   "brick_seen": [],
+   "alerts": [],
+   "europe": [],
+   "notices": []
+  }
+ },
+ "ArcaneLantern/arcane-lantern-patch-kit": {
+  "checked": "2027-01-01T10:34:11Z",
+  "data": {
+   "releases": {
+    "desktop-v0.3.1": {
+     "name": "Arcane Lantern Patch Kit 0.3.1",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/releases/tag/desktop-v0.3.1",
+     "prerelease": false,
+     "published": "2027-01-01T08:01:02Z",
+     "body_sha": "f61010c72e34c523d046b9fff9813e6c0ec1bb28ab9d4225932f0d5735bdfece",
+     "assets": {
+      "Arcane.Lantern.Patch.Kit-0.3.1-1.x86_64.rpm": [
+       7729568,
+       "sha256:95d0abd4a52e48ed2921b716a1b3fc55120168e60946ce955001dc2b9dc78a93",
+       "2027-01-01T01:20:18Z"
+      ],
+      "Arcane.Lantern.Patch.Kit_0.3.1_amd64.deb": [
+       7709406,
+       "sha256:0b6d8959f3309a8a9b72d4a8287a79dc29274cf3b9925a33cd72731736e26e5f",
+       "2027-01-01T01:20:17Z"
+      ],
+      "Arcane.Lantern.Patch.Kit_0.3.1_universal.dmg": [
+       10553213,
+       "sha256:fb2456a9457a0daa3b1aefd60aa082b50a7cb57650b2c8fa4a2a4bcf06c5af06",
+       "2027-01-01T01:22:12Z"
+      ],
+      "Arcane.Lantern.Patch.Kit_0.3.1_x64-setup.exe": [
+       2566370,
+       "sha256:e99097eb2a711887a4c99f9d58496cf1af436d55851d237a3335d32f904af7a1",
+       "2027-01-01T01:18:13Z"
+      ],
+      "Arcane.Lantern.Patch.Kit_0.3.1_x64_en-US.msi": [
+       7287834,
+       "sha256:72f887a2e4ce7114e22fe079fdd2cc55b5397898dc3a08543c34cc886aa456f5",
+       "2027-01-01T01:18:11Z"
+      ],
+      "Arcane.Lantern.Setup-0.3.1-1.x86_64.rpm": [
+       7665232,
+       "sha256:942dde1397175f99854afe376e758825d75cde2659ebfbe5e5be7dab4f1695a1",
+       "2027-01-01T01:23:30Z"
+      ],
+      "Arcane.Lantern.Setup_0.3.1_amd64.deb": [
+       7644704,
+       "sha256:c9569bcd505118ec94efdf7b78ac1e0c4635ba180dda2b7907747f4bbce6a3f1",
+       "2027-01-01T01:23:28Z"
+      ],
+      "Arcane.Lantern.Setup_0.3.1_universal.dmg": [
+       10429233,
+       "sha256:3fe492a807355f9e972747f7e6c8797bd58159307dc9de4c7135dee22fce3c08",
+       "2027-01-01T01:25:15Z"
+      ],
+      "Arcane.Lantern.Setup_0.3.1_x64-setup.exe": [
+       2501450,
+       "sha256:86e10766c28f888d633a51d3ebee67f6c2f5a9163e67ae981d089a82bbd5adcf",
+       "2027-01-01T01:19:53Z"
+      ],
+      "Arcane.Lantern.Setup_0.3.1_x64_en-US.msi": [
+       7222239,
+       "sha256:65e5155e0a47973cacc9496a30c11aa0bb3263483b43915643adfefec24e2a9c",
+       "2027-01-01T01:19:50Z"
+      ],
+      "SHA256SUMS-Linux.txt": [
+       426,
+       "sha256:432e5244d48ba450294ce7c639ed82e9cd365563834156e1fb99bbea3fbab54a",
+       "2027-01-01T01:56:30Z"
+      ],
+      "SHA256SUMS-macOS.txt": [
+       218,
+       "sha256:59cad31109248eab291b769f4bb49b68a5b296d5e5db98af922545c05f9428a6",
+       "2027-01-01T01:25:29Z"
+      ],
+      "SHA256SUMS-Windows.txt": [
+       436,
+       "sha256:5ab0781e72298c4e93d50d8e9a6a6c5a83545428b8fba3efc25e99a95e3c463e",
+       "2027-01-01T01:19:58Z"
+      ]
+     }
+    }
+   },
+   "archived": false,
+   "pushed": "2027-01-01T07:06:06Z",
+   "open_issues": 22,
+   "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit",
+   "issues": {
+    "60": {
+     "title": "[Test] ILCE-6700 2.00: The start-up loader's RAM-only try, works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/60",
+     "state": "open",
+     "updated": "2027-01-01T10:20:06Z",
+     "bug": false
+    },
+    "59": {
+     "title": "[Test] ILCE-7SM3 5.01: The start-up loader's RAM-only try, partly works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/59",
+     "state": "open",
+     "updated": "2026-12-31T22:33:19Z",
+     "bug": false
+    },
+    "58": {
+     "title": "[Bug Report] FX30 Firmware 6.01 — Eye AF loses subject focus in both 4K and 5.7K Open Gate",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/58",
+     "state": "open",
+     "updated": "2027-01-01T09:18:42Z",
+     "bug": false
+    },
+    "57": {
+     "title": "[Problem] ILCE-7CR 2.01: The Open Gate works well, but for some reason the automatic subject…",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/57",
+     "state": "open",
+     "updated": "2026-12-31T22:21:16Z",
+     "bug": false
+    },
+    "56": {
+     "title": "[Test] ZV-E1 2.02 PAL on macOS, RAM-only loader and Open Gate 4K 3:2 at 25p",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/56",
+     "state": "open",
+     "updated": "2026-12-30T06:29:33Z",
+     "bug": false
+    },
+    "54": {
+     "title": "[Test] Open Gate menu SD loader ILCE-7M4 result and unaivalibility after prolonged camera turn-off",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/54",
+     "state": "closed",
+     "updated": "2026-12-30T06:29:26Z",
+     "bug": true
+    },
+    "53": {
+     "title": "[Idea] Unified in-camera Mod Hub menu across all 16 BIONZ XR bodies (one tab, live toggles, presets, 1-click Reset All)",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/53",
+     "state": "open",
+     "updated": "2026-12-28T09:15:49Z",
+     "bug": false
+    },
+    "46": {
+     "title": "[Test] ILCE-7CM2 2.01: The start-up loader's RAM-only try, works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/46",
+     "state": "open",
+     "updated": "2026-12-28T09:17:53Z",
+     "bug": false
+    },
+    "43": {
+     "title": "[Test] ILCE-6700 2.00: The start-up loader's RAM-only try, works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/43",
+     "state": "open",
+     "updated": "2026-12-26T23:26:08Z",
+     "bug": false
+    },
+    "41": {
+     "title": "[Test] ILCE-6700 2.00: The start-up loader's RAM-only try, partly works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/41",
+     "state": "open",
+     "updated": "2026-12-28T09:17:50Z",
+     "bug": false
+    },
+    "40": {
+     "title": "[Test] ILME-FX30 6.01: The start-up loader's RAM-only try, works (macOS 0.3.2 + IOKit takeover)",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/40",
+     "state": "open",
+     "updated": "2026-12-28T09:17:46Z",
+     "bug": false
+    },
+    "32": {
+     "title": "When will the 0.3.1 or 0.3.2 installers be published?",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/32",
+     "state": "open",
+     "updated": "2026-12-30T15:17:37Z",
+     "bug": false
+    },
+    "28": {
+     "title": "[Test] ILCE-7CM2 2.01: The start-up loader's RAM-only try, works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/28",
+     "state": "open",
+     "updated": "2026-12-26T23:25:57Z",
+     "bug": false
+    },
+    "26": {
+     "title": "[Test] ILCE-7CM2 2.01: The start-up loader's RAM-only try, partly works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/26",
+     "state": "open",
+     "updated": "2026-12-22T22:13:32Z",
+     "bug": false
+    },
+    "25": {
+     "title": "loader/core: scan /etc/alboot/ctr with getdents64 to enforce Rule C (and note missing fsync on counter writes)",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/25",
+     "state": "open",
+     "updated": "2026-12-25T06:21:22Z",
+     "bug": false
+    },
+    "24": {
+     "title": "loader/core: Rule C gap when try.2 exists without try.1 on cold boot",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/24",
+     "state": "open",
+     "updated": "2026-12-26T09:19:33Z",
+     "bug": false
+    },
+    "23": {
+     "title": "loader/core: Rule C violation when creating try.1/try.2 fails (ENOSPC/EROFS)",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/23",
+     "state": "open",
+     "updated": "2026-12-25T06:21:21Z",
+     "bug": true
+    },
+    "18": {
+     "title": "[Problem] ILME-FX6 6.02: I started hardware testing on my Sony FX6 with firmware 6.02.",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/18",
+     "state": "open",
+     "updated": "2026-12-26T23:25:58Z",
+     "bug": false
+    },
+    "16": {
+     "title": "Sony A7R V 4.00 — Open Gate PAL, ARRI/RED Log, Big 6 — Loader 1.9 RAM-only",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/16",
+     "state": "open",
+     "updated": "2027-01-01T08:16:06Z",
+     "bug": false
+    },
+    "15": {
+     "title": "Proposal: macOS USB IOKit takeover, loader core edge-case fixes, and Linux-native loader/emu",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/15",
+     "state": "open",
+     "updated": "2026-12-28T20:42:13Z",
+     "bug": false
+    },
+    "13": {
+     "title": "[Problem] ILCE-7M4 6.02: The try: applied 9 of 10 module(s) (1 for another state of the…",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/13",
+     "state": "closed",
+     "updated": "2026-12-21T02:49:14Z",
+     "bug": true
+    },
+    "4": {
+     "title": "[Problem] ILCE-6700 2.00: The try: applied 1 of 2 module(s) (1 for another state of the…",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/4",
+     "state": "open",
+     "updated": "2026-12-26T23:26:05Z",
+     "bug": false
+    }
+   },
+   "brick_seen": [],
+   "alerts": [],
+   "europe": [],
+   "notices": []
+  }
+ },
+ "happyfrog2026/alpha-recovery-tools": {
+  "checked": "2027-01-01T10:34:11Z",
+  "data": {
+   "releases": {
+    "v0.5.5": {
+     "name": "v0.5.5",
+     "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/v0.5.5",
+     "prerelease": false,
+     "published": "2026-12-31T13:40:43Z",
+     "body_sha": "d19e2fba6075820ece70f4492be7e078bc3719a0c2fa056a9927d5e9299f21cc",
+     "assets": {
+      "CamRecovery15-macOS-arm64-v0.5.5.dmg": [
+       92281856,
+       "sha256:ea36f3847d64408c510fb34d9d7514d5f3f46412eaee84bcfba2344a7c98b742",
+       "2026-12-31T13:43:54Z"
+      ],
+      "CamRecovery15-macOS-arm64-v0.5.5.dmg.sha256": [
+       103,
+       "sha256:286f47fe8bef26d1427177bac60c25077d960f7c5de9ab4e0dfd57e4412f045d",
+       "2026-12-31T13:43:57Z"
+      ],
+      "CamRecovery15-Windows-0.5.5-x64.exe": [
+       172171260,
+       "sha256:f64f60f1febf3143df174e14fe7b572ead48978a67b99a327a18ab94acf85b49",
+       "2026-12-31T13:48:17Z"
+      ],
+      "CamRecovery15-Windows-0.5.5-x64.exe.sha256": [
+       102,
+       "sha256:fc94836bb3890a2c4dea35f5669395191259c3d20d96aaf9df35ab6bce1e322c",
+       "2026-12-31T13:48:19Z"
+      ]
+     }
+    },
+    "v0.5.2": {
+     "name": "v0.5.2 史诗级四代机更新，增加传输速度",
+     "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/v0.5.2",
+     "prerelease": false,
+     "published": "2026-12-27T09:20:21Z",
+     "body_sha": "119dfdc3b9e85d14594eaa9f52c2a831caf50579ef5d9397838bd879753e85e1",
+     "assets": {
+      "CamRecovery15-macOS-arm64-v0.5.2.dmg": [
+       82844672,
+       "sha256:480cce2db6e89041b46d9ce6b3e394c4a7d9a5e18c0cd354553ef130a6667776",
+       "2026-12-27T09:10:29Z"
+      ],
+      "CamRecovery15-Windows-0.5.2-x64.exe": [
+       162742656,
+       "sha256:5c4e27e27bbb2a82473afc68ef7f49ec5622dc4dc53bd6a29145a6a394113030",
+       "2026-12-27T09:05:19Z"
+      ]
+     }
+    },
+    "v0.3.0": {
+     "name": "v0.3.0 通用三代机支持和部分4代机",
+     "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/v0.3.0",
+     "prerelease": false,
+     "published": "2026-12-26T01:21:22Z",
+     "body_sha": "f2f8b22100d7b6af2b9ca6d98f86fde684947141b88875ec99c5e968f4347a3c",
+     "assets": {
+      "CamRecovery15-macOS-arm64-v0.3.0.dmg": [
+       82078720,
+       "sha256:7ce792e123fe28e0c6bef2a8c26a347e90a0d57cc370ef039887f88cbf89ec7e",
+       "2026-12-25T14:39:25Z"
+      ],
+      "CamRecovery15-Windows-0.3.0-x64.exe": [
+       162740247,
+       "sha256:ae3d32644e2fc869741ea39c24c014fbdc47c76457d993a5d83670a212720dc2",
+       "2026-12-25T14:37:52Z"
+      ]
+     }
+    },
+    "v0.2.2": {
+     "name": "更新支持第一台三代机（a7m3)",
+     "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/v0.2.2",
+     "prerelease": false,
+     "published": "2026-12-23T04:42:28Z",
+     "body_sha": "6ba0be783136909c5da3307f7ef201984038a2e4a3cce246e51e487468d4b3ae",
+     "assets": {
+      "CamRecovery15-macOS-arm64-v0.2.2.dmg": [
+       82039296,
+       "sha256:54d6181499eca733927d208d595489c4b069371a264147ead869e9454b4559f7",
+       "2026-12-23T04:46:31Z"
+      ],
+      "CamRecovery15-Windows-0.2.2-x64.exe": [
+       162704158,
+       "sha256:da567749565ac1b635e598c6546e043ccf9c5a34ca84cbc67d688f025d2d5097",
+       "2026-12-23T04:45:09Z"
+      ]
+     }
+    },
+    "latest": {
+     "name": "v0.1.59",
+     "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/latest",
+     "prerelease": false,
+     "published": "2026-11-27T04:32:59Z",
+     "body_sha": "153b22eca2d3ca125444f2e4c0c3f8b19a698de01a085b08d1ba4c0b7264da1f",
+     "assets": {
+      "Camera-Recovery-macOS-arm64-v0.1.59.dmg": [
+       40197632,
+       "sha256:2c3c0534434354e580a1c882e4b3e60ae4935af5e25878028494258ce301c1f0",
+       "2026-11-29T13:26:59Z"
+      ],
+      "Camera-Recovery-Windows-0.1.59-x64.exe": [
+       121479461,
+       "sha256:93744e426c1104bae00f580411e53b38e3dc8d448ace5d01134f20a17c200c62",
+       "2026-11-29T13:27:28Z"
+      ]
+     }
+    }
+   },
+   "archived": false,
+   "pushed": "2026-12-31T13:39:52Z",
+   "open_issues": 0,
+   "url": "https://github.com/happyfrog2026/alpha-recovery-tools",
+   "issues": {},
+   "brick_seen": [],
+   "alerts": [],
+   "europe": [],
+   "notices": []
+  }
+ },
+ "Hearts-Ace/lutgo-mobile": {
+  "checked": "2027-01-01T10:34:11Z",
+  "data": {
+   "releases": {
+    "v0.1.6": {
+     "name": "Lutgo Android v0.1.6 公开内测",
+     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.6",
+     "prerelease": false,
+     "published": "2026-12-30T12:56:26Z",
+     "body_sha": "f7f2765fcc13ec6d014b70ca33ab2f17deaea9525bef386b9cbda6a49638dff9",
+     "assets": {
+      "LutgoMobile-v0.1.6-release.apk": [
+       94470297,
+       "sha256:b5ba8a6a0852c408b6f56b28a08ab9cdb9b98d5aa95be7059957dd1e5ad02724",
+       "2026-12-30T12:56:24Z"
+      ]
+     }
+    },
+    "v0.1.5": {
+     "name": "Lutgo Android v0.1.5 公开内测",
+     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.5",
+     "prerelease": false,
+     "published": "2026-12-29T15:53:52Z",
+     "body_sha": "b397c4c60f170a6a17216387b86e3b37c8b4eabb076ff180e2554d51c3f6fb4f",
+     "assets": {
+      "LutgoMobile-v0.1.5-release.apk": [
+       94388377,
+       "sha256:00f53dd94ecb18e353aa853cc0cea79baef4752dcc7beedc7d5a31e54429f288",
+       "2026-12-29T15:53:51Z"
+      ]
+     }
+    },
+    "v0.1.4": {
+     "name": "Lutgo Android v0.1.4 公开内测",
+     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.4",
+     "prerelease": false,
+     "published": "2026-12-27T12:04:33Z",
+     "body_sha": "6187f74baf4ef50b81a3dc2f1a524c4b382cdc79765e2a041591bc9ee1f3f9f4",
+     "assets": {
+      "LutgoMobile-v0.1.4-release.apk": [
+       94421145,
+       "sha256:015a3bc26f9d2ef25cc27c46250ab1779b68d33c8b89c06293e0e17b15450876",
+       "2026-12-27T12:04:32Z"
+      ]
+     }
+    },
+    "v0.1.3": {
+     "name": "Lutgo Android v0.1.3 公开内测",
+     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.3",
+     "prerelease": false,
+     "published": "2026-12-26T05:15:40Z",
+     "body_sha": "c60ccee6194fe4673a91a1243e60523fdb9e3472de5da54dd107e6d795c65d0a",
+     "assets": {
+      "LutgoMobile-v0.1.3-release.apk": [
+       95048925,
+       "sha256:047b34af51feed9a6555798a9267b4877eaf02a335637d898ae4f0994a543432",
+       "2026-12-26T05:15:39Z"
+      ]
+     }
+    },
+    "v0.1.2": {
+     "name": "Lutgo Android v0.1.2 公开内测",
+     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.2",
+     "prerelease": false,
+     "published": "2026-12-25T12:41:40Z",
+     "body_sha": "b0f3dfef9daa4f9f15a0f0c3c51841b490431fa7d5a056d1b86a87c600570296",
+     "assets": {
+      "LutgoMobile-v0.1.2-release.apk": [
+       96471921,
+       "sha256:a2a4f207760cf4b55507f93eb02c392cf6c7207efd5beb0263fe3a91f329183e",
+       "2026-12-25T12:41:39Z"
+      ]
+     }
+    },
+    "v0.1.1": {
+     "name": "Lutgo Android v0.1.1 公开内测",
+     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.1",
+     "prerelease": false,
+     "published": "2026-12-25T07:06:39Z",
+     "body_sha": "580c05c3f9f03c8796a5cb150939487092406a4d641dbfc4fffc3a298fed8d45",
+     "assets": {
+      "LutgoMobile-v0.1.1-release.apk": [
+       96406385,
+       "sha256:2d9c18a2588e8da2fa0f795e35ca60a40e8c4761213275dd980ae72e3e106f3a",
+       "2026-12-25T07:06:38Z"
+      ]
+     }
+    }
+   },
+   "archived": false,
+   "pushed": "2026-12-30T12:56:25Z",
+   "open_issues": 0,
+   "url": "https://github.com/Hearts-Ace/lutgo-mobile",
+   "issues": {},
+   "brick_seen": [],
+   "alerts": [],
+   "europe": [],
+   "notices": []
+  }
+ },
  "Erlla/sony-a7m4-custom-firmware": {
-  "checked": "2027-01-01T01:54:23Z",
+  "checked": "2027-01-01T10:34:11Z",
   "data": {
    "releases": {
     "A7M4-ToolKit-v0.1.7-beta1": {
@@ -502,50 +1225,50 @@
     }
    },
    "archived": false,
-   "pushed": "2026-12-31T02:39:24Z",
-   "open_issues": 48,
+   "pushed": "2027-01-01T03:19:08Z",
+   "open_issues": 43,
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware",
    "issues": {
+    "144": {
+     "title": "[Bug] 照片模式 5:4 拍摄 + 机内回看裁切 3:2 输出 5840×128 异常残条",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/144",
+     "state": "open",
+     "updated": "2027-01-01T09:14:40Z",
+     "bug": true
+    },
     "143": {
      "title": "[Bug] SRAW v3 records 3200 K with manual WB set to 2500 K / 手动白平衡 2500 K 被写成 3200 K",
      "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/143",
      "state": "open",
-     "updated": "2027-01-01T01:03:28Z",
+     "updated": "2027-01-01T03:35:48Z",
      "bug": true
     },
     "142": {
      "title": "[Report] US Sony A7 IV (ILCE-7M4) confirmed working on v0.1.6 using Apple Silicon Mac tool (#140)",
      "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/142",
      "state": "open",
-     "updated": "2026-12-31T20:57:00Z",
+     "updated": "2027-01-01T03:09:24Z",
      "bug": false
     },
     "141": {
      "title": "[Bug] ILCE-7M4 (A7 IV) fails to update from 6.00 to Erlla 6.01 (v0.1.7-beta1) — stuck in 5-blink error loop",
      "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/141",
-     "state": "open",
-     "updated": "2026-12-31T19:42:42Z",
+     "state": "closed",
+     "updated": "2027-01-01T04:55:24Z",
      "bug": true
     },
     "139": {
      "title": "0.1.6正式版固件3.5K不能裁幅",
      "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/139",
      "state": "open",
-     "updated": "2026-12-31T17:37:24Z",
+     "updated": "2027-01-01T03:55:33Z",
      "bug": false
     },
     "138": {
      "title": "再增加 2 条曲线 - Panasonic V-Log / V-Gamut FUJIFILM F-Log2",
      "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/138",
      "state": "open",
-     "updated": "2026-12-31T14:58:11Z",
-     "bug": false
-    },
-    "136": {
-     "title": "LogC3 - ArriWG encoding",
-     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/136",
-     "state": "open",
-     "updated": "2026-12-31T05:21:08Z",
+     "updated": "2027-01-01T03:28:36Z",
      "bug": false
     },
     "135": {
@@ -553,13 +1276,6 @@
      "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/135",
      "state": "open",
      "updated": "2026-12-30T21:58:44Z",
-     "bug": false
-    },
-    "134": {
-     "title": "LogC3 曲线 中灰输出有偏移",
-     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/134",
-     "state": "open",
-     "updated": "2026-12-31T06:43:02Z",
      "bug": false
     },
     "131": {
@@ -579,8 +1295,8 @@
     "127": {
      "title": "[bug]017a2 「多重曝光」触发 条件苛刻",
      "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/127",
-     "state": "open",
-     "updated": "2026-12-30T09:59:11Z",
+     "state": "closed",
+     "updated": "2027-01-01T03:56:17Z",
      "bug": true
     },
     "126": {
@@ -589,13 +1305,6 @@
      "state": "open",
      "updated": "2026-12-29T23:57:40Z",
      "bug": true
-    },
-    "122": {
-     "title": "75",
-     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/122",
-     "state": "open",
-     "updated": "2026-12-28T20:05:49Z",
-     "bug": false
     },
     "121": {
      "title": "[bug] 0.1.7 alpha1 在拍照界面直接进行4KFF录制，画质退化",
@@ -914,649 +1623,8 @@
    "notices": []
   }
  },
- "ArcaneLantern/a7iv-open-gate-test": {
-  "checked": "2027-01-01T01:54:23Z",
-  "data": {
-   "releases": {},
-   "archived": false,
-   "pushed": "2026-12-31T02:18:14Z",
-   "open_issues": 30,
-   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test",
-   "issues": {
-    "41": {
-     "title": "A7 IV: Big 6 HOME key assignment survives cold boot (key keeps working without re-applying)",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/41",
-     "state": "open",
-     "updated": "2026-12-21T04:56:59Z",
-     "bug": false
-    },
-    "40": {
-     "title": "Display wrong time left to record",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/40",
-     "state": "open",
-     "updated": "2026-12-20T14:23:52Z",
-     "bug": true
-    },
-    "39": {
-     "title": "OpenGate A7 R IV",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/39",
-     "state": "open",
-     "updated": "2026-12-18T13:33:25Z",
-     "bug": false
-    },
-    "38": {
-     "title": "A7IV 5.7k or 4k opengate 30p?",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/38",
-     "state": "open",
-     "updated": "2026-12-23T23:37:31Z",
-     "bug": false
-    },
-    "32": {
-     "title": "Big 6 Home Screen Stuck on A7iv",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/32",
-     "state": "open",
-     "updated": "2026-12-20T12:35:17Z",
-     "bug": true
-    },
-    "31": {
-     "title": "HDMI Output Aspect Ratio Issue with Open Gate Mode (4224 × 2816) on Sony A7S III",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/31",
-     "state": "open",
-     "updated": "2026-12-20T12:35:24Z",
-     "bug": false
-    },
-    "30": {
-     "title": "Research: Full-frame 4K30 HEVC 70–100 Mbps on A7 IV",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/30",
-     "state": "open",
-     "updated": "2026-12-20T13:05:19Z",
-     "bug": false
-    },
-    "25": {
-     "title": "Android app: vertical size/codec lists and remember the last choices",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/25",
-     "state": "open",
-     "updated": "2026-12-05T21:33:27Z",
-     "bug": false
-    },
-    "19": {
-     "title": "A7 IV, firmware 6.02 (Swiss/EU unit, set to NTSC for the test), macOS, kit 2.0",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/19",
-     "state": "open",
-     "updated": "2026-12-01T18:26:52Z",
-     "bug": false
-    },
-    "18": {
-     "title": "hot pixels while using open gate on a7iv",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/18",
-     "state": "open",
-     "updated": "2026-12-03T06:10:22Z",
-     "bug": true
-    },
-    "15": {
-     "title": "Hola, estoy interesado en el proyecto Open Gate que hiceiron para la Sony A7 IV. ¿Podrían crear una version para sony fx9?",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/15",
-     "state": "open",
-     "updated": "2026-11-30T00:47:54Z",
-     "bug": false
-    },
-    "14": {
-     "title": "Port the code to microcontrollers",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/14",
-     "state": "open",
-     "updated": "2026-11-29T12:56:36Z",
-     "bug": false
-    },
-    "13": {
-     "title": "Sony A75",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/13",
-     "state": "open",
-     "updated": "2026-12-05T17:40:14Z",
-     "bug": false
-    },
-    "11": {
-     "title": "FX3A support (open-gate 3:2)",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/11",
-     "state": "open",
-     "updated": "2026-11-27T19:21:08Z",
-     "bug": false
-    },
-    "10": {
-     "title": "Make Android app via Github actions",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/10",
-     "state": "open",
-     "updated": "2026-11-29T00:35:17Z",
-     "bug": false
-    },
-    "9": {
-     "title": "Opengate Sony A74",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/9",
-     "state": "open",
-     "updated": "2026-11-27T07:42:15Z",
-     "bug": false
-    },
-    "7": {
-     "title": "Original A7S (ILCE-7S): encoder limits and software modification research",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/7",
-     "state": "open",
-     "updated": "2026-11-26T07:22:30Z",
-     "bug": false
-    },
-    "6": {
-     "title": "Open gate built into Erlla's custom firmware (v0.1.3) and kept across power cycles",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/6",
-     "state": "open",
-     "updated": "2026-11-25T12:06:28Z",
-     "bug": false
-    },
-    "5": {
-     "title": "Custom grid",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/5",
-     "state": "open",
-     "updated": "2026-11-22T18:11:49Z",
-     "bug": false
-    },
-    "4": {
-     "title": "Cine El and Preview LUT",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/4",
-     "state": "open",
-     "updated": "2026-12-05T18:09:39Z",
-     "bug": false
-    },
-    "2": {
-     "title": "macOS native app (Older topic: Using an Android emulator on macOS)",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/2",
-     "state": "open",
-     "updated": "2026-11-23T17:59:25Z",
-     "bug": false
-    }
-   },
-   "brick_seen": [],
-   "alerts": [],
-   "europe": [],
-   "notices": []
-  }
- },
- "zyh00127/a7m4-og2": {
-  "checked": "2027-01-01T01:54:23Z",
-  "data": {
-   "releases": {
-    "v1.0.0-og2": {
-     "name": "Sony A7 IV Open Gate (og2) — 4K 3:2 / 5.7K 3:2",
-     "url": "https://github.com/zyh00127/a7m4-og2/releases/tag/v1.0.0-og2",
-     "prerelease": false,
-     "published": "2026-12-05T15:26:50Z",
-     "body_sha": "366bda8317dd3b686d99330af18ec96adb0a6d0e9ae940dd3f785efe93e2f827",
-     "assets": {
-      "BODYDATA.DAT": [
-       757480856,
-       "sha256:5ae4dc9e09d2f6eaee6ac84f3990dde2f7bdcd137a07d32341957d389b521a86",
-       "2026-12-05T15:26:41Z"
-      ],
-      "SHA256SUMS.txt": [
-       257,
-       "sha256:bdc08fb06c712900bd957ab84b584be256e63f12fea3a3a05808e4f9afff5629",
-       "2026-12-05T15:25:01Z"
-      ]
-     }
-    }
-   },
-   "archived": false,
-   "pushed": "2026-12-05T15:32:15Z",
-   "open_issues": 0,
-   "url": "https://github.com/zyh00127/a7m4-og2",
-   "issues": {},
-   "brick_seen": [],
-   "alerts": [],
-   "europe": [],
-   "notices": []
-  }
- },
- "Sumu559/sony-a7m4-tool-mac": {
-  "checked": "2027-01-01T01:54:23Z",
-  "data": {
-   "releases": {
-    "v1.04-mac-dark": {
-     "name": "M4 相机工具 1.04 macOS 深色主题自包含版",
-     "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/releases/tag/v1.04-mac-dark",
-     "prerelease": false,
-     "published": "2026-12-28T18:27:20Z",
-     "body_sha": "474ed7225c8ec5ae5d2ee12d97a78d43a747a158aae08bd3d8286a94a23155e1",
-     "assets": {
-      "M4-Camera-Tool-Mac-1.04-dark.zip": [
-       19863062,
-       null,
-       "2026-12-30T07:00:08Z"
-      ]
-     }
-    },
-    "v1.03-mac": {
-     "name": "M4 相机工具 macOS 版 v1.03",
-     "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/releases/tag/v1.03-mac",
-     "prerelease": false,
-     "published": "2026-12-13T14:44:12Z",
-     "body_sha": "a03cec4ea2bd11673b0616bdb0afed5aaf9f42323a587eff0a1f2196e6168b2d",
-     "assets": {
-      "M4-Camera-Tool-Mac-1.03.zip": [
-       5087640,
-       "sha256:00af308661af0e6ff5e967f1fec051ede78673f9e88725341c59c456e0d9dad6",
-       "2026-12-14T10:02:35Z"
-      ]
-     }
-    }
-   },
-   "archived": false,
-   "pushed": "2026-12-30T08:02:15Z",
-   "open_issues": 2,
-   "url": "https://github.com/Sumu559/sony-a7m4-tool-mac",
-   "issues": {
-    "2": {
-     "title": "[Mac 1.04-dark] p1 写入前中止：缺少 squashfs 工具和 cffi / p1 patch aborts: squashfs tools and cffi missing from the bundle",
-     "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/issues/2",
-     "state": "open",
-     "updated": "2026-12-30T19:49:08Z",
-     "bug": false
-    },
-    "1": {
-     "title": "[Mac 1.03] 点击「继续」时误入 Windows 驱动检查，因 subprocess.CREATE_NO_WINDOW 报错中止",
-     "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/issues/1",
-     "state": "open",
-     "updated": "2026-12-23T14:13:26Z",
-     "bug": true
-    }
-   },
-   "brick_seen": [],
-   "alerts": [],
-   "europe": [],
-   "notices": []
-  }
- },
- "happyfrog2026/alpha-recovery-tools": {
-  "checked": "2027-01-01T01:54:23Z",
-  "data": {
-   "releases": {
-    "v0.5.5": {
-     "name": "v0.5.5",
-     "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/v0.5.5",
-     "prerelease": false,
-     "published": "2026-12-31T13:40:43Z",
-     "body_sha": "d19e2fba6075820ece70f4492be7e078bc3719a0c2fa056a9927d5e9299f21cc",
-     "assets": {
-      "CamRecovery15-macOS-arm64-v0.5.5.dmg": [
-       92281856,
-       "sha256:ea36f3847d64408c510fb34d9d7514d5f3f46412eaee84bcfba2344a7c98b742",
-       "2026-12-31T13:43:54Z"
-      ],
-      "CamRecovery15-macOS-arm64-v0.5.5.dmg.sha256": [
-       103,
-       "sha256:286f47fe8bef26d1427177bac60c25077d960f7c5de9ab4e0dfd57e4412f045d",
-       "2026-12-31T13:43:57Z"
-      ],
-      "CamRecovery15-Windows-0.5.5-x64.exe": [
-       172171260,
-       "sha256:f64f60f1febf3143df174e14fe7b572ead48978a67b99a327a18ab94acf85b49",
-       "2026-12-31T13:48:17Z"
-      ],
-      "CamRecovery15-Windows-0.5.5-x64.exe.sha256": [
-       102,
-       "sha256:fc94836bb3890a2c4dea35f5669395191259c3d20d96aaf9df35ab6bce1e322c",
-       "2026-12-31T13:48:19Z"
-      ]
-     }
-    },
-    "v0.5.2": {
-     "name": "v0.5.2 史诗级四代机更新，增加传输速度",
-     "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/v0.5.2",
-     "prerelease": false,
-     "published": "2026-12-27T09:20:21Z",
-     "body_sha": "119dfdc3b9e85d14594eaa9f52c2a831caf50579ef5d9397838bd879753e85e1",
-     "assets": {
-      "CamRecovery15-macOS-arm64-v0.5.2.dmg": [
-       82844672,
-       "sha256:480cce2db6e89041b46d9ce6b3e394c4a7d9a5e18c0cd354553ef130a6667776",
-       "2026-12-27T09:10:29Z"
-      ],
-      "CamRecovery15-Windows-0.5.2-x64.exe": [
-       162742656,
-       "sha256:5c4e27e27bbb2a82473afc68ef7f49ec5622dc4dc53bd6a29145a6a394113030",
-       "2026-12-27T09:05:19Z"
-      ]
-     }
-    },
-    "v0.3.0": {
-     "name": "v0.3.0 通用三代机支持和部分4代机",
-     "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/v0.3.0",
-     "prerelease": false,
-     "published": "2026-12-26T01:21:22Z",
-     "body_sha": "f2f8b22100d7b6af2b9ca6d98f86fde684947141b88875ec99c5e968f4347a3c",
-     "assets": {
-      "CamRecovery15-macOS-arm64-v0.3.0.dmg": [
-       82078720,
-       "sha256:7ce792e123fe28e0c6bef2a8c26a347e90a0d57cc370ef039887f88cbf89ec7e",
-       "2026-12-25T14:39:25Z"
-      ],
-      "CamRecovery15-Windows-0.3.0-x64.exe": [
-       162740247,
-       "sha256:ae3d32644e2fc869741ea39c24c014fbdc47c76457d993a5d83670a212720dc2",
-       "2026-12-25T14:37:52Z"
-      ]
-     }
-    },
-    "v0.2.2": {
-     "name": "更新支持第一台三代机（a7m3)",
-     "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/v0.2.2",
-     "prerelease": false,
-     "published": "2026-12-23T04:42:28Z",
-     "body_sha": "6ba0be783136909c5da3307f7ef201984038a2e4a3cce246e51e487468d4b3ae",
-     "assets": {
-      "CamRecovery15-macOS-arm64-v0.2.2.dmg": [
-       82039296,
-       "sha256:54d6181499eca733927d208d595489c4b069371a264147ead869e9454b4559f7",
-       "2026-12-23T04:46:31Z"
-      ],
-      "CamRecovery15-Windows-0.2.2-x64.exe": [
-       162704158,
-       "sha256:da567749565ac1b635e598c6546e043ccf9c5a34ca84cbc67d688f025d2d5097",
-       "2026-12-23T04:45:09Z"
-      ]
-     }
-    },
-    "latest": {
-     "name": "v0.1.59",
-     "url": "https://github.com/happyfrog2026/alpha-recovery-tools/releases/tag/latest",
-     "prerelease": false,
-     "published": "2026-11-27T04:32:59Z",
-     "body_sha": "153b22eca2d3ca125444f2e4c0c3f8b19a698de01a085b08d1ba4c0b7264da1f",
-     "assets": {
-      "Camera-Recovery-macOS-arm64-v0.1.59.dmg": [
-       40197632,
-       "sha256:2c3c0534434354e580a1c882e4b3e60ae4935af5e25878028494258ce301c1f0",
-       "2026-11-29T13:26:59Z"
-      ],
-      "Camera-Recovery-Windows-0.1.59-x64.exe": [
-       121479461,
-       "sha256:93744e426c1104bae00f580411e53b38e3dc8d448ace5d01134f20a17c200c62",
-       "2026-11-29T13:27:28Z"
-      ]
-     }
-    }
-   },
-   "archived": false,
-   "pushed": "2026-12-31T13:39:52Z",
-   "open_issues": 0,
-   "url": "https://github.com/happyfrog2026/alpha-recovery-tools",
-   "issues": {},
-   "brick_seen": [],
-   "alerts": [],
-   "europe": [],
-   "notices": []
-  }
- },
- "ArcaneLantern/arcane-lantern-patch-kit": {
-  "checked": "2027-01-01T01:54:23Z",
-  "data": {
-   "releases": {},
-   "archived": false,
-   "pushed": "2027-01-01T01:13:18Z",
-   "open_issues": 21,
-   "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit",
-   "issues": {
-    "59": {
-     "title": "[Test] ILCE-7SM3 5.01: The start-up loader's RAM-only try, partly works",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/59",
-     "state": "open",
-     "updated": "2026-12-31T22:33:19Z",
-     "bug": false
-    },
-    "58": {
-     "title": "[Bug Report] FX30 Firmware 6.01 — Eye AF loses subject focus in both 4K and 5.7K Open Gate",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/58",
-     "state": "open",
-     "updated": "2026-12-31T22:21:19Z",
-     "bug": false
-    },
-    "57": {
-     "title": "[Problem] ILCE-7CR 2.01: The Open Gate works well, but for some reason the automatic subject…",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/57",
-     "state": "open",
-     "updated": "2026-12-31T22:21:16Z",
-     "bug": false
-    },
-    "56": {
-     "title": "[Test] ZV-E1 2.02 PAL on macOS, RAM-only loader and Open Gate 4K 3:2 at 25p",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/56",
-     "state": "open",
-     "updated": "2026-12-30T06:29:33Z",
-     "bug": false
-    },
-    "54": {
-     "title": "[Test] Open Gate menu SD loader ILCE-7M4 result and unaivalibility after prolonged camera turn-off",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/54",
-     "state": "closed",
-     "updated": "2026-12-30T06:29:26Z",
-     "bug": true
-    },
-    "53": {
-     "title": "[Idea] Unified in-camera Mod Hub menu across all 16 BIONZ XR bodies (one tab, live toggles, presets, 1-click Reset All)",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/53",
-     "state": "open",
-     "updated": "2026-12-28T09:15:49Z",
-     "bug": false
-    },
-    "46": {
-     "title": "[Test] ILCE-7CM2 2.01: The start-up loader's RAM-only try, works",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/46",
-     "state": "open",
-     "updated": "2026-12-28T09:17:53Z",
-     "bug": false
-    },
-    "43": {
-     "title": "[Test] ILCE-6700 2.00: The start-up loader's RAM-only try, works",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/43",
-     "state": "open",
-     "updated": "2026-12-26T23:26:08Z",
-     "bug": false
-    },
-    "41": {
-     "title": "[Test] ILCE-6700 2.00: The start-up loader's RAM-only try, partly works",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/41",
-     "state": "open",
-     "updated": "2026-12-28T09:17:50Z",
-     "bug": false
-    },
-    "40": {
-     "title": "[Test] ILME-FX30 6.01: The start-up loader's RAM-only try, works (macOS 0.3.2 + IOKit takeover)",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/40",
-     "state": "open",
-     "updated": "2026-12-28T09:17:46Z",
-     "bug": false
-    },
-    "32": {
-     "title": "When will the 0.3.1 or 0.3.2 installers be published?",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/32",
-     "state": "open",
-     "updated": "2026-12-30T15:17:37Z",
-     "bug": false
-    },
-    "28": {
-     "title": "[Test] ILCE-7CM2 2.01: The start-up loader's RAM-only try, works",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/28",
-     "state": "open",
-     "updated": "2026-12-26T23:25:57Z",
-     "bug": false
-    },
-    "26": {
-     "title": "[Test] ILCE-7CM2 2.01: The start-up loader's RAM-only try, partly works",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/26",
-     "state": "open",
-     "updated": "2026-12-22T22:13:32Z",
-     "bug": false
-    },
-    "25": {
-     "title": "loader/core: scan /etc/alboot/ctr with getdents64 to enforce Rule C (and note missing fsync on counter writes)",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/25",
-     "state": "open",
-     "updated": "2026-12-25T06:21:22Z",
-     "bug": false
-    },
-    "24": {
-     "title": "loader/core: Rule C gap when try.2 exists without try.1 on cold boot",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/24",
-     "state": "open",
-     "updated": "2026-12-26T09:19:33Z",
-     "bug": false
-    },
-    "23": {
-     "title": "loader/core: Rule C violation when creating try.1/try.2 fails (ENOSPC/EROFS)",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/23",
-     "state": "open",
-     "updated": "2026-12-25T06:21:21Z",
-     "bug": true
-    },
-    "18": {
-     "title": "[Problem] ILME-FX6 6.02: I started hardware testing on my Sony FX6 with firmware 6.02.",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/18",
-     "state": "open",
-     "updated": "2026-12-26T23:25:58Z",
-     "bug": false
-    },
-    "16": {
-     "title": "Sony A7R V 4.00 — Open Gate PAL, ARRI/RED Log, Big 6 — Loader 1.9 RAM-only",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/16",
-     "state": "open",
-     "updated": "2026-12-31T22:33:24Z",
-     "bug": false
-    },
-    "15": {
-     "title": "Proposal: macOS USB IOKit takeover, loader core edge-case fixes, and Linux-native loader/emu",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/15",
-     "state": "open",
-     "updated": "2026-12-28T20:42:13Z",
-     "bug": false
-    },
-    "13": {
-     "title": "[Problem] ILCE-7M4 6.02: The try: applied 9 of 10 module(s) (1 for another state of the…",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/13",
-     "state": "closed",
-     "updated": "2026-12-21T02:49:14Z",
-     "bug": true
-    },
-    "4": {
-     "title": "[Problem] ILCE-6700 2.00: The try: applied 1 of 2 module(s) (1 for another state of the…",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/4",
-     "state": "open",
-     "updated": "2026-12-26T23:26:05Z",
-     "bug": false
-    }
-   },
-   "brick_seen": [],
-   "alerts": [],
-   "europe": [],
-   "notices": []
-  }
- },
- "Hearts-Ace/lutgo-mobile": {
-  "checked": "2027-01-01T01:54:23Z",
-  "data": {
-   "releases": {
-    "v0.1.6": {
-     "name": "Lutgo Android v0.1.6 公开内测",
-     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.6",
-     "prerelease": false,
-     "published": "2026-12-30T12:56:26Z",
-     "body_sha": "f7f2765fcc13ec6d014b70ca33ab2f17deaea9525bef386b9cbda6a49638dff9",
-     "assets": {
-      "LutgoMobile-v0.1.6-release.apk": [
-       94470297,
-       "sha256:b5ba8a6a0852c408b6f56b28a08ab9cdb9b98d5aa95be7059957dd1e5ad02724",
-       "2026-12-30T12:56:24Z"
-      ]
-     }
-    },
-    "v0.1.5": {
-     "name": "Lutgo Android v0.1.5 公开内测",
-     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.5",
-     "prerelease": false,
-     "published": "2026-12-29T15:53:52Z",
-     "body_sha": "b397c4c60f170a6a17216387b86e3b37c8b4eabb076ff180e2554d51c3f6fb4f",
-     "assets": {
-      "LutgoMobile-v0.1.5-release.apk": [
-       94388377,
-       "sha256:00f53dd94ecb18e353aa853cc0cea79baef4752dcc7beedc7d5a31e54429f288",
-       "2026-12-29T15:53:51Z"
-      ]
-     }
-    },
-    "v0.1.4": {
-     "name": "Lutgo Android v0.1.4 公开内测",
-     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.4",
-     "prerelease": false,
-     "published": "2026-12-27T12:04:33Z",
-     "body_sha": "6187f74baf4ef50b81a3dc2f1a524c4b382cdc79765e2a041591bc9ee1f3f9f4",
-     "assets": {
-      "LutgoMobile-v0.1.4-release.apk": [
-       94421145,
-       "sha256:015a3bc26f9d2ef25cc27c46250ab1779b68d33c8b89c06293e0e17b15450876",
-       "2026-12-27T12:04:32Z"
-      ]
-     }
-    },
-    "v0.1.3": {
-     "name": "Lutgo Android v0.1.3 公开内测",
-     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.3",
-     "prerelease": false,
-     "published": "2026-12-26T05:15:40Z",
-     "body_sha": "c60ccee6194fe4673a91a1243e60523fdb9e3472de5da54dd107e6d795c65d0a",
-     "assets": {
-      "LutgoMobile-v0.1.3-release.apk": [
-       95048925,
-       "sha256:047b34af51feed9a6555798a9267b4877eaf02a335637d898ae4f0994a543432",
-       "2026-12-26T05:15:39Z"
-      ]
-     }
-    },
-    "v0.1.2": {
-     "name": "Lutgo Android v0.1.2 公开内测",
-     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.2",
-     "prerelease": false,
-     "published": "2026-12-25T12:41:40Z",
-     "body_sha": "b0f3dfef9daa4f9f15a0f0c3c51841b490431fa7d5a056d1b86a87c600570296",
-     "assets": {
-      "LutgoMobile-v0.1.2-release.apk": [
-       96471921,
-       "sha256:a2a4f207760cf4b55507f93eb02c392cf6c7207efd5beb0263fe3a91f329183e",
-       "2026-12-25T12:41:39Z"
-      ]
-     }
-    },
-    "v0.1.1": {
-     "name": "Lutgo Android v0.1.1 公开内测",
-     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.1",
-     "prerelease": false,
-     "published": "2026-12-25T07:06:39Z",
-     "body_sha": "580c05c3f9f03c8796a5cb150939487092406a4d641dbfc4fffc3a298fed8d45",
-     "assets": {
-      "LutgoMobile-v0.1.1-release.apk": [
-       96406385,
-       "sha256:2d9c18a2588e8da2fa0f795e35ca60a40e8c4761213275dd980ae72e3e106f3a",
-       "2026-12-25T07:06:38Z"
-      ]
-     }
-    }
-   },
-   "archived": false,
-   "pushed": "2026-12-30T12:56:25Z",
-   "open_issues": 0,
-   "url": "https://github.com/Hearts-Ace/lutgo-mobile",
-   "issues": {},
-   "brick_seen": [],
-   "alerts": [],
-   "europe": [],
-   "notices": []
-  }
- },
  "sony": {
-  "checked": "2027-01-01T01:54:23Z",
+  "checked": "2027-01-01T10:34:11Z",
   "data": [
    "1.01",
    "1.10",
@@ -1575,7 +1643,7 @@
   ]
  },
  "github-search": {
-  "checked": "2027-01-01T01:54:23Z",
+  "checked": "2027-01-01T10:34:11Z",
   "data": [
    "06JS/Sony-A6700-screen-color-calibration",
    "16480000/sony-a7iv-qemu",
@@ -1645,6 +1713,7 @@
    "Svargentyur/fsf-tools",
    "TField9/picframe",
    "White589/White-Slog3-color-DaVinci-Resolve-nodes",
+   "XUTENGXIANG/ImageFilter",
    "ZEENSTRUSTS/spec-shootout",
    "ZhadowValker/Sony-A7IV-Cheat-Sheet",
    "a424647754-lang/MixCut-Studio",
@@ -1684,6 +1753,7 @@
    "edwardvon/a7c_fastboot",
    "eminmirkarimov/CameraShutterChecker",
    "esantosjaquez/ArisAPIV2",
+   "euuovo/a7m4-bug-attachments",
    "fantangCK/fx30-fw-research",
    "finfinack/alphaloc",
    "frank26080115/alpha-fairy",

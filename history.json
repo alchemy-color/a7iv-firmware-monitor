@@ -3,6 +3,42 @@
   "date": "2027-01-01",
   "items": [
    {
+    "project": "Sumu559/sony-a7m4-tool-mac",
+    "what": "proposed:",
+    "major": false,
+    "title": "fix(workflow): 在非 Windows 平台跳过 Windows 驱动重启检查，避免 macOS 报错中止",
+    "url": "https://github.com/Sumu559/sony-a7m4-tool-mac/pull/3"
+   },
+   {
+    "project": "ArcaneLantern/arcane-lantern-patch-kit",
+    "what": "new release",
+    "major": false,
+    "title": "desktop-v0.3.1",
+    "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/releases/tag/desktop-v0.3.1"
+   },
+   {
+    "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "new issue:",
+    "major": false,
+    "title": "[Bug] 照片模式 5:4 拍摄 + 机内回看裁切 3:2 输出 5840×128 异常残条",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/144",
+    "case": "problem"
+   },
+   {
+    "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "added",
+    "major": false,
+    "title": "Apple Silicon macOS 1.04 host tool (Windows UI parity + safety & USB keepalive)",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/pull/140"
+   },
+   {
+    "project": "GitHub search",
+    "what": "new project",
+    "major": false,
+    "title": "euuovo/a7m4-bug-attachments",
+    "url": "https://github.com/euuovo/a7m4-bug-attachments"
+   },
+   {
     "project": "Erlla/sony-a7m4-custom-firmware",
     "what": "new issue:",
     "major": false,
