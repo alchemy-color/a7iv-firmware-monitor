@@ -1,5 +1,25 @@
 [
  {
+  "date": "2027-01-01",
+  "items": [
+   {
+    "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "new issue:",
+    "major": false,
+    "title": "[Bug] SRAW v3 records 3200 K with manual WB set to 2500 K / 手动白平衡 2500 K 被写成 3200 K",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/143",
+    "case": "problem"
+   },
+   {
+    "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "new issue:",
+    "major": false,
+    "title": "[Report] US Sony A7 IV (ILCE-7M4) confirmed working on v0.1.6 using Apple Silicon Mac tool (#140)",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/142"
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "items": [
    {
