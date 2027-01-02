@@ -1,5 +1,83 @@
 [
  {
+  "date": "2027-01-02",
+  "headline": "Raw video on Erlla's beta1 tears in several modes, and the cause is reported found",
+  "items": [
+   {
+    "what": "An owner tested raw video on v0.1.7-beta1 with a USB SSD. 5.8K 50p, 4.6K S35 50p and 3.5K open gate had torn frames. 7K at 25p showed none.",
+    "means": "A lighter mode isn't a safer choice here: 3.5K tears at both 25p and 50p. The owner says alpha1 and alpha2 did the same, and that the damage is already in the recorded file.",
+    "affects": "raw video on Erlla's firmware",
+    "certainty": "One report",
+    "sources": [
+     [
+      "owner's tests",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/145#issuecomment-8297151950"
+     ]
+    ]
+   },
+   {
+    "what": "Erlla says the root cause of the tearing is found and matches the owner's analysis.",
+    "means": "No release with a fix is out yet, so the current test build still has the problem.",
+    "affects": "raw video on Erlla's firmware",
+    "certainty": "Developer statement",
+    "sources": [
+     [
+      "Erlla's reply",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/145#issuecomment-8297439255"
+     ],
+     [
+      "issue 145",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/145"
+     ]
+    ]
+   },
+   {
+    "what": "Erlla confirmed a photo bug on v0.1.7-beta1: cropping a 5:4 photo to 3:2 in playback saves only a thin strip. A fix is being made.",
+    "means": "The RAW and the original JPEG are fine, according to the owner who found it. Cropping on a computer avoids the problem.",
+    "affects": "5:4 photos on beta1",
+    "certainty": "Developer statement",
+    "sources": [
+     [
+      "Erlla's reply",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/144#issuecomment-8282645054"
+     ],
+     [
+      "owner's report",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/144"
+     ]
+    ]
+   },
+   {
+    "what": "xcsilent published code for silent shutter speeds up to 1/25600 s, 47.952p recording in NTSC and faster raw writing to an external SSD.",
+    "means": "The fastest shutter speeds are for photos in silent mode only. This is code to build from, and no new release file came with it.",
+    "affects": "xcsilent users",
+    "certainty": "Developer statement",
+    "sources": [
+     [
+      "xcsilent's code",
+      "https://github.com/xcsilent/a7iv-video-extensions/commit/23b2b6b7f7d347430319ec335f1d6cd9a04531abd3b1ba6b27580882d575cf92"
+     ]
+    ]
+   },
+   {
+    "what": "ArcaneLantern says its public Patch Kit 0.3.1 has an open gate fault on the A6700: one owner's camera crashed at 50p, while 25p recorded.",
+    "means": "This is not an α7 IV report. Test builds of 0.3.2 have separate 50p settings, but the developer says nobody has recorded 50p from that menu yet.",
+    "affects": "ArcaneLantern users with an A6700",
+    "certainty": "Developer statement",
+    "sources": [
+     [
+      "owner's report",
+      "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/61#issuecomment-8279212243"
+     ],
+     [
+      "developer's reply",
+      "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/61#issuecomment-8294042174"
+     ]
+    ]
+   }
+  ]
+ },
+ {
   "date": "2027-01-01",
   "headline": "The failed beta1 install is explained, and one owner reports beta1 working",
   "items": [
