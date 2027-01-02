@@ -1,12 +1,24 @@
 [
  {
   "date": "2027-01-02",
-  "headline": "Raw video on Erlla's beta1 tears in several modes, and the cause is reported found",
+  "headline": "Erlla v0.1.7-beta2 is out and says it fixes torn raw video",
   "items": [
    {
-    "what": "An owner tested raw video on v0.1.7-beta1 with a USB SSD. 5.8K 50p, 4.6K S35 50p and 3.5K open gate had torn frames. 7K at 25p showed none.",
-    "means": "A lighter mode isn't a safer choice here: 3.5K tears at both 25p and 50p. The owner says alpha1 and alpha2 did the same, and that the damage is already in the recorded file.",
-    "affects": "raw video on Erlla's firmware",
+    "what": "Erlla released v0.1.7-beta2. The developer says it fixes torn raw video, wrong raw white balance and format-switching freezes. It adds 3.2K 100p, S35 4K 3:2 50p and Cine EI.",
+    "means": "It is a test build that came out today, and no owner report on it was found. The newest stable build is still v0.1.6, which has no raw video.",
+    "affects": "Erlla users",
+    "certainty": "Developer statement",
+    "sources": [
+     [
+      "beta2",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.7-beta2"
+     ]
+    ]
+   },
+   {
+    "what": "On beta1, an owner recording raw to a USB SSD got torn frames in 5.8K 50p, 4.6K S35 50p and 3.5K open gate. 7K at 25p showed none.",
+    "means": "The owner says alpha1 and alpha2 did the same, and that the damage is already in the recorded file. Whether beta2 cures it is not yet confirmed by an owner.",
+    "affects": "raw video on Erlla's test builds before beta2",
     "certainty": "One report",
     "sources": [
      [
@@ -16,34 +28,18 @@
     ]
    },
    {
-    "what": "Erlla says the root cause of the tearing is found and matches the owner's analysis.",
-    "means": "No release with a fix is out yet, so the current test build still has the problem.",
-    "affects": "raw video on Erlla's firmware",
-    "certainty": "Developer statement",
+    "what": "A beta1 update failed on a camera from Turkey because only the version number was changed. The step that skips the signature check was missed.",
+    "means": "The camera started again after a battery pull and went back to 6.02. Beta2's notes also say a camera already on a 6.01 build must be set to 6.00 first.",
+    "affects": "anyone installing Erlla's firmware",
+    "certainty": "Confirmed",
     "sources": [
-     [
-      "Erlla's reply",
-      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/145#issuecomment-8297439255"
-     ],
-     [
-      "issue 145",
-      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/145"
-     ]
-    ]
-   },
-   {
-    "what": "Erlla confirmed a photo bug on v0.1.7-beta1: cropping a 5:4 photo to 3:2 in playback saves only a thin strip. A fix is being made.",
-    "means": "The RAW and the original JPEG are fine, according to the owner who found it. Cropping on a computer avoids the problem.",
-    "affects": "5:4 photos on beta1",
-    "certainty": "Developer statement",
-    "sources": [
-     [
-      "Erlla's reply",
-      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/144#issuecomment-8282645054"
-     ],
      [
       "owner's report",
-      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/144"
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/141"
+     ],
+     [
+      "beta2",
+      "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.7-beta2"
      ]
     ]
    },
