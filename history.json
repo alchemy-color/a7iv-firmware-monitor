@@ -1,5 +1,17 @@
 [
  {
+  "date": "2027-01-02",
+  "items": [
+   {
+    "project": "Erlla/sony-a7m4-custom-firmware",
+    "what": "new test build:",
+    "major": true,
+    "title": "A7M4-ToolKit-v0.1.7-beta2",
+    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.7-beta2"
+   }
+  ]
+ },
+ {
   "date": "2027-01-01",
   "items": [
    {

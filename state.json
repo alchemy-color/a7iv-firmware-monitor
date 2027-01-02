@@ -1,6 +1,6 @@
 {
  "chengong-art/a7m4-lut-log-shooting": {
-  "checked": "2027-01-02T10:18:30Z",
+  "checked": "2027-01-02T15:17:13Z",
   "data": {
    "releases": {},
    "archived": false,
@@ -15,7 +15,7 @@
   }
  },
  "xcsilent/a7iv-video-extensions": {
-  "checked": "2027-01-02T10:18:30Z",
+  "checked": "2027-01-02T15:17:13Z",
   "data": {
    "releases": {
     "v0.21-release": {
@@ -83,7 +83,7 @@
   }
  },
  "leogenot/sony-a7m4-custom-firmware-open-gate": {
-  "checked": "2027-01-02T10:18:30Z",
+  "checked": "2027-01-02T15:17:13Z",
   "data": {
    "releases": {
     "beta-0.2": {
@@ -179,10 +179,487 @@
    ]
   }
  },
- "Erlla/sony-a7m4-custom-firmware": {
-  "checked": "2027-01-02T10:18:30Z",
+ "Max-Sum/a7iv-experiments": {
+  "checked": "2027-01-02T15:17:13Z",
+  "data": {
+   "releases": {},
+   "archived": false,
+   "pushed": "2026-12-17T09:10:24Z",
+   "open_issues": 0,
+   "url": "https://github.com/Max-Sum/a7iv-experiments",
+   "issues": {},
+   "brick_seen": [],
+   "alerts": [],
+   "europe": [],
+   "notices": []
+  }
+ },
+ "ArcaneLantern/a7iv-open-gate-test": {
+  "checked": "2027-01-02T15:17:13Z",
+  "data": {
+   "releases": {},
+   "archived": false,
+   "pushed": "2026-12-31T02:18:14Z",
+   "open_issues": 30,
+   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test",
+   "issues": {
+    "41": {
+     "title": "A7 IV: Big 6 HOME key assignment survives cold boot (key keeps working without re-applying)",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/41",
+     "state": "open",
+     "updated": "2026-12-21T04:56:59Z",
+     "bug": false
+    },
+    "40": {
+     "title": "Display wrong time left to record",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/40",
+     "state": "open",
+     "updated": "2026-12-20T14:23:52Z",
+     "bug": true
+    },
+    "39": {
+     "title": "OpenGate A7 R IV",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/39",
+     "state": "open",
+     "updated": "2026-12-18T13:33:25Z",
+     "bug": false
+    },
+    "38": {
+     "title": "A7IV 5.7k or 4k opengate 30p?",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/38",
+     "state": "open",
+     "updated": "2026-12-23T23:37:31Z",
+     "bug": false
+    },
+    "32": {
+     "title": "Big 6 Home Screen Stuck on A7iv",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/32",
+     "state": "open",
+     "updated": "2026-12-20T12:35:17Z",
+     "bug": true
+    },
+    "31": {
+     "title": "HDMI Output Aspect Ratio Issue with Open Gate Mode (4224 × 2816) on Sony A7S III",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/31",
+     "state": "open",
+     "updated": "2026-12-20T12:35:24Z",
+     "bug": false
+    },
+    "30": {
+     "title": "Research: Full-frame 4K30 HEVC 70–100 Mbps on A7 IV",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/30",
+     "state": "open",
+     "updated": "2026-12-20T13:05:19Z",
+     "bug": false
+    },
+    "25": {
+     "title": "Android app: vertical size/codec lists and remember the last choices",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/25",
+     "state": "open",
+     "updated": "2026-12-05T21:33:27Z",
+     "bug": false
+    },
+    "19": {
+     "title": "A7 IV, firmware 6.02 (Swiss/EU unit, set to NTSC for the test), macOS, kit 2.0",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/19",
+     "state": "open",
+     "updated": "2026-12-01T18:26:52Z",
+     "bug": false
+    },
+    "18": {
+     "title": "hot pixels while using open gate on a7iv",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/18",
+     "state": "open",
+     "updated": "2026-12-03T06:10:22Z",
+     "bug": true
+    },
+    "15": {
+     "title": "Hola, estoy interesado en el proyecto Open Gate que hiceiron para la Sony A7 IV. ¿Podrían crear una version para sony fx9?",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/15",
+     "state": "open",
+     "updated": "2026-11-30T00:47:54Z",
+     "bug": false
+    },
+    "14": {
+     "title": "Port the code to microcontrollers",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/14",
+     "state": "open",
+     "updated": "2026-11-29T12:56:36Z",
+     "bug": false
+    },
+    "13": {
+     "title": "Sony A75",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/13",
+     "state": "open",
+     "updated": "2026-12-05T17:40:14Z",
+     "bug": false
+    },
+    "11": {
+     "title": "FX3A support (open-gate 3:2)",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/11",
+     "state": "open",
+     "updated": "2026-11-27T19:21:08Z",
+     "bug": false
+    },
+    "10": {
+     "title": "Make Android app via Github actions",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/10",
+     "state": "open",
+     "updated": "2026-11-29T00:35:17Z",
+     "bug": false
+    },
+    "9": {
+     "title": "Opengate Sony A74",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/9",
+     "state": "open",
+     "updated": "2026-11-27T07:42:15Z",
+     "bug": false
+    },
+    "7": {
+     "title": "Original A7S (ILCE-7S): encoder limits and software modification research",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/7",
+     "state": "open",
+     "updated": "2026-11-26T07:22:30Z",
+     "bug": false
+    },
+    "6": {
+     "title": "Open gate built into Erlla's custom firmware (v0.1.3) and kept across power cycles",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/6",
+     "state": "open",
+     "updated": "2026-11-25T12:06:28Z",
+     "bug": false
+    },
+    "5": {
+     "title": "Custom grid",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/5",
+     "state": "open",
+     "updated": "2026-11-22T18:11:49Z",
+     "bug": false
+    },
+    "4": {
+     "title": "Cine El and Preview LUT",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/4",
+     "state": "open",
+     "updated": "2026-12-05T18:09:39Z",
+     "bug": false
+    },
+    "2": {
+     "title": "macOS native app (Older topic: Using an Android emulator on macOS)",
+     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/2",
+     "state": "open",
+     "updated": "2026-11-23T17:59:25Z",
+     "bug": false
+    }
+   },
+   "brick_seen": [],
+   "alerts": [],
+   "europe": [],
+   "notices": []
+  }
+ },
+ "ArcaneLantern/arcane-lantern-patch-kit": {
+  "checked": "2027-01-02T15:17:13Z",
   "data": {
    "releases": {
+    "desktop-v0.3.1": {
+     "name": "Arcane Lantern Patch Kit 0.3.1",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/releases/tag/desktop-v0.3.1",
+     "prerelease": false,
+     "published": "2027-01-01T08:01:02Z",
+     "body_sha": "f61010c72e34c523d046b9fff9813e6c0ec1bb28ab9d4225932f0d5735bdfece",
+     "assets": {
+      "Arcane.Lantern.Patch.Kit-0.3.1-1.x86_64.rpm": [
+       7729568,
+       "sha256:95d0abd4a52e48ed2921b716a1b3fc55120168e60946ce955001dc2b9dc78a93",
+       "2027-01-01T01:20:18Z"
+      ],
+      "Arcane.Lantern.Patch.Kit_0.3.1_amd64.deb": [
+       7709406,
+       "sha256:0b6d8959f3309a8a9b72d4a8287a79dc29274cf3b9925a33cd72731736e26e5f",
+       "2027-01-01T01:20:17Z"
+      ],
+      "Arcane.Lantern.Patch.Kit_0.3.1_universal.dmg": [
+       10553213,
+       "sha256:fb2456a9457a0daa3b1aefd60aa082b50a7cb57650b2c8fa4a2a4bcf06c5af06",
+       "2027-01-01T01:22:12Z"
+      ],
+      "Arcane.Lantern.Patch.Kit_0.3.1_x64-setup.exe": [
+       2566370,
+       "sha256:e99097eb2a711887a4c99f9d58496cf1af436d55851d237a3335d32f904af7a1",
+       "2027-01-01T01:18:13Z"
+      ],
+      "Arcane.Lantern.Patch.Kit_0.3.1_x64_en-US.msi": [
+       7287834,
+       "sha256:72f887a2e4ce7114e22fe079fdd2cc55b5397898dc3a08543c34cc886aa456f5",
+       "2027-01-01T01:18:11Z"
+      ],
+      "Arcane.Lantern.Setup-0.3.1-1.x86_64.rpm": [
+       7665232,
+       "sha256:942dde1397175f99854afe376e758825d75cde2659ebfbe5e5be7dab4f1695a1",
+       "2027-01-01T01:23:30Z"
+      ],
+      "Arcane.Lantern.Setup_0.3.1_amd64.deb": [
+       7644704,
+       "sha256:c9569bcd505118ec94efdf7b78ac1e0c4635ba180dda2b7907747f4bbce6a3f1",
+       "2027-01-01T01:23:28Z"
+      ],
+      "Arcane.Lantern.Setup_0.3.1_universal.dmg": [
+       10429233,
+       "sha256:3fe492a807355f9e972747f7e6c8797bd58159307dc9de4c7135dee22fce3c08",
+       "2027-01-01T01:25:15Z"
+      ],
+      "Arcane.Lantern.Setup_0.3.1_x64-setup.exe": [
+       2501450,
+       "sha256:86e10766c28f888d633a51d3ebee67f6c2f5a9163e67ae981d089a82bbd5adcf",
+       "2027-01-01T01:19:53Z"
+      ],
+      "Arcane.Lantern.Setup_0.3.1_x64_en-US.msi": [
+       7222239,
+       "sha256:65e5155e0a47973cacc9496a30c11aa0bb3263483b43915643adfefec24e2a9c",
+       "2027-01-01T01:19:50Z"
+      ],
+      "SHA256SUMS-Linux.txt": [
+       426,
+       "sha256:432e5244d48ba450294ce7c639ed82e9cd365563834156e1fb99bbea3fbab54a",
+       "2027-01-01T01:56:30Z"
+      ],
+      "SHA256SUMS-macOS.txt": [
+       218,
+       "sha256:59cad31109248eab291b769f4bb49b68a5b296d5e5db98af922545c05f9428a6",
+       "2027-01-01T01:25:29Z"
+      ],
+      "SHA256SUMS-Windows.txt": [
+       436,
+       "sha256:5ab0781e72298c4e93d50d8e9a6a6c5a83545428b8fba3efc25e99a95e3c463e",
+       "2027-01-01T01:19:58Z"
+      ]
+     }
+    }
+   },
+   "archived": false,
+   "pushed": "2027-01-02T08:21:19Z",
+   "open_issues": 27,
+   "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit",
+   "issues": {
+    "66": {
+     "title": "[Test] ILCE-7CM2 2.01: The start-up loader's RAM-only try, works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/66",
+     "state": "open",
+     "updated": "2027-01-02T11:18:54Z",
+     "bug": false
+    },
+    "65": {
+     "title": "[Feature / Port] ILME-FX30 6.01: Hardware-verified ARRI LogC4 / AWG4 + RED Log3G10 / RWG via Movie Settings (works in Cine EI & Picture Profile)",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/65",
+     "state": "open",
+     "updated": "2027-01-02T08:22:09Z",
+     "bug": false
+    },
+    "64": {
+     "title": "[Test] ILME-FX30 6.01: The start-up loader's RAM-only try, works (macOS Apple Silicon + next-0.3.2 + 5.7K HEVC All-Intra port)",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/64",
+     "state": "open",
+     "updated": "2027-01-02T00:20:28Z",
+     "bug": false
+    },
+    "63": {
+     "title": "[Test] ILCE-7SM3 5.01: The start-up loader's RAM-only try, works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/63",
+     "state": "open",
+     "updated": "2027-01-01T23:53:41Z",
+     "bug": false
+    },
+    "62": {
+     "title": "[Test] FX30 6.01 NTSC — Open Gate v9 from CFexpress Type A, 5.7K 3:2 recording and playback",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/62",
+     "state": "open",
+     "updated": "2027-01-02T08:22:05Z",
+     "bug": false
+    },
+    "61": {
+     "title": "[Test] ILCE-6700 2.00: The start-up loader's RAM-only try, works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/61",
+     "state": "open",
+     "updated": "2027-01-01T23:53:37Z",
+     "bug": false
+    },
+    "60": {
+     "title": "[Test] ILCE-6700 2.00: The start-up loader's RAM-only try, works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/60",
+     "state": "open",
+     "updated": "2027-01-01T23:53:34Z",
+     "bug": false
+    },
+    "59": {
+     "title": "[Test] ILCE-7SM3 5.01: The start-up loader's RAM-only try, partly works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/59",
+     "state": "open",
+     "updated": "2027-01-01T23:53:31Z",
+     "bug": false
+    },
+    "58": {
+     "title": "[Bug Report] FX30 Firmware 6.01 — Eye AF loses subject focus in both 4K and 5.7K Open Gate",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/58",
+     "state": "open",
+     "updated": "2027-01-02T08:22:02Z",
+     "bug": false
+    },
+    "57": {
+     "title": "[Problem] ILCE-7CR 2.01: The Open Gate works well, but for some reason the automatic subject…",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/57",
+     "state": "open",
+     "updated": "2026-12-31T22:21:16Z",
+     "bug": false
+    },
+    "56": {
+     "title": "[Test] ZV-E1 2.02 PAL on macOS, RAM-only loader and Open Gate 4K 3:2 at 25p",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/56",
+     "state": "open",
+     "updated": "2026-12-30T06:29:33Z",
+     "bug": false
+    },
+    "54": {
+     "title": "[Test] Open Gate menu SD loader ILCE-7M4 result and unaivalibility after prolonged camera turn-off",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/54",
+     "state": "closed",
+     "updated": "2026-12-30T06:29:26Z",
+     "bug": true
+    },
+    "53": {
+     "title": "[Idea] Unified in-camera Mod Hub menu across all 16 BIONZ XR bodies (one tab, live toggles, presets, 1-click Reset All)",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/53",
+     "state": "open",
+     "updated": "2026-12-28T09:15:49Z",
+     "bug": false
+    },
+    "46": {
+     "title": "[Test] ILCE-7CM2 2.01: The start-up loader's RAM-only try, works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/46",
+     "state": "open",
+     "updated": "2026-12-28T09:17:53Z",
+     "bug": false
+    },
+    "43": {
+     "title": "[Test] ILCE-6700 2.00: The start-up loader's RAM-only try, works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/43",
+     "state": "open",
+     "updated": "2026-12-26T23:26:08Z",
+     "bug": false
+    },
+    "41": {
+     "title": "[Test] ILCE-6700 2.00: The start-up loader's RAM-only try, partly works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/41",
+     "state": "open",
+     "updated": "2026-12-28T09:17:50Z",
+     "bug": false
+    },
+    "40": {
+     "title": "[Test] ILME-FX30 6.01: The start-up loader's RAM-only try, works (macOS 0.3.2 + IOKit takeover)",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/40",
+     "state": "open",
+     "updated": "2026-12-28T09:17:46Z",
+     "bug": false
+    },
+    "28": {
+     "title": "[Test] ILCE-7CM2 2.01: The start-up loader's RAM-only try, works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/28",
+     "state": "open",
+     "updated": "2026-12-26T23:25:57Z",
+     "bug": false
+    },
+    "26": {
+     "title": "[Test] ILCE-7CM2 2.01: The start-up loader's RAM-only try, partly works",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/26",
+     "state": "open",
+     "updated": "2026-12-22T22:13:32Z",
+     "bug": false
+    },
+    "25": {
+     "title": "loader/core: scan /etc/alboot/ctr with getdents64 to enforce Rule C (and note missing fsync on counter writes)",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/25",
+     "state": "open",
+     "updated": "2026-12-25T06:21:22Z",
+     "bug": false
+    },
+    "24": {
+     "title": "loader/core: Rule C gap when try.2 exists without try.1 on cold boot",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/24",
+     "state": "open",
+     "updated": "2026-12-26T09:19:33Z",
+     "bug": false
+    },
+    "23": {
+     "title": "loader/core: Rule C violation when creating try.1/try.2 fails (ENOSPC/EROFS)",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/23",
+     "state": "open",
+     "updated": "2026-12-25T06:21:21Z",
+     "bug": true
+    },
+    "18": {
+     "title": "[Problem] ILME-FX6 6.02: I started hardware testing on my Sony FX6 with firmware 6.02.",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/18",
+     "state": "open",
+     "updated": "2026-12-26T23:25:58Z",
+     "bug": false
+    },
+    "16": {
+     "title": "Sony A7R V 4.00 — Open Gate PAL, ARRI/RED Log, Big 6 — Loader 1.9 RAM-only",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/16",
+     "state": "open",
+     "updated": "2027-01-01T12:09:23Z",
+     "bug": false
+    },
+    "15": {
+     "title": "Proposal: macOS USB IOKit takeover, loader core edge-case fixes, and Linux-native loader/emu",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/15",
+     "state": "open",
+     "updated": "2026-12-28T20:42:13Z",
+     "bug": false
+    },
+    "13": {
+     "title": "[Problem] ILCE-7M4 6.02: The try: applied 9 of 10 module(s) (1 for another state of the…",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/13",
+     "state": "closed",
+     "updated": "2026-12-21T02:49:14Z",
+     "bug": true
+    },
+    "4": {
+     "title": "[Problem] ILCE-6700 2.00: The try: applied 1 of 2 module(s) (1 for another state of the…",
+     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/4",
+     "state": "open",
+     "updated": "2026-12-26T23:26:05Z",
+     "bug": false
+    }
+   },
+   "brick_seen": [],
+   "alerts": [],
+   "europe": [],
+   "notices": []
+  }
+ },
+ "Erlla/sony-a7m4-custom-firmware": {
+  "checked": "2027-01-02T15:17:13Z",
+  "data": {
+   "releases": {
+    "A7M4-ToolKit-v0.1.7-beta2": {
+     "name": "A7M4-ToolKit-v0.1.7-beta2",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.7-beta2",
+     "prerelease": true,
+     "published": "2027-01-02T13:31:45Z",
+     "body_sha": "8fef93ac22973828f927ecc46cf8a3743c94c97d0d92efdcbb2180e14e29d0a7",
+     "assets": {
+      "BODYDATA.DAT": [
+       757480856,
+       "sha256:25562759b1f1ad7716ee72bd674a7f27319430a57b7e246fcf5a58771a09ed72",
+       "2027-01-02T13:31:14Z"
+      ],
+      "default.zip": [
+       3672235,
+       "sha256:f20cc05504a34b3a4c24e7e31d986419ed2026d008499e3bec542c8e3d9f9748",
+       "2027-01-02T13:46:13Z"
+      ]
+     }
+    },
     "A7M4-ToolKit-v0.1.7-beta1": {
      "name": "A7M4-ToolKit-v0.1.7-beta1",
      "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/releases/tag/A7M4-ToolKit-v0.1.7-beta1",
@@ -479,10 +956,17 @@
     }
    },
    "archived": false,
-   "pushed": "2027-01-01T03:19:08Z",
-   "open_issues": 44,
+   "pushed": "2027-01-02T13:31:45Z",
+   "open_issues": 45,
    "url": "https://github.com/Erlla/sony-a7m4-custom-firmware",
    "issues": {
+    "146": {
+     "title": "许愿移植a7RV (及后续机型) 的降噪算法",
+     "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/146",
+     "state": "open",
+     "updated": "2027-01-02T12:49:15Z",
+     "bug": false
+    },
     "145": {
      "title": "[Bug]Raw视频录制，视频出现花屏、画面撕裂现象",
      "url": "https://github.com/Erlla/sony-a7m4-custom-firmware/issues/145",
@@ -821,459 +1305,8 @@
    "notices": []
   }
  },
- "Max-Sum/a7iv-experiments": {
-  "checked": "2027-01-02T10:18:30Z",
-  "data": {
-   "releases": {},
-   "archived": false,
-   "pushed": "2026-12-17T09:10:24Z",
-   "open_issues": 0,
-   "url": "https://github.com/Max-Sum/a7iv-experiments",
-   "issues": {},
-   "brick_seen": [],
-   "alerts": [],
-   "europe": [],
-   "notices": []
-  }
- },
- "ArcaneLantern/a7iv-open-gate-test": {
-  "checked": "2027-01-02T10:18:30Z",
-  "data": {
-   "releases": {},
-   "archived": false,
-   "pushed": "2026-12-31T02:18:14Z",
-   "open_issues": 30,
-   "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test",
-   "issues": {
-    "41": {
-     "title": "A7 IV: Big 6 HOME key assignment survives cold boot (key keeps working without re-applying)",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/41",
-     "state": "open",
-     "updated": "2026-12-21T04:56:59Z",
-     "bug": false
-    },
-    "40": {
-     "title": "Display wrong time left to record",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/40",
-     "state": "open",
-     "updated": "2026-12-20T14:23:52Z",
-     "bug": true
-    },
-    "39": {
-     "title": "OpenGate A7 R IV",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/39",
-     "state": "open",
-     "updated": "2026-12-18T13:33:25Z",
-     "bug": false
-    },
-    "38": {
-     "title": "A7IV 5.7k or 4k opengate 30p?",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/38",
-     "state": "open",
-     "updated": "2026-12-23T23:37:31Z",
-     "bug": false
-    },
-    "32": {
-     "title": "Big 6 Home Screen Stuck on A7iv",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/32",
-     "state": "open",
-     "updated": "2026-12-20T12:35:17Z",
-     "bug": true
-    },
-    "31": {
-     "title": "HDMI Output Aspect Ratio Issue with Open Gate Mode (4224 × 2816) on Sony A7S III",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/31",
-     "state": "open",
-     "updated": "2026-12-20T12:35:24Z",
-     "bug": false
-    },
-    "30": {
-     "title": "Research: Full-frame 4K30 HEVC 70–100 Mbps on A7 IV",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/30",
-     "state": "open",
-     "updated": "2026-12-20T13:05:19Z",
-     "bug": false
-    },
-    "25": {
-     "title": "Android app: vertical size/codec lists and remember the last choices",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/25",
-     "state": "open",
-     "updated": "2026-12-05T21:33:27Z",
-     "bug": false
-    },
-    "19": {
-     "title": "A7 IV, firmware 6.02 (Swiss/EU unit, set to NTSC for the test), macOS, kit 2.0",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/19",
-     "state": "open",
-     "updated": "2026-12-01T18:26:52Z",
-     "bug": false
-    },
-    "18": {
-     "title": "hot pixels while using open gate on a7iv",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/18",
-     "state": "open",
-     "updated": "2026-12-03T06:10:22Z",
-     "bug": true
-    },
-    "15": {
-     "title": "Hola, estoy interesado en el proyecto Open Gate que hiceiron para la Sony A7 IV. ¿Podrían crear una version para sony fx9?",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/15",
-     "state": "open",
-     "updated": "2026-11-30T00:47:54Z",
-     "bug": false
-    },
-    "14": {
-     "title": "Port the code to microcontrollers",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/14",
-     "state": "open",
-     "updated": "2026-11-29T12:56:36Z",
-     "bug": false
-    },
-    "13": {
-     "title": "Sony A75",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/13",
-     "state": "open",
-     "updated": "2026-12-05T17:40:14Z",
-     "bug": false
-    },
-    "11": {
-     "title": "FX3A support (open-gate 3:2)",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/11",
-     "state": "open",
-     "updated": "2026-11-27T19:21:08Z",
-     "bug": false
-    },
-    "10": {
-     "title": "Make Android app via Github actions",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/10",
-     "state": "open",
-     "updated": "2026-11-29T00:35:17Z",
-     "bug": false
-    },
-    "9": {
-     "title": "Opengate Sony A74",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/9",
-     "state": "open",
-     "updated": "2026-11-27T07:42:15Z",
-     "bug": false
-    },
-    "7": {
-     "title": "Original A7S (ILCE-7S): encoder limits and software modification research",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/7",
-     "state": "open",
-     "updated": "2026-11-26T07:22:30Z",
-     "bug": false
-    },
-    "6": {
-     "title": "Open gate built into Erlla's custom firmware (v0.1.3) and kept across power cycles",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/6",
-     "state": "open",
-     "updated": "2026-11-25T12:06:28Z",
-     "bug": false
-    },
-    "5": {
-     "title": "Custom grid",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/5",
-     "state": "open",
-     "updated": "2026-11-22T18:11:49Z",
-     "bug": false
-    },
-    "4": {
-     "title": "Cine El and Preview LUT",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/4",
-     "state": "open",
-     "updated": "2026-12-05T18:09:39Z",
-     "bug": false
-    },
-    "2": {
-     "title": "macOS native app (Older topic: Using an Android emulator on macOS)",
-     "url": "https://github.com/ArcaneLantern/a7iv-open-gate-test/issues/2",
-     "state": "open",
-     "updated": "2026-11-23T17:59:25Z",
-     "bug": false
-    }
-   },
-   "brick_seen": [],
-   "alerts": [],
-   "europe": [],
-   "notices": []
-  }
- },
- "ArcaneLantern/arcane-lantern-patch-kit": {
-  "checked": "2027-01-02T10:18:30Z",
-  "data": {
-   "releases": {
-    "desktop-v0.3.1": {
-     "name": "Arcane Lantern Patch Kit 0.3.1",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/releases/tag/desktop-v0.3.1",
-     "prerelease": false,
-     "published": "2027-01-01T08:01:02Z",
-     "body_sha": "f61010c72e34c523d046b9fff9813e6c0ec1bb28ab9d4225932f0d5735bdfece",
-     "assets": {
-      "Arcane.Lantern.Patch.Kit-0.3.1-1.x86_64.rpm": [
-       7729568,
-       "sha256:95d0abd4a52e48ed2921b716a1b3fc55120168e60946ce955001dc2b9dc78a93",
-       "2027-01-01T01:20:18Z"
-      ],
-      "Arcane.Lantern.Patch.Kit_0.3.1_amd64.deb": [
-       7709406,
-       "sha256:0b6d8959f3309a8a9b72d4a8287a79dc29274cf3b9925a33cd72731736e26e5f",
-       "2027-01-01T01:20:17Z"
-      ],
-      "Arcane.Lantern.Patch.Kit_0.3.1_universal.dmg": [
-       10553213,
-       "sha256:fb2456a9457a0daa3b1aefd60aa082b50a7cb57650b2c8fa4a2a4bcf06c5af06",
-       "2027-01-01T01:22:12Z"
-      ],
-      "Arcane.Lantern.Patch.Kit_0.3.1_x64-setup.exe": [
-       2566370,
-       "sha256:e99097eb2a711887a4c99f9d58496cf1af436d55851d237a3335d32f904af7a1",
-       "2027-01-01T01:18:13Z"
-      ],
-      "Arcane.Lantern.Patch.Kit_0.3.1_x64_en-US.msi": [
-       7287834,
-       "sha256:72f887a2e4ce7114e22fe079fdd2cc55b5397898dc3a08543c34cc886aa456f5",
-       "2027-01-01T01:18:11Z"
-      ],
-      "Arcane.Lantern.Setup-0.3.1-1.x86_64.rpm": [
-       7665232,
-       "sha256:942dde1397175f99854afe376e758825d75cde2659ebfbe5e5be7dab4f1695a1",
-       "2027-01-01T01:23:30Z"
-      ],
-      "Arcane.Lantern.Setup_0.3.1_amd64.deb": [
-       7644704,
-       "sha256:c9569bcd505118ec94efdf7b78ac1e0c4635ba180dda2b7907747f4bbce6a3f1",
-       "2027-01-01T01:23:28Z"
-      ],
-      "Arcane.Lantern.Setup_0.3.1_universal.dmg": [
-       10429233,
-       "sha256:3fe492a807355f9e972747f7e6c8797bd58159307dc9de4c7135dee22fce3c08",
-       "2027-01-01T01:25:15Z"
-      ],
-      "Arcane.Lantern.Setup_0.3.1_x64-setup.exe": [
-       2501450,
-       "sha256:86e10766c28f888d633a51d3ebee67f6c2f5a9163e67ae981d089a82bbd5adcf",
-       "2027-01-01T01:19:53Z"
-      ],
-      "Arcane.Lantern.Setup_0.3.1_x64_en-US.msi": [
-       7222239,
-       "sha256:65e5155e0a47973cacc9496a30c11aa0bb3263483b43915643adfefec24e2a9c",
-       "2027-01-01T01:19:50Z"
-      ],
-      "SHA256SUMS-Linux.txt": [
-       426,
-       "sha256:432e5244d48ba450294ce7c639ed82e9cd365563834156e1fb99bbea3fbab54a",
-       "2027-01-01T01:56:30Z"
-      ],
-      "SHA256SUMS-macOS.txt": [
-       218,
-       "sha256:59cad31109248eab291b769f4bb49b68a5b296d5e5db98af922545c05f9428a6",
-       "2027-01-01T01:25:29Z"
-      ],
-      "SHA256SUMS-Windows.txt": [
-       436,
-       "sha256:5ab0781e72298c4e93d50d8e9a6a6c5a83545428b8fba3efc25e99a95e3c463e",
-       "2027-01-01T01:19:58Z"
-      ]
-     }
-    }
-   },
-   "archived": false,
-   "pushed": "2027-01-02T08:21:19Z",
-   "open_issues": 26,
-   "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit",
-   "issues": {
-    "65": {
-     "title": "[Feature / Port] ILME-FX30 6.01: Hardware-verified ARRI LogC4 / AWG4 + RED Log3G10 / RWG via Movie Settings (works in Cine EI & Picture Profile)",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/65",
-     "state": "open",
-     "updated": "2027-01-02T08:22:09Z",
-     "bug": false
-    },
-    "64": {
-     "title": "[Test] ILME-FX30 6.01: The start-up loader's RAM-only try, works (macOS Apple Silicon + next-0.3.2 + 5.7K HEVC All-Intra port)",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/64",
-     "state": "open",
-     "updated": "2027-01-02T00:20:28Z",
-     "bug": false
-    },
-    "63": {
-     "title": "[Test] ILCE-7SM3 5.01: The start-up loader's RAM-only try, works",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/63",
-     "state": "open",
-     "updated": "2027-01-01T23:53:41Z",
-     "bug": false
-    },
-    "62": {
-     "title": "[Test] FX30 6.01 NTSC — Open Gate v9 from CFexpress Type A, 5.7K 3:2 recording and playback",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/62",
-     "state": "open",
-     "updated": "2027-01-02T08:22:05Z",
-     "bug": false
-    },
-    "61": {
-     "title": "[Test] ILCE-6700 2.00: The start-up loader's RAM-only try, works",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/61",
-     "state": "open",
-     "updated": "2027-01-01T23:53:37Z",
-     "bug": false
-    },
-    "60": {
-     "title": "[Test] ILCE-6700 2.00: The start-up loader's RAM-only try, works",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/60",
-     "state": "open",
-     "updated": "2027-01-01T23:53:34Z",
-     "bug": false
-    },
-    "59": {
-     "title": "[Test] ILCE-7SM3 5.01: The start-up loader's RAM-only try, partly works",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/59",
-     "state": "open",
-     "updated": "2027-01-01T23:53:31Z",
-     "bug": false
-    },
-    "58": {
-     "title": "[Bug Report] FX30 Firmware 6.01 — Eye AF loses subject focus in both 4K and 5.7K Open Gate",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/58",
-     "state": "open",
-     "updated": "2027-01-02T08:22:02Z",
-     "bug": false
-    },
-    "57": {
-     "title": "[Problem] ILCE-7CR 2.01: The Open Gate works well, but for some reason the automatic subject…",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/57",
-     "state": "open",
-     "updated": "2026-12-31T22:21:16Z",
-     "bug": false
-    },
-    "56": {
-     "title": "[Test] ZV-E1 2.02 PAL on macOS, RAM-only loader and Open Gate 4K 3:2 at 25p",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/56",
-     "state": "open",
-     "updated": "2026-12-30T06:29:33Z",
-     "bug": false
-    },
-    "54": {
-     "title": "[Test] Open Gate menu SD loader ILCE-7M4 result and unaivalibility after prolonged camera turn-off",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/54",
-     "state": "closed",
-     "updated": "2026-12-30T06:29:26Z",
-     "bug": true
-    },
-    "53": {
-     "title": "[Idea] Unified in-camera Mod Hub menu across all 16 BIONZ XR bodies (one tab, live toggles, presets, 1-click Reset All)",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/53",
-     "state": "open",
-     "updated": "2026-12-28T09:15:49Z",
-     "bug": false
-    },
-    "46": {
-     "title": "[Test] ILCE-7CM2 2.01: The start-up loader's RAM-only try, works",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/46",
-     "state": "open",
-     "updated": "2026-12-28T09:17:53Z",
-     "bug": false
-    },
-    "43": {
-     "title": "[Test] ILCE-6700 2.00: The start-up loader's RAM-only try, works",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/43",
-     "state": "open",
-     "updated": "2026-12-26T23:26:08Z",
-     "bug": false
-    },
-    "41": {
-     "title": "[Test] ILCE-6700 2.00: The start-up loader's RAM-only try, partly works",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/41",
-     "state": "open",
-     "updated": "2026-12-28T09:17:50Z",
-     "bug": false
-    },
-    "40": {
-     "title": "[Test] ILME-FX30 6.01: The start-up loader's RAM-only try, works (macOS 0.3.2 + IOKit takeover)",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/40",
-     "state": "open",
-     "updated": "2026-12-28T09:17:46Z",
-     "bug": false
-    },
-    "28": {
-     "title": "[Test] ILCE-7CM2 2.01: The start-up loader's RAM-only try, works",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/28",
-     "state": "open",
-     "updated": "2026-12-26T23:25:57Z",
-     "bug": false
-    },
-    "26": {
-     "title": "[Test] ILCE-7CM2 2.01: The start-up loader's RAM-only try, partly works",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/26",
-     "state": "open",
-     "updated": "2026-12-22T22:13:32Z",
-     "bug": false
-    },
-    "25": {
-     "title": "loader/core: scan /etc/alboot/ctr with getdents64 to enforce Rule C (and note missing fsync on counter writes)",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/25",
-     "state": "open",
-     "updated": "2026-12-25T06:21:22Z",
-     "bug": false
-    },
-    "24": {
-     "title": "loader/core: Rule C gap when try.2 exists without try.1 on cold boot",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/24",
-     "state": "open",
-     "updated": "2026-12-26T09:19:33Z",
-     "bug": false
-    },
-    "23": {
-     "title": "loader/core: Rule C violation when creating try.1/try.2 fails (ENOSPC/EROFS)",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/23",
-     "state": "open",
-     "updated": "2026-12-25T06:21:21Z",
-     "bug": true
-    },
-    "18": {
-     "title": "[Problem] ILME-FX6 6.02: I started hardware testing on my Sony FX6 with firmware 6.02.",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/18",
-     "state": "open",
-     "updated": "2026-12-26T23:25:58Z",
-     "bug": false
-    },
-    "16": {
-     "title": "Sony A7R V 4.00 — Open Gate PAL, ARRI/RED Log, Big 6 — Loader 1.9 RAM-only",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/16",
-     "state": "open",
-     "updated": "2027-01-01T12:09:23Z",
-     "bug": false
-    },
-    "15": {
-     "title": "Proposal: macOS USB IOKit takeover, loader core edge-case fixes, and Linux-native loader/emu",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/15",
-     "state": "open",
-     "updated": "2026-12-28T20:42:13Z",
-     "bug": false
-    },
-    "13": {
-     "title": "[Problem] ILCE-7M4 6.02: The try: applied 9 of 10 module(s) (1 for another state of the…",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/13",
-     "state": "closed",
-     "updated": "2026-12-21T02:49:14Z",
-     "bug": true
-    },
-    "4": {
-     "title": "[Problem] ILCE-6700 2.00: The try: applied 1 of 2 module(s) (1 for another state of the…",
-     "url": "https://github.com/ArcaneLantern/arcane-lantern-patch-kit/issues/4",
-     "state": "open",
-     "updated": "2026-12-26T23:26:05Z",
-     "bug": false
-    }
-   },
-   "brick_seen": [],
-   "alerts": [],
-   "europe": [],
-   "notices": []
-  }
- },
  "zyh00127/a7m4-og2": {
-  "checked": "2027-01-02T10:18:30Z",
+  "checked": "2027-01-02T15:17:13Z",
   "data": {
    "releases": {
     "v1.0.0-og2": {
@@ -1308,7 +1341,7 @@
   }
  },
  "Sumu559/sony-a7m4-tool-mac": {
-  "checked": "2027-01-02T10:18:30Z",
+  "checked": "2027-01-02T15:17:13Z",
   "data": {
    "releases": {
     "v1.04-mac-dark": {
@@ -1366,27 +1399,108 @@
    "notices": []
   }
  },
- "sony": {
-  "checked": "2027-01-02T10:18:30Z",
-  "data": [
-   "1.01",
-   "1.10",
-   "1.11",
-   "2.00",
-   "2.01",
-   "3.00",
-   "3.01",
-   "3.02",
-   "4.00",
-   "5.00",
-   "5.01",
-   "6.00",
-   "6.01",
-   "6.02"
-  ]
+ "Hearts-Ace/lutgo-mobile": {
+  "checked": "2027-01-02T15:17:13Z",
+  "data": {
+   "releases": {
+    "v0.1.6": {
+     "name": "Lutgo Android v0.1.6 公开内测",
+     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.6",
+     "prerelease": false,
+     "published": "2026-12-30T12:56:26Z",
+     "body_sha": "f7f2765fcc13ec6d014b70ca33ab2f17deaea9525bef386b9cbda6a49638dff9",
+     "assets": {
+      "LutgoMobile-v0.1.6-release.apk": [
+       94470297,
+       "sha256:b5ba8a6a0852c408b6f56b28a08ab9cdb9b98d5aa95be7059957dd1e5ad02724",
+       "2026-12-30T12:56:24Z"
+      ]
+     }
+    },
+    "v0.1.5": {
+     "name": "Lutgo Android v0.1.5 公开内测",
+     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.5",
+     "prerelease": false,
+     "published": "2026-12-29T15:53:52Z",
+     "body_sha": "b397c4c60f170a6a17216387b86e3b37c8b4eabb076ff180e2554d51c3f6fb4f",
+     "assets": {
+      "LutgoMobile-v0.1.5-release.apk": [
+       94388377,
+       "sha256:00f53dd94ecb18e353aa853cc0cea79baef4752dcc7beedc7d5a31e54429f288",
+       "2026-12-29T15:53:51Z"
+      ]
+     }
+    },
+    "v0.1.4": {
+     "name": "Lutgo Android v0.1.4 公开内测",
+     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.4",
+     "prerelease": false,
+     "published": "2026-12-27T12:04:33Z",
+     "body_sha": "6187f74baf4ef50b81a3dc2f1a524c4b382cdc79765e2a041591bc9ee1f3f9f4",
+     "assets": {
+      "LutgoMobile-v0.1.4-release.apk": [
+       94421145,
+       "sha256:015a3bc26f9d2ef25cc27c46250ab1779b68d33c8b89c06293e0e17b15450876",
+       "2026-12-27T12:04:32Z"
+      ]
+     }
+    },
+    "v0.1.3": {
+     "name": "Lutgo Android v0.1.3 公开内测",
+     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.3",
+     "prerelease": false,
+     "published": "2026-12-26T05:15:40Z",
+     "body_sha": "c60ccee6194fe4673a91a1243e60523fdb9e3472de5da54dd107e6d795c65d0a",
+     "assets": {
+      "LutgoMobile-v0.1.3-release.apk": [
+       95048925,
+       "sha256:047b34af51feed9a6555798a9267b4877eaf02a335637d898ae4f0994a543432",
+       "2026-12-26T05:15:39Z"
+      ]
+     }
+    },
+    "v0.1.2": {
+     "name": "Lutgo Android v0.1.2 公开内测",
+     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.2",
+     "prerelease": false,
+     "published": "2026-12-25T12:41:40Z",
+     "body_sha": "b0f3dfef9daa4f9f15a0f0c3c51841b490431fa7d5a056d1b86a87c600570296",
+     "assets": {
+      "LutgoMobile-v0.1.2-release.apk": [
+       96471921,
+       "sha256:a2a4f207760cf4b55507f93eb02c392cf6c7207efd5beb0263fe3a91f329183e",
+       "2026-12-25T12:41:39Z"
+      ]
+     }
+    },
+    "v0.1.1": {
+     "name": "Lutgo Android v0.1.1 公开内测",
+     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.1",
+     "prerelease": false,
+     "published": "2026-12-25T07:06:39Z",
+     "body_sha": "580c05c3f9f03c8796a5cb150939487092406a4d641dbfc4fffc3a298fed8d45",
+     "assets": {
+      "LutgoMobile-v0.1.1-release.apk": [
+       96406385,
+       "sha256:2d9c18a2588e8da2fa0f795e35ca60a40e8c4761213275dd980ae72e3e106f3a",
+       "2026-12-25T07:06:38Z"
+      ]
+     }
+    }
+   },
+   "archived": false,
+   "pushed": "2026-12-30T12:56:25Z",
+   "open_issues": 0,
+   "url": "https://github.com/Hearts-Ace/lutgo-mobile",
+   "issues": {},
+   "brick_seen": [],
+   "alerts": [],
+   "europe": [],
+   "notices": []
+  }
  },
  "happyfrog2026/alpha-recovery-tools": {
-  "checked": "2027-01-02T10:18:30Z",
+  "checked": "2027-01-02T15:17:13Z",
   "data": {
    "releases": {
     "v0.5.6": {
@@ -1535,108 +1649,27 @@
    "notices": []
   }
  },
- "Hearts-Ace/lutgo-mobile": {
-  "checked": "2027-01-02T10:18:30Z",
-  "data": {
-   "releases": {
-    "v0.1.6": {
-     "name": "Lutgo Android v0.1.6 公开内测",
-     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.6",
-     "prerelease": false,
-     "published": "2026-12-30T12:56:26Z",
-     "body_sha": "f7f2765fcc13ec6d014b70ca33ab2f17deaea9525bef386b9cbda6a49638dff9",
-     "assets": {
-      "LutgoMobile-v0.1.6-release.apk": [
-       94470297,
-       "sha256:b5ba8a6a0852c408b6f56b28a08ab9cdb9b98d5aa95be7059957dd1e5ad02724",
-       "2026-12-30T12:56:24Z"
-      ]
-     }
-    },
-    "v0.1.5": {
-     "name": "Lutgo Android v0.1.5 公开内测",
-     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.5",
-     "prerelease": false,
-     "published": "2026-12-29T15:53:52Z",
-     "body_sha": "b397c4c60f170a6a17216387b86e3b37c8b4eabb076ff180e2554d51c3f6fb4f",
-     "assets": {
-      "LutgoMobile-v0.1.5-release.apk": [
-       94388377,
-       "sha256:00f53dd94ecb18e353aa853cc0cea79baef4752dcc7beedc7d5a31e54429f288",
-       "2026-12-29T15:53:51Z"
-      ]
-     }
-    },
-    "v0.1.4": {
-     "name": "Lutgo Android v0.1.4 公开内测",
-     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.4",
-     "prerelease": false,
-     "published": "2026-12-27T12:04:33Z",
-     "body_sha": "6187f74baf4ef50b81a3dc2f1a524c4b382cdc79765e2a041591bc9ee1f3f9f4",
-     "assets": {
-      "LutgoMobile-v0.1.4-release.apk": [
-       94421145,
-       "sha256:015a3bc26f9d2ef25cc27c46250ab1779b68d33c8b89c06293e0e17b15450876",
-       "2026-12-27T12:04:32Z"
-      ]
-     }
-    },
-    "v0.1.3": {
-     "name": "Lutgo Android v0.1.3 公开内测",
-     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.3",
-     "prerelease": false,
-     "published": "2026-12-26T05:15:40Z",
-     "body_sha": "c60ccee6194fe4673a91a1243e60523fdb9e3472de5da54dd107e6d795c65d0a",
-     "assets": {
-      "LutgoMobile-v0.1.3-release.apk": [
-       95048925,
-       "sha256:047b34af51feed9a6555798a9267b4877eaf02a335637d898ae4f0994a543432",
-       "2026-12-26T05:15:39Z"
-      ]
-     }
-    },
-    "v0.1.2": {
-     "name": "Lutgo Android v0.1.2 公开内测",
-     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.2",
-     "prerelease": false,
-     "published": "2026-12-25T12:41:40Z",
-     "body_sha": "b0f3dfef9daa4f9f15a0f0c3c51841b490431fa7d5a056d1b86a87c600570296",
-     "assets": {
-      "LutgoMobile-v0.1.2-release.apk": [
-       96471921,
-       "sha256:a2a4f207760cf4b55507f93eb02c392cf6c7207efd5beb0263fe3a91f329183e",
-       "2026-12-25T12:41:39Z"
-      ]
-     }
-    },
-    "v0.1.1": {
-     "name": "Lutgo Android v0.1.1 公开内测",
-     "url": "https://github.com/Hearts-Ace/lutgo-mobile/releases/tag/v0.1.1",
-     "prerelease": false,
-     "published": "2026-12-25T07:06:39Z",
-     "body_sha": "580c05c3f9f03c8796a5cb150939487092406a4d641dbfc4fffc3a298fed8d45",
-     "assets": {
-      "LutgoMobile-v0.1.1-release.apk": [
-       96406385,
-       "sha256:2d9c18a2588e8da2fa0f795e35ca60a40e8c4761213275dd980ae72e3e106f3a",
-       "2026-12-25T07:06:38Z"
-      ]
-     }
-    }
-   },
-   "archived": false,
-   "pushed": "2026-12-30T12:56:25Z",
-   "open_issues": 0,
-   "url": "https://github.com/Hearts-Ace/lutgo-mobile",
-   "issues": {},
-   "brick_seen": [],
-   "alerts": [],
-   "europe": [],
-   "notices": []
-  }
+ "sony": {
+  "checked": "2027-01-02T15:17:13Z",
+  "data": [
+   "1.01",
+   "1.10",
+   "1.11",
+   "2.00",
+   "2.01",
+   "3.00",
+   "3.01",
+   "3.02",
+   "4.00",
+   "5.00",
+   "5.01",
+   "6.00",
+   "6.01",
+   "6.02"
+  ]
  },
  "github-search": {
-  "checked": "2027-01-02T10:18:30Z",
+  "checked": "2027-01-02T15:17:13Z",
   "data": [
    "06JS/Sony-A6700-screen-color-calibration",
    "16480000/sony-a7iv-qemu",
@@ -1697,11 +1730,13 @@
    "Passwerob/OpenLayer",
    "QAQLeonard/a7c2-tools",
    "RebornTGW/Sony-Open-Gate-Lab",
+   "Shangjin-Xiao/zv1-mod-pusher",
    "ShelfSeeck/zve10-sim",
    "SinSa-Code/camera-gps-menu-guide",
    "SinhLv/A7m4-Film-Lab",
    "Staacks/alpharemote",
    "Steve007-bond/sony-camera-firmware-support",
+   "Stormbreaker-248/OpenScalar-Tweak",
    "Sumu559/sony-a7m4-tool-mac",
    "Sushi314/AstroSony",
    "Svargentyur/fsf-tools",
