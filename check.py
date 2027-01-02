@@ -77,12 +77,12 @@ def worked(title, text=""):
             if m and not re.search(r"[?？]|吗",part) and not NOTGOOD.search(part[:m.start()]): return cut(s,220)
 
 EUROPE=re.compile(r"\b(?:EU|CEC|UK|Europe(?:an)?|Spain|Spanish|German\w*|France|French|Ital(?:y|ian)|Swiss|Switzerland|Austria\w*|Poland|Polish|Netherlands|Dutch|Belgi\w+|Swed\w+|Denmark|Danish|Norw\w+|Finland|Finnish|Ireland|Irish|Greece|Greek|Czech\w*|Hungar\w+|Romania\w*)\b|欧版|欧洲|歐版|歐洲|欧水|德版|德国|法国|英版|英国|葡萄牙|西班牙|意大利|瑞士",re.I)
-BUILD=re.compile(r"alpha[ -]?\d|0\.?1\.?7[ -]?a(?:lpha)?[ -]?\d",re.I)
+BUILD=re.compile(r"\b(alpha|beta)[ -]?(\d)(?![\d.]*\.\d)|0\.?1\.?7[ -]?(a|b)(?:lpha|eta)?[ -]?(\d)",re.I)  # not leogenot's "Beta 0.1"
 def europe(text):
-    """Text that names a European camera and a test build, e.g. a first European result for alpha2."""
+    """Text that names a European camera and a test build, e.g. a first European result for beta1."""
     text=re.sub(r"(?m)^\s*>.*$","",text or "")
     m=EUROPE.search(text); b=BUILD.findall(text)
-    if m and b: return " ".join(text[max(0,m.start()-90):m.end()+110].split()), sorted({"alpha"+x[-1] for x in b})
+    if m and b: return " ".join(text[max(0,m.start()-90):m.end()+110].split()), sorted({("alpha" if (x[0] or x[2])[0] in "aA" else "beta")+(x[1] or x[3]) for x in b})
 
 def cut(s, n=1500):
     s = s or ""
